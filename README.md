@@ -2,7 +2,7 @@
 
 App di studio con lezioni, esercizi e tavole attribuite.
 
-**Sviluppo in pausa su richiesta del 5 novembre 2026.** La copia contiene 255 lezioni, 2.269 quiz e 236 prove aperte. Recuperati i programmi correnti di Scienze biologiche e Anatomia; Biologia confrontata in 27 voci con integrazioni mirate. Restano il confronto di Anatomia 2026/27 e la prova visuale da 15 strutture, oltre alle pendenze degli altri esami. Punto di ripresa in [SEGNALIBRO.txt](studio/SEGNALIBRO.txt).
+**Aggiornamento locale del 26 novembre 2026.** Integrate le nuove parti di Pedagogia: 14 capitoli, 212 quiz, 14 prove aperte e 12 tabelle. In ogni esame è disponibile **Autovalutazione · 30 domande**, con estrazione dall’intera banca a scelta multipla e opzioni mescolate. La copia contiene 269 lezioni, 2.481 quiz e 250 prove aperte. Lo sviluppo generale del primo anno resta in pausa; pendenze e ripresa in [SEGNALIBRO.txt](studio/SEGNALIBRO.txt).
 
 **Apri il sito: https://nerdosity.github.io/books/**
 

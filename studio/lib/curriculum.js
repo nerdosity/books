@@ -1,4 +1,12 @@
 import { shuffled } from './engine.js';
+// Sample the whole multiple-choice bank, not the narrower programme/mock lists.
+// Each definition appears at most once within an assessment; option ordering is
+// seeded separately by makeQuestion so a resumed session retains its choices.
+export function assessmentQuestions(course, definitions, examId, random = Math.random) {
+  if (!course.exams.some(e => e.id === examId)) return [];
+  const pool = selectDefinitions(course, definitions, {exam:examId}).filter(q => q.type === 'choice');
+  return shuffled([...new Map(pool.map(q => [q.id,q])).values()],random).slice(0,30);
+}
 export function mockQuestions(course, definitions, examId, random = Math.random) {
   const test = course.exams.find(e => e.id === examId)?.mockTest;
   if (!test) return [];

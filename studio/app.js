@@ -1,7 +1,7 @@
 import { makeQuestion, checkAnswer, expectedText, shuffled, sessionScore, reviewQueue, ENGINE_VERSION, fmt } from './lib/engine.js';
 import { STORAGE_KEY, freshState, validateState, mergeState } from './lib/state.js';
 import { validateContent } from './lib/validate.js';
-import { unitsForExam, examsForUnit, selectDefinitions, programmeQuestions, mockQuestions } from './lib/curriculum.js';
+import { unitsForExam, examsForUnit, selectDefinitions, programmeQuestions, mockQuestions, assessmentQuestions } from './lib/curriculum.js';
 import { audioSettingsHTML, audioPanelHTML, handleAudioClick, handleAudioSubmit, disposeAudioPlayers, bindAudioSettingsForm } from './lib/audio-ui.js';
 import { newSheetRecord, sheetLinks, sheetPage, sheetAction, refreshSheet, fillSheetDown, sheetPrint, sheetProgress } from './lib/sheet-ui.js';
 import { updateDataLab } from './lib/data-lab-ui.js';
@@ -148,6 +148,7 @@ function examPage(id) {
     <p class="reading-note">${units.length ? `${read} di ${units.length} lezioni segnate come lette · materiale in ampliamento.` : 'Materiale di studio da sviluppare.'}</p>
     ${examPendingHTML(exam)}
     ${units.length ? `<div class="row">${action('start-exam','Esercitati su questo esame',`data-exam="${exam.id}"`,'primary')}${action('start-programme',`Test guidato · ${programmeQuestions(course,definitions,exam.id,()=>0).length} domande`,`data-exam="${exam.id}"`)}<a class="button" href="#print/${exam.id}">Quaderno di questo esame</a></div>` : ''}
+    ${assessmentQuestions(course,definitions,exam.id,()=>0).length === 30 ? `<div class="card section-heading"><h2>Mettiti alla prova</h2><p>30 domande a scelta multipla estratte da tutta la banca di questo esame. Ogni avvio mescola domande e risposte; nella stessa prova non ci sono doppioni.</p>${action('start-assessment','Autovalutazione · 30 domande',`data-exam="${exam.id}"`,'primary')}<p class="reading-note">Correzione dopo ogni risposta, riepilogo e voto orientativo alla fine. Puoi interrompere e riprendere la stessa prova. I problemi numerici restano nell’allenamento; questo test non certifica la preparazione dell’intero programma.</p></div>` : ''}
     ${exam.mockTest ? `<div class="row">${action('start-mock',`Simulazione scritta · ${exam.mockTest.size} domande`,`data-exam="${exam.id}"`)}</div><p class="reading-note">Allenamento con correzione immediata. Formato dalla scheda ${esc(exam.mockTest.referenceYear)}; distribuzione degli argomenti scelta per il ripasso.</p>` : ''}
     ${writtenLinks(course,exam.id)}
     ${units.length ? '<label class="search-label">Cerca tra le lezioni di questo esame<input id="lesson-search" type="search" placeholder="Es. metabolismo, contratti, apprendimento"></label>' : ''}
@@ -237,11 +238,13 @@ function practice(examId = '') {
     <button class="primary">Inizia la sessione →</button></form></div>
     <div class="callout section-heading"><strong>Come funziona la verifica.</strong> Conta il primo invio valido. Un aiuto resta sempre disponibile e viene annotato nel risultato. Per riprovare con altri dati, inizia una nuova sessione. Il voto in trentesimi è un indicatore di esercitazione, non una previsione dell’esame.</div>`;
 }
-function startSession({ unit = '', exam = '', level = '', size = state.settings.sessionSize, review = false, programme = false, mock = false } = {}) {
+function startSession({ unit = '', exam = '', level = '', size = state.settings.sessionSize, review = false, programme = false, mock = false, assessment = false } = {}) {
   if (state.active) { location.hash = '#practice'; return; }
   let pool = selectDefinitions(course,definitions,{exam,unit,level});
   let items;
-  if (mock) {
+  if (assessment) {
+    items = assessmentQuestions(course,definitions,exam).map(q=>({qid:q.id,seed:seed(),assisted:false,attemptId:null}));
+  } else if (mock) {
     items = mockQuestions(course,definitions,exam).map(q=>({qid:q.id,seed:seed(),assisted:false,attemptId:null}));
   } else if (programme) {
     items = programmeQuestions(course,definitions,exam).map(q=>({qid:q.id,seed:seed(),assisted:false,attemptId:null}));
@@ -258,7 +261,7 @@ function startSession({ unit = '', exam = '', level = '', size = state.settings.
     items = selected.map(q => ({ qid:q.id, seed:seed(), assisted:false, attemptId:null }));
   }
   if (!items.length) { notice('Non ci sono esercizi disponibili per questa selezione.'); return; }
-  state.active = { id:uid(), startedAt:now(), title:mock ? `Simulazione scritta · ${course.exams.find(e=>e.id===exam).title}` : programme ? `Test guidato · ${course.exams.find(e=>e.id===exam).title}` : review ? 'Ripasso degli errori' : unit ? unitById(unit).title : exam ? course.exams.find(e => e.id === exam).title : 'Allenamento misto',
+  state.active = { id:uid(), startedAt:now(), title:assessment ? `Autovalutazione · ${course.exams.find(e=>e.id===exam).title}` : mock ? `Simulazione scritta · ${course.exams.find(e=>e.id===exam).title}` : programme ? `Test guidato · ${course.exams.find(e=>e.id===exam).title}` : review ? 'Ripasso degli errori' : unit ? unitById(unit).title : exam ? course.exams.find(e => e.id === exam).title : 'Allenamento misto',
     kind:review ? 'review' : 'practice', items, index:0 };
   save(); location.hash = '#session';
 }
@@ -406,6 +409,7 @@ document.addEventListener('click', event => {
   if (name.startsWith('audio-')) { void handleAudioClick(button,course.listening || []); return; }
   if (name === 'start-unit') startSession({unit:button.dataset.unit});
   if (name === 'start-exam') startSession({exam:button.dataset.exam});
+  if (name === 'start-assessment') startSession({exam:button.dataset.exam,assessment:true});
   if (name === 'start-mock') startSession({exam:button.dataset.exam,mock:true});
   if (name === 'start-programme') startSession({exam:button.dataset.exam,programme:true});
   if (name === 'start-review') startSession({review:true});

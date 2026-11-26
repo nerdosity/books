@@ -1,22 +1,23 @@
-SEGNALIBRO DI LAVORO — 5 novembre 2026
+SEGNALIBRO DI LAVORO — 27 novembre 2026
 STATO: IN PAUSA SU RICHIESTA — NON RIPRENDERE AUTOMATICAMENTE
 
 CONSEGNA
 pronto/index.html — doppio clic, nessun server.
-255 lezioni, 1020 sezioni, 2269 quiz, 27 famiglie numeriche, 236 prove aperte.
+269 lezioni, 1073 sezioni, 2481 quiz, 27 famiglie numeriche, 250 prove aperte.
 
 ULTIMO AMPLIAMENTO
-Recuperati i programmi analitici 2026/27 di Scienze biologiche e Anatomia. Confrontate 27 voci di Scienze biologiche e aggiunti due capitoli, 26 quiz e tre prove aperte. Anatomia richiede ora un confronto specifico e una prova di riconoscimento di 15 strutture.
+Aggiornamento circoscritto del 26 novembre: integrate le parti III e IV di Pedagogia in 14 capitoli, 212 quiz e 14 prove aperte; I e II erano già presenti e identiche. Aggiunta autovalutazione da 30 domande casuali per ogni esame. L’ampliamento generale del primo anno resta in pausa; il programma non è dichiarato completo.
 
 EVIDENZA CORRENTE
 21 risposte del catalogo pubblico controllate il 5 novembre: dieci esami e undici moduli. Testo analitico presente per Biologia e Anatomia. Biologia: campo generale Orale in contrasto con la descrizione dello scritto; sufficienza distinta nei due moduli. Anatomia: orale più riconoscimento di 15 strutture; immagini e tempi non specificati.
 Mappa: data/current-programme-audit.json. Le schede storiche restano distinte dalle correnti.
 
 MATERIALI FORNITI
+26 novembre: quattro file di Pedagogia, 407 pagine/slide complessive; I e II (220) duplicati byte per byte dei file già integrati. III e IV (187) lette e mappate integralmente: 14 lezioni, 53 sezioni, 212 quiz, 14 prove aperte, 12 tabelle e due sequenze. Mappa: data/materials-20261126-audit.json. Il PDF IV fornito termina a pagina 75: nessuna pagina successiva è dichiarata disponibile.
 19 documenti, 665 pagine/slide: 25 lezioni, 113 sezioni, 228 quiz, 25 prove aperte, 9 schemi. Nessun allegato o link agli originali nella consegna. Mappa: data/materials-20261104-audit.json. Il documento di Anatomia invariato mantiene il precedente confronto per nuclei; Studocu escluso.
 
 VERIFICHE
-Verifica corrente: 61 test passati, cinque lezioni provate offline, tutti i 52 feedback errati con aiuti, stampa e progressi conservati; zero richieste di rete. Mappa: data/biology-current-expansion-audit.json. Controllo generale browser superato: salvataggi, riapertura, aggiornamento HTML, backup, stampa e mobile; zero richieste di rete. Controllati 145 file versionati, artefatto Pages composto solo da index.html. Tappa precedente: 59 test passati, 80 feedback inglesi con aiuti, simulazione da 15 domande e progressi conservati offline.
+27 novembre: check contenuti e 66 test passati. Browser offline: 14 nuove lezioni, tutti i 424 feedback errati con aiuti e stampa; altri 20 controlli dopo il miglioramento di dieci domande. Autovalutazione verificata sui 10 esami, ripresa con ordine stabile, protezione della sessione già attiva, prova completa con risultato atteso e ottenuto 24/30, nuova estrazione e registro. Controllo generale superato: letture, salvataggi, riapertura, aggiornamento HTML, backup, stampa e mobile. Zero richieste di rete.
 
 NOTE DELLE TAPPE PRECEDENTI (storiche; i conteggi sopra sono quelli attuali)
 ANATOMIA: CONFRONTO PUBBLICO DELLA TAPPA PRECEDENTE (22 OTTOBRE)
@@ -38,7 +39,7 @@ Scienze di base — Verifica finale da terminare
 Confronto di Fisica con 79 voci del syllabus storico svolto. Restano materiali del docente attuale, modalità della prova e verifica finale del percorso.
 
 Scienze psicologiche e pedagogiche — Materiali ampliati; esame da verificare
-49 lezioni complessive; Psicologia dello sviluppo passa da quattro a sei, con osservazione delle capacità precoci, azione, comunicazione, funzioni esecutive, memoria, credenze e regolazione emotiva. Restano letture specifiche assegnate, monografia di Persano e confronto analitico corrente dei quattro moduli; le fonti storiche non certificano il programma 2026/27.
+63 lezioni complessive, di cui 25 nel modulo Pedagogia. Le quattro parti fornite sono confrontate pagina per pagina; I e II già integrate, III e IV aggiunte con 212 quiz. Restano letture assegnate non fornite, monografia di Persano e confronto analitico corrente dei quattro moduli.
 
 Scienze giuridiche — Confronto pubblico svolto; verifica corrente da terminare
 Venti lezioni, 160 quiz, 20 prove orali e tre tavole originali. Confrontate tutte le voci esplicite del syllabus 2024/25 e i due articoli assegnati. Restano programma analitico 2026/27, ulteriori dispense del docente e verifica della preparazione orale; il catalogo corrente conferma struttura e orale.

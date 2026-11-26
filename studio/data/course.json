@@ -26837,6 +26837,1329 @@
           "Confini del bilancio e distinzione dalla regolazione"
         ]
       }
+    },
+    {
+      "id": "pedagogia-opportunita",
+      "subject": "pedagogia",
+      "title": "Educabilità: emozioni, opportunità e potenzialità",
+      "description": "Come sostenere la crescita senza confondere risultati iniziali, condizioni sociali e limiti della persona.",
+      "minutes": 16,
+      "bookIds": [],
+      "sources": [],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Apprendere con la persona intera",
+        "Povertà educativa e diritto alle opportunità",
+        "Educabilità e il caso di Victor",
+        "Plasticità e aspettative dell’educatore"
+      ],
+      "sections": [
+        {
+          "id": "partecipare",
+          "title": "Apprendere con la persona intera",
+          "text": [
+            "Un apprendimento significativo coinvolge conoscenze, emozioni, relazioni e possibilità di agire. Riconoscere un’emozione significa distinguerla e darle un nome; esprimerla significa comunicarla in modo comprensibile; regolarla significa scegliere come rispondere, senza pretendere di cancellarla. L’intelligenza emotiva, resa popolare da Goleman negli anni Novanta, riguarda la comprensione di sé e degli altri e l’uso di queste informazioni nell’azione.",
+            "L’interesse dell’allievo è un punto di ingresso per costruire un compito con senso. Partecipazione e responsabilità condivisa chiedono di poter proporre, decidere entro limiti chiari e cooperare. Le capacità, intese come possibilità reali, richiedono condizioni concrete: poter parlare non basta se ogni intervento viene deriso. Ascolto, cura e amore pedagogico indicano attenzione alla crescita dell’altro, non possesso né richiesta di gratitudine.",
+            "Una scuola può sostenere identità e socializzazione attraverso progetti nei quali i contributi hanno un valore riconoscibile. La motivazione non deriva automaticamente dai premi o dalle punizioni: occorre comprendere il compito, sentirsi parte del gruppo e vedere progressi. Anche una regola necessaria va spiegata e applicata con coerenza."
+          ],
+          "example": "Un’allieva evita un gioco per paura di sbagliare. L’istruttrice riconosce il timore, offre un ruolo iniziale accessibile e concorda quando provare il gesto. Poi controlla se la partecipazione cresce: non basta averla rassicurata.",
+          "takeaway": "Riconoscere, esprimere e regolare le emozioni sostiene una partecipazione effettiva."
+        },
+        {
+          "id": "poverta",
+          "title": "Povertà educativa e diritto alle opportunità",
+          "text": [
+            "Povertà materiale e povertà educativa sono connesse ma distinte. La prima riguarda risorse economiche e condizioni di vita; la seconda la privazione di opportunità per apprendere, sviluppare capacità, costruire relazioni e partecipare. Una famiglia può avere libri ma non accesso a luoghi sicuri, tempo, supporti o attività inclusive. Per interpretare un risultato scolastico occorre osservare queste condizioni, senza ridurre la persona al reddito.",
+            "Save the Children ha introdotto nel 2014 un Indice di povertà educativa (IPE). Il richiamo alle disuguaglianze territoriali, anche fra Nord e Sud, serve a chiedere quali opportunità manchino: una media territoriale non descrive ogni famiglia. NEET indica giovani che non lavorano e non sono inseriti in istruzione o formazione; comprende situazioni differenti e non è sinonimo di giovane inattivo per scelta. Percentuali richiedono anno, fascia d’età e definizione.",
+            "L’Obiettivo 1 dell’Agenda 2030 riguarda la povertà; il diritto all’istruzione è richiamato dalla Dichiarazione universale dei diritti umani. Durante la pandemia il manifesto “Riscriviamo il futuro” ha richiamato educazione e opportunità per i bambini vulnerabili. La responsabilità è condivisa fra istituzioni, famiglie, scuola e territorio: accesso a materiali, tecnologie e aiuti deve diventare utilizzabile, non soltanto promesso."
+          ],
+          "example": "Due allieve ricevono lo stesso video, ma una non dispone di connessione. Offrire una copia offline e un momento di chiarimento rende accessibile il compito; assegnare una penalità per il mancato accesso confonderebbe opportunità e impegno.",
+          "takeaway": "Equità significa rendere effettive le opportunità, distinguendo condizioni e risultati."
+        },
+        {
+          "id": "itard",
+          "title": "Educabilità e il caso di Victor",
+          "text": [
+            "Educabilità significa possibilità di sviluppo intellettuale, morale, affettivo e relazionale attraverso esperienze e sostegni. Non equivale a promettere qualsiasi risultato a chiunque. Significa evitare di fissare un limite definitivo prima di aver considerato condizioni, bisogni, modalità dell’intervento e tempo. Un insuccesso può richiedere di cambiare strategia, non di abbandonare la persona.",
+            "Il caso di Victor dell’Aveyron, trovato nel 1800, è un riferimento storico. Jean-Marc-Gaspard Itard cercò di educare un ragazzo con gravi difficoltà linguistiche e sociali, attribuendo un ruolo all’isolamento. Organizzò esperienze sensoriali, comunicative e relazionali, opponendosi alla conclusione che non vi fosse nulla da fare. Il lavoro contribuì alla storia dell’educazione speciale, anche se gli esiti furono parziali.",
+            "Il caso singolo non dimostra che tutte le difficoltà dipendessero dall’isolamento, né permette una diagnosi retrospettiva certa. Il valore pedagogico sta nell’aver trasformato un giudizio di impossibilità in una domanda di intervento. Questo orientamento vale anche nella disabilità: obiettivi accessibili, osservazione dei progressi e sostegni adeguati devono accompagnare il rispetto della singolarità."
+          ],
+          "example": "Un allievo non segue una spiegazione verbale lunga. Prima di dichiararlo incapace, l’educatrice prova consegne brevi, dimostrazione e verifica pratica, registrando che cosa cambia. Non promette che ogni ostacolo scomparirà.",
+          "takeaway": "Presumere educabilità apre la ricerca di sostegni; non garantisce risultati illimitati."
+        },
+        {
+          "id": "aspettative",
+          "title": "Plasticità e aspettative dell’educatore",
+          "text": [
+            "La plasticità indica possibilità di cambiamento dei sistemi nervosi con sviluppo ed esperienza. Rafforzamento e indebolimento di connessioni e processi di potatura sinaptica partecipano allo sviluppo; plasticità esiste anche nell’adulto. Questi processi non costituiscono un misuratore immediato del valore di una lezione. Da un miglioramento osservato non si può dedurre quale singola connessione sia cambiata.",
+            "La fiducia dell’educatore ha una conseguenza operativa: continuare a cercare modi di accesso e a verificare l’efficacia degli aiuti. Aspettative basse possono ridurre domande, tempo, feedback e occasioni offerte, contribuendo così a confermare il giudizio iniziale. Non è magia del pensiero positivo: il passaggio intermedio sono comportamenti e opportunità.",
+            "Le predisposizioni individuali interagiscono con esperienze e qualità dell’insegnamento. Occorre confrontare la previsione iniziale con risultati in condizioni diverse e rivederla. Un obiettivo calibrato non è un’etichetta permanente: può cambiare con le competenze e i sostegni. La valutazione deve distinguere ciò che è osservato da ciò che si presume, cercando progressi senza attribuire colpe all’allievo quando una proposta non funziona."
+          ],
+          "example": "L’allenatore chiede sempre compiti facili a chi considera “poco portato”. Il ragazzo non esercita mai una strategia complessa. Offrire una progressione sostenuta permette di verificare la previsione invece di produrre le condizioni che la confermano.",
+          "takeaway": "Le aspettative agiscono sulle opportunità; la plasticità non rende illimitato l’apprendimento."
+        }
+      ],
+      "oral": {
+        "prompt": "Un’allieva con scarsi risultati viene definita poco motivata. Proponi un’analisi educativa usando emozioni, opportunità, educabilità e aspettative.",
+        "answer": "Distinguo comportamento osservato e giudizio: assenze o errori non provano disinteresse. Ascolto il vissuto e verifico tempi, materiali e accesso. Definisco un obiettivo raggiungibile, offro una consegna accessibile e controllo progressi e autonomia. Il caso di Itard sostiene la ricerca di possibilità, senza promettere un esito universale. Controllo anche se le mie aspettative hanno ridotto le occasioni offerte. La plasticità rende plausibile il cambiamento, ma non dimostra l’efficacia di questo intervento: servono osservazioni.",
+        "criteria": [
+          "Distingue opportunità, motivazione e risultati",
+          "Propone un sostegno verificabile",
+          "Spiega educabilità e limiti del caso storico",
+          "Collega aspettative a comportamenti dell’educatore"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-abiti",
+      "subject": "pedagogia",
+      "title": "Abiti mentali e livelli di apprendimento",
+      "description": "Da Aristotele e Bourdieu ai quattro livelli di Bateson: che cosa cambia quando impariamo.",
+      "minutes": 17,
+      "bookIds": [],
+      "sources": [],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Carattere, forma mentis, hexis e habitus",
+        "Bateson: risposta invariata e correzione dell’errore",
+        "Deuteroapprendimento e trasformazione delle premesse",
+        "Educazione, diseducazione e abito riflessivo"
+      ],
+      "sections": [
+        {
+          "id": "disposizioni",
+          "title": "Carattere, forma mentis, hexis e habitus",
+          "text": [
+            "Crescere non significa soltanto accumulare informazioni. Il carattere comprende disposizioni relativamente stabili che orientano pensiero, emozione e azione; la forma mentis è un modo abituale di interpretare problemi e situazioni. Un abito mentale è più di una ripetizione motoria: comprende significati e aspettative. Ripetere un rito può essere meccanico oppure accompagnarsi alla comprensione del suo valore.",
+            "Aristotele usa hexis per indicare una disposizione stabile: nella formazione morale conta acquisire modi di scegliere e agire. Dewey considera gli habits nel rapporto fra persona e ambiente: l’individuo viene modificato dalle condizioni e può trasformarle. Per Bourdieu l’habitus è un sistema di disposizioni socialmente acquisite, durevoli e trasferibili, che orientano percezioni e pratiche senza richiedere un calcolo cosciente a ogni passo.",
+            "Gli abiti appercettivi riguardano il modo in cui interpretiamo ciò che accade; gli abiti d’azione riguardano risposte e condotte. Vedere una correzione come umiliazione è diverso dall’abituarsi ad andarsene quando si viene corretti, ma i due processi possono alimentarsi. Per Bateson il contesto attribuisce significato ai segnali: la stessa frase può essere consiglio o minaccia a seconda della relazione."
+          ],
+          "example": "“Prova ancora” viene interpretato da un’allieva come fiducia e da un’altra come rimprovero. Prima di insistere, l’educatore verifica il significato attribuito alla frase e la storia delle interazioni.",
+          "takeaway": "Un abito organizza interpretazioni e azioni; non coincide con una semplice ripetizione.",
+          "table": {
+            "headers": [
+              "Concetto",
+              "Fuoco"
+            ],
+            "rows": [
+              [
+                "Hexis",
+                "Disposizione stabile, anche morale"
+              ],
+              [
+                "Habit in Dewey",
+                "Rapporto attivo fra individuo e ambiente"
+              ],
+              [
+                "Habitus in Bourdieu",
+                "Disposizioni socialmente acquisite"
+              ],
+              [
+                "Forma mentis",
+                "Modo abituale di organizzare il pensiero"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "zero-primo",
+          "title": "Bateson: risposta invariata e correzione dell’errore",
+          "text": [
+            "Bateson distingue livelli logici dell’apprendimento: non sono voti né età dello studente. Al livello zero una risposta resta invariata rispetto all’errore rilevante; nel primo livello, o protoapprendimento, l’esperienza modifica la scelta di risposta entro un insieme di possibilità. La distinzione riguarda che cosa cambia, non se il contenuto è facile o difficile.",
+            "Se continuo a usare la stessa risposta senza correggerla, considero un processo di livello zero per quella situazione. Se un riscontro mi induce a scegliere la risposta corretta fra alternative già disponibili, considero apprendimento I. Anche un’informazione verbale può essere appresa correggendo un errore: non ogni conoscenza dichiarativa è quindi automaticamente livello zero.",
+            "Il condizionamento classico di Pavlov e quello operante di Skinner illustrano modi di modificare risposte: nel primo uno stimolo segnala un altro stimolo; nel secondo l’azione ha conseguenze che ne modificano la probabilità. I livelli di Bateson pongono una domanda ulteriore: sto cambiando una risposta entro un contesto o il modo di riconoscere e affrontare i contesti stessi?"
+          ],
+          "example": "Ripeto un passaggio inefficace senza usare il riscontro: risposta non corretta dall’esperienza. Scelgo poi un passaggio più adatto fra quelli già noti: cambiamento di primo livello. Per parlare di cambiamento del modo di imparare serve un’evidenza diversa.",
+          "takeaway": "Il primo livello modifica risposte; il livello zero non usa l’errore per modificarle."
+        },
+        {
+          "id": "secondo-terzo",
+          "title": "Deuteroapprendimento e trasformazione delle premesse",
+          "text": [
+            "L’apprendimento II, o deuteroapprendimento, modifica il modo in cui si apprende al primo livello: si acquisiscono aspettative sui contesti, strategie e abiti di interpretazione. Un allievo può imparare, oltre alle risposte, che in quel laboratorio è utile formulare ipotesi e controllarle; altrove può imparare che conviene soltanto indovinare ciò che l’adulto desidera. Entrambe sono acquisizioni, ma non entrambe hanno lo stesso valore educativo.",
+            "Questi processi iniziano nelle esperienze precoci e partecipano alla formazione del carattere. Il trasferimento richiede riconoscere una struttura pertinente in una nuova situazione: non segue automaticamente dall’aver imparato una strategia. Le aspettative possono diventare rigide, per esempio se ogni errore viene letto come una minaccia personale.",
+            "L’apprendimento III riguarda una trasformazione più profonda delle premesse che organizzano gli abiti e i contesti. Non è semplicemente imparare più velocemente, usare una nuova tecnica o ricevere una scossa emotiva. Nel modello è un cambiamento del modo di costruire il proprio sistema di significati. Un episodio isolato consente soltanto un’ipotesi, non una diagnosi certa del livello: occorre vedere la stabilità e l’ampiezza della riorganizzazione."
+          ],
+          "example": "Un’allieva comincia a confrontare strategie in tutte le esercitazioni: è un possibile cambiamento di secondo livello. Se rivede radicalmente l’idea che apprendere significhi dimostrare il proprio valore personale, si può discutere una trasformazione delle premesse; il solo racconto di un episodio non la dimostra.",
+          "takeaway": "II cambia il modo di apprendere; III cambia le premesse che organizzano quei modi.",
+          "table": {
+            "headers": [
+              "Livello",
+              "Che cosa cambia",
+              "Esempio orientativo"
+            ],
+            "rows": [
+              [
+                "0",
+                "Nessuna correzione della risposta",
+                "Ripeto senza usare l’errore"
+              ],
+              [
+                "I",
+                "Scelta della risposta",
+                "Correggo un passaggio"
+              ],
+              [
+                "II",
+                "Modo di apprendere e leggere il contesto",
+                "Imparo a verificare ipotesi"
+              ],
+              [
+                "III",
+                "Premesse del sistema di abiti",
+                "Riorganizzo ciò che per me significa imparare"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "metacognizione",
+          "title": "Educazione, diseducazione e abito riflessivo",
+          "text": [
+            "Non ogni apprendimento è educativo: si può imparare a escludere un compagno o a dipendere dall’approvazione. Valutare la crescita richiede criteri espliciti, come autonomia, responsabilità, capacità di cooperare e apertura a esperienze successive. La quantità di risposte ricordate non esaurisce il giudizio formativo. Anche un’abilità efficace può essere usata in una direzione diseducativa.",
+            "La metacognizione è conoscenza e regolazione del proprio apprendimento. Comprende riconoscere strategie, controllare la comprensione e valutare se occorre cambiare approccio. Dire “sono fatto così” congela un abito; chiedersi “in quali condizioni questa strategia funziona?” lo rende esaminabile. Nella prospettiva di Dewey la riflessione può diventare una disposizione abituale, capace di rivedere le altre disposizioni.",
+            "In una società che cambia occorre flessibilità, ma non abbandonare ogni abitudine a ogni novità. Una strategia va conservata o modificata in rapporto a obiettivi e prove. La personalità si comprende così nel rapporto fra disposizioni acquisite e intenzionalità riflessiva: ciò che abbiamo imparato ci orienta, ma possiamo interrogarlo. L’educazione amplia la capacità di fare esperienza, non soltanto il numero di compiti eseguiti."
+          ],
+          "example": "Dopo un quiz controllo quali errori riguardano concetti e quali lettura della consegna. Per i primi ricostruisco un confronto; per i secondi provo a riformulare la domanda. Poi verifico se ciascuna strategia riduce il problema individuato.",
+          "takeaway": "La riflessione rende gli abiti rivedibili e permette di giudicare il valore dell’apprendimento."
+        }
+      ],
+      "oral": {
+        "prompt": "Distingui i livelli di Bateson usando una sequenza sportiva e spiega perché imparare non significa sempre essere educati.",
+        "answer": "Una risposta ripetuta senza correzione esemplifica il livello zero. Correggere un passaggio fra alternative note è apprendimento I. Imparare a cercare feedback e confrontare strategie in contesti diversi suggerisce il II. Riorganizzare le premesse con cui si interpreta l’apprendimento può essere discusso al III, senza dedurlo da un singolo episodio. Il contesto e gli abiti appercettivi orientano il significato degli errori. Se la squadra impara a escludere, il cambiamento esiste ma contrasta con partecipazione e autonomia: il giudizio educativo richiede fini espliciti.",
+        "criteria": [
+          "Distingue risposta, strategia e premesse",
+          "Non confonde livelli con età o velocità",
+          "Collega abiti e contesto",
+          "Distingue cambiamento e valore educativo"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-morale",
+      "subject": "pedagogia",
+      "title": "Educare il carattere: Aristotele, Kant e Dewey",
+      "description": "Abitudini, ragioni e autonomia: tre modi di interpretare la formazione morale.",
+      "minutes": 16,
+      "bookIds": [],
+      "sources": [],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Virtù, esercizio e saggezza pratica",
+        "Kant: dalla disciplina all’autonomia",
+        "Massime, leggi e ragioni dell’azione",
+        "Il confronto e la riflessività come abito"
+      ],
+      "sections": [
+        {
+          "id": "aristotele",
+          "title": "Virtù, esercizio e saggezza pratica",
+          "text": [
+            "Per Aristotele le virtù etiche riguardano il carattere, come coraggio e temperanza; le virtù dianoetiche riguardano l’attività intellettuale. La virtù etica si forma attraverso pratica e abitudini, ma una sequenza ripetuta non è per questo virtuosa: contano la scelta, la disposizione della persona e la ragione. Un comportamento corretto per caso non basta a descrivere un carattere formato.",
+            "L’educazione iniziale associa piacere e dispiacere a modi di agire: si impara anche a provare soddisfazione per un’azione giusta e a riconoscere ciò che danneggia. Lodi e rimproveri devono quindi avere criteri coerenti; la finalità non è ottenere dipendenza dal premio, ma preparare una scelta consapevole. L’educazione morale comprende così affetti e condotte.",
+            "La phronesis, o saggezza pratica, giudica che cosa sia opportuno nella situazione. Il giusto mezzo non è una media aritmetica: il coraggio sta fra viltà e temerarietà, ma il gesto adeguato dipende dalle circostanze. Affrontare una difficoltà preparata e correre un rischio inutile non sono equivalenti. Gli abiti virtuosi rendono più disponibile l’azione ragionata, non la sostituiscono."
+          ],
+          "example": "Una ragazza teme una prova. L’istruttore propone una progressione sicura, riconosce il tentativo e discute quando fermarsi. Il coraggio consiste nell’affrontare un ostacolo valutato, non nell’ignorare ogni pericolo.",
+          "takeaway": "La virtù unisce disposizione, pratica e scelta ragionata nel contesto."
+        },
+        {
+          "id": "kant-percorso",
+          "title": "Kant: dalla disciplina all’autonomia",
+          "text": [
+            "Per Kant l’educazione prepara l’uso autonomo della ragione. Anomia, eteronomia e autonomia possono descrivere un percorso concettuale: mancanza di una regola riconosciuta, dipendenza da una regola esterna, riconoscimento razionale della legge morale. Non sono tre età biologiche universali né una scala con cui diagnosticare un bambino.",
+            "Nelle lezioni di pedagogia pubblicate nel 1803, educazione fisica indica cura e formazione delle capacità corporee e mentali; non significa soltanto esercizio ginnico. Include disciplina e attività libere o scolastiche che preparano l’uso delle facoltà. L’educazione pratica o morale considera la persona come essere libero, responsabile e capace di orientarsi secondo principi.",
+            "Disciplina limita l’impulso immediato; cultura sviluppa abilità e conoscenze; civilizzazione riguarda la convivenza e le maniere sociali; formazione morale riguarda la scelta di fini buoni. Essere abile o socialmente cortese non basta a essere moralmente autonomo. La guida esterna deve progressivamente lasciare spazio alla comprensione delle ragioni: un ordine eseguito per paura può essere conforme alla regola senza esprimere autonomia."
+          ],
+          "example": "Un gruppo prima rispetta il turno perché sorvegliato. In seguito discute perché la regola tutela la partecipazione e la applica anche in assenza dell’adulto. L’esempio illustra una direzione educativa, non una misura completa della moralità.",
+          "takeaway": "In Kant abilità, disciplina e buone maniere non esauriscono l’autonomia morale.",
+          "table": {
+            "headers": [
+              "Componente",
+              "Funzione"
+            ],
+            "rows": [
+              [
+                "Disciplina",
+                "Contenere impulsi e preparare l’uso della libertà"
+              ],
+              [
+                "Cultura",
+                "Acquisire conoscenze e abilità"
+              ],
+              [
+                "Civilizzazione",
+                "Orientarsi nella convivenza sociale"
+              ],
+              [
+                "Formazione morale",
+                "Scegliere fini e principi razionalmente giustificabili"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "massime",
+          "title": "Massime, leggi e ragioni dell’azione",
+          "text": [
+            "Una massima è un principio soggettivo di condotta: esprime il criterio secondo il quale scelgo di agire. Una legge pratica oggettiva pretende validità razionale universale; una regola concreta applica criteri a una situazione. “Quando mi conviene, inganno per vincere” è una massima possibile, ma formularla non la rende moralmente giusta.",
+            "Per Kant occorre chiedere se il principio dell’azione possa valere come legge universale. Il valore morale non dipende dalla semplice abitudine meccanica né dal vantaggio ottenuto. Il soggetto deve comprendere e scegliere il principio; perciò un’educazione che produce solo automatismi obbedienti manca il proprio fine. Dialogo e riflessione aiutano a passare da un comando subito a un criterio esaminato.",
+            "La Critica della ragion pratica considera il fondamento dell’autonomia; la Pedagogia affronta condizioni che preparano l’essere umano a esercitarla. Le due prospettive non vanno confuse: descrivere come si acquisisce autocontrollo non basta a fondare una legge morale. Anche una disciplina necessaria resta preparatoria e deve essere giustificata in rapporto alla libertà futura."
+          ],
+          "example": "Una persona rispetta il punteggio quando viene osservata ma lo altera da sola. Il problema non è solo eseguire la regola: è il principio che orienta la scelta quando manca il controllo esterno.",
+          "takeaway": "Massima è il principio soggettivo; la sua giustificazione morale richiede un esame razionale."
+        },
+        {
+          "id": "dewey",
+          "title": "Il confronto e la riflessività come abito",
+          "text": [
+            "Aristotele mette in risalto abiti virtuosi che preparano e sostengono il giudizio; Kant insiste sulla scelta autonoma secondo principi razionali. Il confronto non oppone semplicemente ripetizione cieca e ragione pura: Aristotele attribuisce un ruolo alla saggezza pratica, Kant riconosce condizioni educative e disciplina preparatoria. Le loro differenze riguardano soprattutto il modo di concepire il fondamento dell’agire morale.",
+            "Dewey offre una prospettiva nella quale riflettere può diventare un abito: sospendere la risposta immediata, identificare il problema, considerare alternative e conseguenze, provare una soluzione e rivederla. Spontaneità e riflessività non devono annullarsi. Una disposizione flessibile consente di agire senza ricominciare tutto da zero, ma anche di interrompere una routine quando produce problemi.",
+            "Educare il carattere significa allora lavorare sui modi abituali di sentire, pensare e fare, sostenendo un’intenzionalità capace di orientarli. Non basta chiedere “pensa prima”: occorrono tempo, strumenti e occasioni di confronto. La riflessione è educativa quando cambia il modo di affrontare una situazione, non quando diventa un discorso staccato dall’esperienza."
+          ],
+          "example": "Dopo un conflitto nel gioco si ricostruiscono fatti e interpretazioni, si confrontano due risposte possibili e si prova una nuova regola nel turno seguente. Il gruppo valuta se essa aumenta la partecipazione: la riflessione torna nell’azione.",
+          "takeaway": "L’abitudine alla riflessione permette di agire e di rivedere gli abiti.",
+          "flow": [
+            "Sospendere la risposta immediata",
+            "Ricostruire problema e ragioni",
+            "Confrontare alternative e conseguenze",
+            "Agire e verificare gli effetti"
+          ]
+        }
+      ],
+      "oral": {
+        "prompt": "Confronta Aristotele, Kant e Dewey sul caso di un’allieva che rispetta le regole solo quando viene osservata.",
+        "answer": "Aristotele invita a formare disposizioni virtuose con pratica, educazione affettiva e saggezza pratica: la sola conformità occasionale non basta. Kant chiede quale massima orienti la condotta e se la persona scelga per una ragione moralmente giustificabile, oltre al controllo esterno. Dewey propone esperienze nelle quali esaminare conseguenze e rendere abituale la riflessione. Una discussione del caso, seguita da responsabilità graduali e verifica degli effetti, può sostenere la crescita; nessun singolo gesto dimostra completamente il carattere.",
+        "criteria": [
+          "Distingue virtù, massima e abito riflessivo",
+          "Non riduce Aristotele a meccanismo",
+          "Distingue obbedienza e autonomia",
+          "Propone un’esperienza verificabile"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-affetti",
+      "subject": "pedagogia",
+      "title": "Educabilità affettiva: conflitti, giudizi e risposte",
+      "description": "Freud, Nussbaum e LeDoux aiutano a porre domande diverse sulle emozioni.",
+      "minutes": 14,
+      "bookIds": [],
+      "sources": [
+        "ledoux-intervista"
+      ],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Es, Io e Super-Io: un modello del conflitto",
+        "Emozioni come valutazioni: Nussbaum",
+        "Vie rapide e corticali: leggere bene il modello"
+      ],
+      "sections": [
+        {
+          "id": "freud",
+          "title": "Es, Io e Super-Io: un modello del conflitto",
+          "text": [
+            "Freud, fondatore della psicoanalisi, mette in evidenza processi inconsci, esperienze infantili e conflitti affettivi. Nel suo modello strutturale l’Es è sede delle pulsioni e segue il principio di piacere; l’Io media fra richieste pulsionali, realtà e richieste morali; il Super-Io comprende norme, divieti e ideali interiorizzati. L’Io non coincide interamente con la coscienza: comprende anche aspetti inconsci.",
+            "Il principio di realtà riguarda la possibilità di rinviare o modificare una soddisfazione tenendo conto delle condizioni. L’interiorizzazione delle figure educative contribuisce alla formazione del Super-Io. Il modello aiuta a leggere il conflitto fra desiderio, limite e ideale, ma non è una carta di tre aree anatomiche né una diagnosi ricavabile dal comportamento di un allievo.",
+            "Sul piano pedagogico invita a considerare vissuti e storia affettiva, oltre alla condotta visibile. Una repressione indiscriminata può trascurare il significato del conflitto; l’educazione viene interpretata come sostegno alla capacità dell’Io di mediare. L’educatore può ascoltare, porre limiti e aiutare a nominare un vissuto senza trasformare un normale incontro didattico in un’analisi clinica."
+          ],
+          "example": "Un ragazzo vuole reagire immediatamente a una sconfitta, teme il giudizio e cerca una risposta praticabile. Il modello freudiano permette di distinguere richieste in conflitto; non consente di misurare il suo Es o diagnosticare una patologia.",
+          "takeaway": "Es, Io e Super-Io sono istanze di un modello, non tre aree cerebrali."
+        },
+        {
+          "id": "nussbaum",
+          "title": "Emozioni come valutazioni: Nussbaum",
+          "text": [
+            "La contrapposizione fra ragione e passioni ha spesso suggerito che educare significhi dominare gli impulsi. Una prospettiva diversa considera la possibilità di comprendere e raffinare gli affetti. Nel modello a due momenti una prima reazione viene seguita da riflessione: è uno schema utile per progettare una pausa e una scelta, non una descrizione esaustiva di tutte le emozioni.",
+            "Martha Nussbaum, nella prospettiva cognitiva neostoica, interpreta le emozioni come giudizi di valore: indicano che persone, eventi e relazioni contano per la nostra vita. Un’emozione non è quindi sempre un ostacolo esterno alla ragione. Comprenderla richiede di esaminare che cosa considero importante e quali convinzioni sostengano la mia valutazione.",
+            "Educare gli affetti significa poter rivedere interpretazioni, riconoscere vulnerabilità e distinguere emozione da comportamento. Posso riconoscere la rabbia senza legittimare un’aggressione. Una convinzione può essere inesatta, mentre il vissuto rimane reale per chi lo prova. L’abito riflessivo sostiene questa distinzione: ascoltare, nominare, cercare ragioni, considerare altre letture e scegliere una risposta rispettosa."
+          ],
+          "example": "Un’allieva pensa che una mancata convocazione significhi “non valgo nulla”. Si distingue il fatto dalla valutazione globale, si ascolta il dispiacere e si cercano informazioni sui criteri. Non si ordina di essere felice né si conferma l’etichetta.",
+          "takeaway": "Comprendere un’emozione richiede esaminare ciò che conta e come viene interpretato."
+        },
+        {
+          "id": "ledoux",
+          "title": "Vie rapide e corticali: leggere bene il modello",
+          "text": [
+            "Gli studi associati a LeDoux hanno distinto, nel condizionamento avversivo, una via sensoriale relativamente diretta verso l’amigdala e una via che passa attraverso elaborazioni corticali. Lo schema classico si riassume come talamo → amigdala e talamo → corteccia sensoriale → amigdala. La via rapida non è definita dal passare prima attraverso la corteccia.",
+            "Questa distinzione non dimostra che ogni emozione abbia esattamente due fasi né che la via corticale equivalga automaticamente alla riflessione cosciente. LeDoux ha chiarito la necessità di distinguere circuiti che rilevano e gestiscono minacce dal sentimento cosciente di paura. Una risposta difensiva e il racconto soggettivo sono livelli diversi di analisi.",
+            "La conseguenza educativa è prudente: una reazione può precedere una valutazione deliberata e si possono costruire occasioni per riconsiderare il significato della situazione. Non si ricava però dal diagramma un metodo universale. Si osservano reazioni, si offre tempo, si esplorano interpretazioni e si valutano gli effetti del sostegno. Lo sviluppo dell’autocontrollo richiede pratica e contesto, non il comando generico di attivare una via cerebrale."
+          ],
+          "example": "Un rumore improvviso provoca un sussulto. Il successivo riconoscimento della fonte può modificare la risposta. Il caso illustra la differenza fra reazione ed esame della situazione, senza provare direttamente quali circuiti si siano attivati.",
+          "takeaway": "Via corticale non significa automaticamente coscienza; un modello neurale non prescrive da solo la didattica.",
+          "table": {
+            "headers": [
+              "Percorso schematico",
+              "Limite interpretativo"
+            ],
+            "rows": [
+              [
+                "Talamo → amigdala",
+                "Non è la spiegazione completa di ogni emozione"
+              ],
+              [
+                "Talamo → corteccia sensoriale → amigdala",
+                "Non equivale da solo a consapevolezza o giudizio morale"
+              ]
+            ]
+          }
+        }
+      ],
+      "oral": {
+        "prompt": "Dopo una sconfitta un allievo reagisce con rabbia. Confronta tre letture: Freud, Nussbaum e LeDoux.",
+        "answer": "Freud offre un modello del conflitto fra pulsioni, richieste interiorizzate e realtà, con l’Io come mediatore. Nussbaum invita a comprendere il valore minacciato e l’interpretazione della sconfitta: il vissuto può essere riconosciuto senza giustificare un’aggressione. LeDoux distingue elaborazioni della minaccia e sentimento cosciente, ma non permette di diagnosticare circuiti dal singolo comportamento. L’educatore pone un limite, ascolta e propone una rielaborazione, verificandone l’effetto senza assumere un ruolo clinico.",
+        "criteria": [
+          "Distingue modelli e livelli di spiegazione",
+          "Definisce correttamente le istanze freudiane",
+          "Collega emozione e valutazione",
+          "Evita deduzioni neurali dal solo comportamento"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-rousseau",
+      "subject": "pedagogia",
+      "title": "Rousseau: natura, esperienza e i cinque libri dell’Emilio",
+      "description": "Il progetto educativo e politico del 1762, dalla prima infanzia alla vita sociale.",
+      "minutes": 18,
+      "bookIds": [],
+      "sources": [],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Natura e società: il problema della libertà",
+        "Tre maestri e regia indiretta",
+        "Libri I e II: cure, sensi e movimento",
+        "Libri III e IV: utilità, lavoro e seconda nascita",
+        "Libro V e lettura critica dell’educazione naturale"
+      ],
+      "sections": [
+        {
+          "id": "societa",
+          "title": "Natura e società: il problema della libertà",
+          "text": [
+            "Rousseau (1712–1778) partecipa al dibattito illuministico ma critica l’idea che progresso delle conoscenze e progresso morale coincidano. La bontà originaria dell’essere umano è una tesi della sua filosofia, non un risultato sperimentale sul carattere di ogni bambino. Il confronto sociale, il lusso, l’apparenza e i bisogni artificiali possono allontanare la persona dalla propria autenticità.",
+            "Nel 1762 Il contratto sociale e l’Emilio affrontano problemi complementari. Il primo cerca un ordine civile legittimo nel quale libertà e uguaglianza si accordino con il bene comune e la volontà generale; il secondo costruisce un percorso di formazione della persona. Lo stato di natura è un riferimento teorico per criticare la società, non un’epoca da ripristinare semplicemente.",
+            "L’educazione naturale rispetta tempi e bisogni del bambino, proteggendolo inizialmente da convenzioni corruttrici per prepararlo a entrare nella società con giudizio autonomo. Sentimento e coscienza morale hanno un ruolo essenziale: la critica non elimina ogni uso della ragione, ma contesta la ragione al servizio dell’artificio e della competizione per l’approvazione."
+          ],
+          "example": "Far crescere un ragazzo capace di giudicare una moda competitiva non significa isolarlo per sempre: nel progetto rousseauiano la formazione prepara un rapporto più libero con la società.",
+          "takeaway": "Educazione e politica rispondono al problema comune di libertà, uguaglianza e convivenza."
+        },
+        {
+          "id": "maestri",
+          "title": "Tre maestri e regia indiretta",
+          "text": [
+            "Nell’Emilio l’educazione proviene da tre maestri. La natura è lo sviluppo degli organi e delle capacità; gli uomini guidano l’uso di queste capacità; le cose sono l’esperienza del mondo e delle conseguenze delle azioni. Il problema è renderli coerenti, prendendo lo sviluppo naturale come riferimento, anziché anticipare richieste astratte dell’adulto.",
+            "L’educazione negativa non significa dannosa o inesistente: evita imposizioni e insegnamenti prematuri, protegge e organizza condizioni nelle quali apprendere dall’esperienza. Il precettore ha una regia intensa ma indiretta: predispone situazioni e lascia che Emilio incontri conseguenze comprensibili. Questa libertà costruita contiene una tensione, perché il discente non vede sempre quanto l’adulto abbia organizzato il contesto.",
+            "La natura è anche ambiente fisico: campagna, movimento, esplorazione e vita semplice contrastano l’artificiosità attribuita alla città. Non segue che ogni ambiente naturale sia automaticamente sicuro o ogni città diseducativa. L’esempio storico va studiato nel suo senso pedagogico: partire da esperienza, corpo e sensi, senza trasformare l’opera in una prescrizione sanitaria contemporanea."
+          ],
+          "example": "Per studiare una distanza si propone di percorrere e confrontare due tragitti invece di iniziare da una definizione astratta. L’adulto prepara il problema; l’allievo osserva e ragiona sulle conseguenze della propria azione.",
+          "takeaway": "Educazione negativa è protezione e regia indiretta, non abbandono dell’allievo.",
+          "table": {
+            "headers": [
+              "Maestro",
+              "Contributo"
+            ],
+            "rows": [
+              [
+                "Natura",
+                "Sviluppo delle capacità"
+              ],
+              [
+                "Uomini",
+                "Guida nell’uso delle capacità"
+              ],
+              [
+                "Cose",
+                "Esperienza e conseguenze nel mondo"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "infanzia",
+          "title": "Libri I e II: cure, sensi e movimento",
+          "text": [
+            "L’Emilio comprende una prefazione e cinque libri ed è leggibile come romanzo pedagogico, costruzione ideale e riflessione teorica. Il primo libro riguarda la primissima infanzia, le cure e lo sviluppo corporeo e sensoriale. Rousseau valorizza cure materne e ruolo paterno, criticando il lusso e la delega educativa delle classi privilegiate; nel racconto la guida è affidata a un precettore.",
+            "Il bambino va sostenuto nell’uso delle proprie forze, senza abituarlo né alla sottomissione servile né a comandare gli altri. Movimento ed esplorazione permettono di conoscere spazio, distanze e possibilità del corpo. Queste indicazioni appartengono al progetto storico: non sostituiscono le conoscenze attuali sulla salute e sulle cure infantili.",
+            "Il secondo libro considera l’infanzia fino ai dodici anni e privilegia educazione dei sensi, gioco, azione e manualità. La felicità è collegata all’equilibrio fra desideri e possibilità. Il precettore costruisce esperienze affrontabili e non anticipa insegnamenti astratti. Il linguaggio accompagna il pensiero: aiuta a chiarire idee, comunicare intenzioni ed esprimere emozioni, anziché essere solo un insieme di parole da ripetere."
+          ],
+          "example": "Confrontare due lunghezze camminandole e poi descrivere la differenza collega corpo, percezione e linguaggio. L’allievo costruisce un significato prima di ripetere un’etichetta.",
+          "takeaway": "Nei primi due libri cure, sensi e azione precedono richieste astratte premature."
+        },
+        {
+          "id": "adolescenza",
+          "title": "Libri III e IV: utilità, lavoro e seconda nascita",
+          "text": [
+            "Il libro III riguarda, nello schema dell’opera, i dodici-quindici anni. La curiosità orienta la ricerca: si affrontano problemi, si osservano relazioni e si costruiscono strumenti di indagine. L’utilità delle conoscenze non coincide soltanto con guadagno economico: significa comprendere a che cosa servono e come permettono di agire. Il precettore evita di creare dipendenza dalle proprie risposte.",
+            "Il mestiere e il lavoro manuale hanno valore umano, sociale ed educativo: sviluppano abilità, autonomia e comprensione dell’interdipendenza. L’esperienza ha priorità rispetto allo studio libresco, ma l’obiettivo è costruire giudizio, non vietare per principio ogni conoscenza mediata.",
+            "Il libro IV considera i quindici-venti anni: l’adolescenza è descritta come seconda nascita, con sviluppo delle passioni e apertura agli altri. Amicizia, pietà, morale, affetti e religione entrano in primo piano. La religione naturale si fonda su coscienza e ragione e richiede maturazione del giudizio personale, invece di adesione acritica. Le fasce d’età sono l’architettura del progetto, non una legge universale dei ritmi individuali."
+          ],
+          "example": "Costruire un semplice attrezzo richiede misure, materiali e comprensione del lavoro altrui: illustra il valore formativo del fare. Discutere che cosa provi un compagno escluso sposta l’attenzione verso la formazione morale e affettiva.",
+          "takeaway": "III: indagine e utilità; IV: passioni, relazioni, morale e religione."
+        },
+        {
+          "id": "sofia",
+          "title": "Libro V e lettura critica dell’educazione naturale",
+          "text": [
+            "Il quinto libro presenta Sofia, futura moglie di Emilio, e affronta educazione sentimentale, matrimonio e responsabilità familiari e sociali. Rousseau propone un’educazione femminile differenziata, orientata soprattutto a maternità e famiglia. Qualità come cura, sensibilità, modestia e religiosità vengono collegate al ruolo assegnato alla donna.",
+            "Questo contenuto va conosciuto senza farlo diventare una prescrizione contemporanea. L’etichetta naturale è usata anche per un ordine gerarchico fra generi: emerge una tensione rispetto al progetto di libertà e autonomia. Ricostruire una teoria significa identificarne argomenti, contesto e limiti, non accettare necessariamente tutte le conclusioni.",
+            "Nel complesso Rousseau insiste sul valore del bambino, sui tempi di sviluppo, sull’esperienza diretta e sulla formazione di un giudizio indipendente dall’apparenza. Le differenze individuali richiedono di valorizzare potenzialità senza imporre un modello uniforme. La critica del lusso e dell’artificio sostiene una vita vicina ai bisogni, ma l’educazione finale mira alla convivenza. Per un’esposizione d’esame conviene collegare ogni libro al problema generale e poi discutere almeno una tensione."
+          ],
+          "example": "Una domanda chiede di valutare l’uguaglianza nell’Emilio. Una risposta completa ricorda l’autonomia di Emilio e confronta quel fine con il percorso subordinato assegnato a Sofia: descrizione storica e giudizio critico restano distinguibili.",
+          "takeaway": "Conoscere il libro V include riconoscere la tensione fra autonomia e gerarchia di genere.",
+          "table": {
+            "headers": [
+              "Libro",
+              "Nucleo"
+            ],
+            "rows": [
+              [
+                "I",
+                "Cure e primissima infanzia"
+              ],
+              [
+                "II",
+                "Sensi, movimento e autonomia infantile"
+              ],
+              [
+                "III",
+                "Indagine, utilità e mestiere"
+              ],
+              [
+                "IV",
+                "Passioni, morale e religione"
+              ],
+              [
+                "V",
+                "Sofia, famiglia e vita sociale"
+              ]
+            ]
+          }
+        }
+      ],
+      "oral": {
+        "prompt": "Presenta i cinque libri dell’Emilio collegandoli ai tre maestri e al problema natura-società. Discuti una tensione interna.",
+        "answer": "Natura, uomini e cose devono cooperare: sviluppo, guida ed esperienza. I primi due libri costruiscono cure, sensi e movimento; il terzo sviluppa indagine e lavoro utile; il quarto affronta passioni, morale e religione; il quinto introduce Sofia e la vita familiare e sociale. L’educazione negativa prepara condizioni e protegge da anticipazioni, con una forte regia indiretta. La protezione non mira a isolamento permanente. Due tensioni discutibili sono la libertà apparente entro la regia del precettore e la diversa autonomia attribuita a Emilio e Sofia.",
+        "criteria": [
+          "Ricostruisce tutti i cinque libri",
+          "Definisce i tre maestri e l’educazione negativa",
+          "Collega educazione e società",
+          "Discute una tensione senza cancellare il contesto"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-intelligenze",
+      "subject": "pedagogia",
+      "title": "Natura e ambiente: Helvétius e Gardner",
+      "description": "Confrontare paradigmi di educabilità senza trasformarli in etichette sugli studenti.",
+      "minutes": 14,
+      "bookIds": [],
+      "sources": [
+        "gardner-stili-2013"
+      ],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Helvétius: organizzare le condizioni dell’apprendere",
+        "Eredità, ambiente e personalizzazione",
+        "Intelligenze multiple e profili aperti"
+      ],
+      "sections": [
+        {
+          "id": "helvetius",
+          "title": "Helvétius: organizzare le condizioni dell’apprendere",
+          "text": [
+            "Helvétius attribuisce all’educazione e all’ambiente sociale un ruolo decisivo nella formazione di capacità e comportamenti. La mente giudica attraverso sensibilità e memoria: riceve impressioni, le conserva e ne confronta i rapporti. Le differenze dipendono soprattutto da esperienze e opportunità, anziché da doti considerate immutabili. È una posizione filosofica forte, da distinguere da una dimostrazione empirica di uguaglianza assoluta.",
+            "Educare significa organizzare condizioni favorevoli riducendo il peso del caso. Se un risultato è scarso, si esaminano occasioni e strumenti prima di attribuirlo a un limite naturale. L’educazione pubblica accessibile a tutti assume così un valore politico: sviluppare corpo, virtù e intelletto può contribuire alla felicità individuale e collettiva.",
+            "Nel confronto, Rousseau mette in primo piano lo sviluppo delle potenzialità naturali e il rispetto dei tempi; Helvétius insiste sulle condizioni esterne e sulla riforma educativa. Le etichette naturalista e culturalista servono a mettere a fuoco l’accento teorico, senza cancellare che entrambi discutano educazione e società. Nessuno dei due va ridotto allo slogan secondo cui l’insegnante non conta oppure può produrre qualsiasi risultato."
+          ],
+          "example": "Se due studenti hanno avuto opportunità molto diverse di praticare, attribuire subito il divario al talento trascura il problema posto da Helvétius. Occorre offrire condizioni di apprendimento e verificare che cosa cambia.",
+          "takeaway": "Helvétius sposta l’attenzione su esperienze, opportunità e organizzazione pubblica dell’educazione."
+        },
+        {
+          "id": "interazione",
+          "title": "Eredità, ambiente e personalizzazione",
+          "text": [
+            "Una prospettiva interazionista considera lo sviluppo come esito di rapporti complessi fra predisposizioni biologiche, esperienze e processi educativi. Natura e ambiente non sono due contenitori separati da sommare nella singola persona. Le condizioni possono favorire, ostacolare o cambiare l’espressione di capacità, mentre differenze individuali partecipano al modo di vivere le esperienze.",
+            "L’ereditabilità descrive differenze osservate in una popolazione e in determinate condizioni; non indica la percentuale dell’intelligenza di una persona prodotta dai suoi geni. La formula 80% genetica e 20% ambiente non è una legge universale: le stime dipendono da età, campioni e contesti. Anche una caratteristica con componente ereditaria può rispondere a cambiamenti ambientali.",
+            "Personalizzare non significa ricavare dal genotipo un percorso scolastico ideale. Si osservano competenze, interessi, bisogni e risposta agli aiuti; si varia l’accesso e si controlla l’effetto. Un ambiente ricco offre possibilità diversificate e occasioni di sviluppare capacità nuove, non soltanto di esercitare quelle già evidenti. Risultati modesti iniziali non fissano il futuro."
+          ],
+          "example": "Un’allieva comprende meglio una relazione quando può manipolare un modello e poi spiegarlo. Si usa il riscontro per scegliere il sostegno, senza concludere che abbia un genotipo che impedisce il linguaggio.",
+          "takeaway": "Interazione non è una percentuale personale; personalizzare richiede osservazione e verifica."
+        },
+        {
+          "id": "gardner",
+          "title": "Intelligenze multiple e profili aperti",
+          "text": [
+            "Gardner definisce l’intelligenza attraverso capacità di risolvere problemi e produrre risultati significativi in un contesto culturale. La formulazione iniziale distingue sette forme: linguistica, logico-matematica, spaziale, musicale, corporeo-cinestetica, intrapersonale e interpersonale. In seguito viene aggiunta la naturalistica. Il modello valorizza una pluralità di capacità relativamente autonome, sviluppate nell’incontro fra predisposizioni, esperienze e sistemi simbolici.",
+            "Intrapersonale riguarda la comprensione di sé; interpersonale quella delle altre persone e delle relazioni; corporeo-cinestetica l’uso organizzato del corpo. Un profilo è una combinazione dinamica, non un’etichetta esclusiva. La teoria delle intelligenze multiple non coincide con gli stili di apprendimento: identificare una capacità non dimostra che una persona debba ricevere ogni contenuto attraverso un unico canale.",
+            "L’impiego educativo prudente consiste nel diversificare rappresentazioni e compiti, verificando la comprensione. Non basta aggiungere musica a qualsiasi lezione per insegnare meglio. Conoscere i propri punti di forza può sostenere metacognizione e trasferimento, ma bisogna anche sviluppare competenze meno esercitate. Una teoria influente non rende automaticamente validati tutti i metodi proposti in suo nome."
+          ],
+          "example": "Per spiegare una tattica si possono usare una mappa, una descrizione e una prova pratica, controllando se lo studente comprende la stessa relazione. Il successo nel movimento non giustifica privarlo della spiegazione verbale.",
+          "takeaway": "Profilo di capacità non significa stile fisso né unico canale obbligatorio.",
+          "table": {
+            "headers": [
+              "Capacità",
+              "Esempio di attività"
+            ],
+            "rows": [
+              [
+                "Linguistica",
+                "Argomentare una scelta"
+              ],
+              [
+                "Logico-matematica",
+                "Ricostruire una relazione"
+              ],
+              [
+                "Spaziale",
+                "Leggere una disposizione"
+              ],
+              [
+                "Musicale",
+                "Organizzare ritmi"
+              ],
+              [
+                "Corporeo-cinestetica",
+                "Coordinare un gesto"
+              ],
+              [
+                "Intrapersonale",
+                "Riconoscere risorse e difficoltà"
+              ],
+              [
+                "Interpersonale",
+                "Comprendere una dinamica di gruppo"
+              ],
+              [
+                "Naturalistica",
+                "Distinguere elementi dell’ambiente naturale"
+              ]
+            ]
+          }
+        }
+      ],
+      "oral": {
+        "prompt": "Confronta Rousseau, Helvétius e una prospettiva interazionista, poi valuta l’uso delle intelligenze multiple nella progettazione.",
+        "answer": "Rousseau accentua potenzialità naturali e tempi; Helvétius opportunità e condizioni sociali. L’interazionismo considera il loro rapporto senza attribuire una percentuale genetica fissa a una persona. Gardner invita a considerare più capacità, ma un profilo non è un unico stile obbligatorio. Progetto compiti con accessi diversi, verifico comprensione e uso autonomo, rivedo i sostegni e coltivo anche capacità meno esercitate.",
+        "criteria": [
+          "Confronta i due paradigmi",
+          "Interpreta correttamente ereditabilità",
+          "Distingue intelligenze e stili",
+          "Propone verifiche della personalizzazione"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-esperienza",
+      "subject": "pedagogia",
+      "title": "Quando un’esperienza forma davvero",
+      "description": "Direzionalità, sistematicità e selettività: progettare effetti duraturi e rivederli.",
+      "minutes": 16,
+      "bookIds": [],
+      "sources": [],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Continuità e direzionalità",
+        "Sistematicità ed esperienze critiche",
+        "Selettività, interferenze e media",
+        "Un percorso e la sua verifica"
+      ],
+      "sections": [
+        {
+          "id": "direzione",
+          "title": "Continuità e direzionalità",
+          "text": [
+            "Il principio di continuità, nella prospettiva di Dewey, afferma che ogni esperienza incide su quelle successive: apre possibilità oppure le restringe. Non tutte le esperienze hanno però la stessa forza formativa e non ogni cambiamento è positivo. Per comprendere la formazione di abiti bisogna considerare condizioni, sequenza e significato delle attività.",
+            "La direzionalità è coerenza fra scopo educativo, valori dichiarati e modi concreti di agire. Se si dichiara cooperazione ma si premia esclusivamente chi esclude gli altri, il funzionamento dell’attività contraddice il fine. Uno scopo non è una frase decorativa: deve orientare regole, ruoli, feedback e criteri di valutazione.",
+            "L’educatore formula un’ipotesi: queste condizioni potrebbero sviluppare questa disposizione. Deve poi osservare gli effetti, perché intenzione e risultato non coincidono necessariamente. La direzionalità non autorizza a modellare passivamente la persona secondo un piano rigido: richiede ascolto e revisione, mantenendo chiaro il valore perseguito. Educere, condurre fuori, richiama proprio l’accompagnamento delle potenzialità attraverso relazione e ricerca di senso."
+          ],
+          "example": "Obiettivo: cooperare. Regola: il punto vale se ogni componente contribuisce con un ruolo accessibile. Riscontro: osservare chi partecipa davvero e discutere eventuali esclusioni. Il fine diventa verificabile nell’organizzazione.",
+          "takeaway": "Uno scopo educativo deve essere riconoscibile nel modo in cui l’attività funziona."
+        },
+        {
+          "id": "sistema",
+          "title": "Sistematicità ed esperienze critiche",
+          "text": [
+            "La sistematicità organizza un percorso continuativo anziché una serie di episodi scollegati. Durata, numero delle occasioni, distribuzione regolare e varietà delle situazioni contribuiscono a consolidare disposizioni. Il richiamo a Herbart mette in evidenza anche questa dimensione quantitativa: un’esperienza rara può non bastare a stabilizzare un abito.",
+            "La ripetizione utile non è semplice identità del gesto: occorre coerenza con lo scopo e possibilità di agire in circostanze diversificate. Lo sport può offrire occasioni per esercitare coraggio, ma non lo produce per il solo fatto di essere sport. Servono difficoltà affrontabili, significati condivisi e possibilità di riflettere sull’esperienza.",
+            "Anche lavoro, relazioni e tempo libero esercitano influenze formative senza un progetto intenzionale. La sistematicità favorisce la stabilizzazione ma non è sempre indispensabile: una singola esperienza critica può trasformare in profondità il modo di interpretare una situazione. Critica significa capace di segnare una discontinuità significativa; non implica che debba essere traumatica né che l’educatore debba provocare crisi."
+          ],
+          "example": "Quattro incontri propongono collaborazione in coppia, piccolo gruppo, ruoli scambiati e contesto nuovo. La continuità permette pratica; la variazione permette di osservare se la disposizione supera il primo gioco.",
+          "takeaway": "Sistematicità combina durata, frequenza e variazione; non esclude l’effetto di esperienze critiche."
+        },
+        {
+          "id": "selezione",
+          "title": "Selettività, interferenze e media",
+          "text": [
+            "La selettività è scelta e organizzazione delle esperienze in rapporto al fine. Bertin richiama l’interferenza formativa: le esperienze dell’educatore incontrano influenze precedenti e concomitanti, capaci di sostenerle o ostacolarle. Herbart sottolinea che un’esperienza di valore può essere sopraffatta se non trova continuità. Lo sfondo esperienziale modifica il senso di ciò che accade oggi.",
+            "Un gruppo che valorizza la violenza può contrastare un progetto di convivenza; messaggi familiari o mediatici possono smentire le regole condivise a scuola. Selettività significa rafforzare esperienze coerenti e ridurre interferenze, anche offrendo relazioni alternative positive. Non implica controllare ogni pensiero o isolare indiscriminatamente la persona.",
+            "Con media molteplici e personali, limitare l’esposizione non basta. Serve meta-azione: aiutare a interpretare, confrontare messaggi e riconoscere interessi e conseguenze. Il raccordo fra famiglia, scuola e territorio permette di discutere fini comuni e divergenze. Direzionalità, sistematicità e selettività devono quindi essere pensate insieme, senza trasformarle in garanzia automatica di successo."
+          ],
+          "example": "Una squadra lavora sul rispetto, mentre una chat premia gli insulti. Si concordano regole, si propongono modi alternativi di riconoscimento e si analizzano i messaggi. Vietare un solo canale senza discutere il significato lascerebbe intatto il problema.",
+          "takeaway": "Le esperienze si influenzano: selezionare richiede anche interpretazione critica e raccordo."
+        },
+        {
+          "id": "progettare",
+          "title": "Un percorso e la sua verifica",
+          "text": [
+            "Progettare significa rendere esplicito il rapporto fra bisogno, obiettivo, esperienza e verifica. Se voglio sviluppare responsabilità, devo indicare quali comportamenti e spiegazioni la rendano osservabile: rispettare un accordo, segnalare una difficoltà, assumere un ruolo e motivare una scelta. Il solo entusiasmo del gruppo non basta come evidenza.",
+            "Direzionalità richiede attività coerenti; sistematicità richiede un percorso distribuito; selettività richiede attenzione alle influenze che possono contraddirlo. Il raccordo formativo aggiunge coordinamento fra agenti: non tutti devono dire le stesse frasi, ma devono comprendere i fini e affrontare i messaggi incompatibili. Le ipotesi si correggono considerando la storia concreta della situazione.",
+            "La verifica confronta osservazioni in più momenti e, quando possibile, in una situazione diversa. Un miglioramento può dipendere anche da altre esperienze: non si attribuisce automaticamente tutto al progetto. Il fine è usare le informazioni per migliorare il sostegno e l’autonomia. Una rubrica con criteri comprensibili aiuta a distinguere partecipazione guidata, uso autonomo e trasferimento."
+          ],
+          "example": "Nel primo incontro si rilevano i turni; nel secondo si provano ruoli; nel terzo si scambiano; nel quarto il gruppo organizza un gioco nuovo. Se tutti partecipano solo quando l’adulto interviene, il progresso esiste ma l’autonomia resta da costruire.",
+          "takeaway": "Osservare progresso, autonomia e trasferimento permette di rivedere il progetto.",
+          "table": {
+            "headers": [
+              "Criterio",
+              "Evidenza da cercare"
+            ],
+            "rows": [
+              [
+                "Direzionalità",
+                "Regole e feedback coerenti con il fine"
+              ],
+              [
+                "Sistematicità",
+                "Occasioni distribuite e variate"
+              ],
+              [
+                "Selettività",
+                "Interferenze riconosciute e affrontate"
+              ],
+              [
+                "Autonomia",
+                "Uso con sostegni progressivamente ridotti"
+              ],
+              [
+                "Trasferimento",
+                "Uso pertinente in una situazione nuova"
+              ]
+            ]
+          }
+        }
+      ],
+      "oral": {
+        "prompt": "Progetta quattro incontri per favorire cooperazione usando le tre condizioni di formatività.",
+        "answer": "Definisco cooperazione in comportamenti osservabili e rilevo il punto iniziale. Organizzo ruoli accessibili coerenti con il fine, ripropongo occasioni regolari e variate, discuto influenze competitive o escludenti e cerco raccordo con gli altri adulti. Nei quattro incontri passo da guida a ruoli scambiati e organizzazione autonoma di un gioco nuovo. Registro partecipazione, richieste di aiuto e trasferimento. Un miglioramento è un dato utile, ma non dimostra da solo che ogni effetto dipenda dal progetto.",
+        "criteria": [
+          "Esplicita le tre condizioni",
+          "Allinea attività e obiettivo",
+          "Include verifica dell’autonomia",
+          "Evita una conclusione causale automatica"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-rete",
+      "subject": "pedagogia",
+      "title": "La relazione educativa: rete, significati e reciprocità",
+      "description": "Agenti, agenzie, transazione, autoazione e meta-azione nella vita quotidiana.",
+      "minutes": 16,
+      "bookIds": [],
+      "sources": [],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Uno a uno, uno a molti, molti a uno",
+        "Dalla trasmissione alla transazione",
+        "Autoazione e i due significati della meta-azione",
+        "Autenticità, accettazione ed empatia"
+      ],
+      "sections": [
+        {
+          "id": "agenzie",
+          "title": "Uno a uno, uno a molti, molti a uno",
+          "text": [
+            "Gli agenti educativi sono persone, come genitori, docenti e allenatori; le agenzie sono contesti organizzati, come famiglia, scuola e associazioni. Entrambi possono essere indicati come educatori, ma distinguere i livelli aiuta a capire chi agisce e quali condizioni istituzionali rendano possibile l’azione.",
+            "La relazione può essere uno a uno, un adulto con un allievo; uno a molti, un insegnante con un gruppo; molti a uno, più agenti e agenzie sulla stessa persona. Le interferenze possono emergere anche dentro una singola agenzia, fra due genitori o fra docenti. Famiglia e scuola incontrano lo stesso soggetto come figlio e come alunno: le esperienze non rimangono separate.",
+            "Famiglia, scuola, enti locali, associazioni e comunità religiose possono perseguire intenzionalmente fini educativi; pari e media producono influenze formative anche senza quel fine. L’intenzione non garantisce però esiti positivi e un’influenza informale non è necessariamente negativa. Sistematicità, raccordo formativo e selettività aiutano a rendere più coerente la rete, rispettando la pluralità delle persone."
+          ],
+          "example": "Il docente chiede collaborazione, l’allenatrice premia soltanto il singolo e i compagni deridono chi aiuta. L’allievo incontra una rete di messaggi contrastanti: analizzare soltanto una relazione non spiega il quadro.",
+          "takeaway": "Una persona partecipa a una rete di influenze, anche all’interno della stessa agenzia."
+        },
+        {
+          "id": "transazione",
+          "title": "Dalla trasmissione alla transazione",
+          "text": [
+            "La struttura triadica comprende educatore, educando e ambiente socioculturale: si incontrano saperi, pratiche e valori. L’educatore media l’accesso; l’educando interpreta e rielabora. La metafora del giardiniere mette in risalto condizioni e cura, ma la persona non è una pianta passiva. Non ogni trasmissione culturale è educativa: può anche impoverire autonomia ed esperienza.",
+            "Una concezione fortemente asimmetrica tratta l’educatore come agente e l’educando come paziente che subisce. Una relazione partecipativa considera entrambi attori, pur con responsabilità diverse. La circolarità indica che le risposte dell’uno modificano le azioni dell’altro. Ogni messaggio comunica contenuto e atteggiamento relazionale; le parti possono leggere diversamente la sequenza e considerarsi entrambe soltanto reattive.",
+            "La transazione, nel riferimento pragmatista a Dewey e nella discussione di Visalberghi, considera la relazione come unità primaria: ruoli e significati si definiscono al suo interno. Cambiano educando, educatore e relazione. La continuità delle esperienze trasforma aspettative e modi di comunicare; reciprocità non significa cancellare la maggiore responsabilità dell’adulto."
+          ],
+          "example": "“Rimprovero perché si ribella” e “mi ribello perché rimprovera” sono due letture dello stesso circuito. Descrivere la sequenza permette di modificare un passaggio invece di cercare soltanto chi avrebbe iniziato.",
+          "takeaway": "Entrambi partecipano alla relazione e possono cambiare, pur con responsabilità differenti."
+        },
+        {
+          "id": "significati",
+          "title": "Autoazione e i due significati della meta-azione",
+          "text": [
+            "Autoazione indica l’elaborazione interiore con cui ciascun partecipante interpreta lo scambio. Parole e gesti acquistano significato in rapporto alla storia comune e alle esperienze precedenti. La persona non reagisce soltanto a uno stimolo: attribuisce intenzioni, prova emozioni e sceglie una risposta. L’interpretazione può divergere dall’intenzione di chi ha parlato.",
+            "Meta-azione ha un primo significato: chiarire la comunicazione stessa. L’educatore esplicita un termine, riformula una consegna, chiarisce un’intenzione e verifica che cosa sia stato compreso. Il secondo significato è sostenere la costruzione del significato: domande guida, mappe e collegamenti aiutano l’allievo a riorganizzare una lettura inadeguata. È una funzione di scaffolding, con aiuti da ridurre progressivamente.",
+            "Transazione, autoazione e meta-azione non sono tre persone né tre fasi necessariamente isolate. Descrivono aspetti dello stesso processo: relazione che trasforma, interpretazione interna, intervento sulla comprensione. Un’azione utile richiede ascolto del significato effettivo, non soltanto ripetizione più forte del messaggio."
+          ],
+          "example": "Dico “controlla il movimento”; l’allieva sente un giudizio di incapacità. Chiarisco che intendo osservare un passaggio e le chiedo di riformularlo. Poi una domanda guida la aiuta a individuare quel passaggio da sola.",
+          "takeaway": "Meta-azione chiarisce il messaggio e sostiene la rielaborazione, senza sostituirsi per sempre all’allievo.",
+          "table": {
+            "headers": [
+              "Concetto",
+              "Domanda per leggere il caso"
+            ],
+            "rows": [
+              [
+                "Transazione",
+                "Come cambiano partecipanti e relazione?"
+              ],
+              [
+                "Autoazione",
+                "Quale significato costruisce ciascuno?"
+              ],
+              [
+                "Meta-azione",
+                "Come chiarire e sostenere la comprensione?"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "rogers",
+          "title": "Autenticità, accettazione ed empatia",
+          "text": [
+            "Nella prospettiva di Carl Rogers una relazione facilitante richiede autenticità, accettazione positiva e comprensione empatica. Autenticità è congruenza e comunicazione credibile, non scaricare ogni emozione sull’allievo. Accettazione riconosce il valore della persona senza dover approvare ogni comportamento. Empatia cerca di comprendere il suo punto di vista senza presumere di conoscerlo già.",
+            "Queste condizioni sostengono una comunicazione in cui entrambi danno e ricevono, pur restando l’adulto responsabile della cornice iniziale. Non sostituiscono la competenza didattica: ascoltare deve aiutare a rendere comprensibile il compito e a scegliere un sostegno pertinente. La partecipazione si verifica con ciò che l’allievo può realmente dire, comprendere e fare.",
+            "Una buona relazione permette di discutere anche il disaccordo. L’educatore può esprimere un limite con calma, riconoscere il vissuto e spiegare la ragione della decisione. Se l’allievo non comprende, il riscontro modifica il modo di insegnare: anche l’educatore apprende. Questo è un esempio concreto della reciprocità formativa, non un’inversione automatica dei ruoli."
+          ],
+          "example": "“Capisco che sei deluso; interrompiamo però gli insulti. Ricostruiamo che cosa è successo e scegliamo come riprendere.” Il messaggio riconosce la persona e il vissuto, ma mantiene un limite sulla condotta.",
+          "takeaway": "Accettare la persona non significa approvare ogni comportamento; empatia richiede verifica."
+        }
+      ],
+      "oral": {
+        "prompt": "Analizza un conflitto fra allenatrice, allieva e famiglia usando rete educativa, transazione, autoazione e meta-azione.",
+        "answer": "Considero agenti e agenzie sulla stessa persona e confronto i messaggi. Ricostruisco il circuito: il richiamo può essere interpretato come attacco e provocare chiusura, che a sua volta intensifica il richiamo. L’autoazione riguarda tali significati; la meta-azione chiarisce e sostiene una lettura diversa. Nella transazione anche l’allenatrice modifica le proprie aspettative. Autenticità, accettazione ed empatia sostengono il dialogo, mantenendo responsabilità, limiti e un obiettivo condiviso con la famiglia.",
+        "criteria": [
+          "Distingue agenti e agenzie",
+          "Ricostruisce il circuito senza causalità semplicistiche",
+          "Usa correttamente i tre concetti",
+          "Combina ascolto e responsabilità"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-autorita",
+      "subject": "pedagogia",
+      "title": "Autorità educativa, equità e conflitto",
+      "description": "Usare il potere come responsabilità e riconoscere le escalation relazionali.",
+      "minutes": 16,
+      "bookIds": [],
+      "sources": [],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Asimmetria, mandato e distribuzione delle risorse",
+        "Bateson: escalation simmetrica e complementare",
+        "Autoritarismo e abdicazione educativa",
+        "Fermezza, credibilità e autonomia"
+      ],
+      "sections": [
+        {
+          "id": "mandato",
+          "title": "Asimmetria, mandato e distribuzione delle risorse",
+          "text": [
+            "Una relazione può essere circolare e mantenere un’asimmetria: educatore ed educando si influenzano, ma l’educatore ha maggiore responsabilità nell’organizzazione e nella tutela del percorso. Il mandato sociale legittima una funzione, non concede potere illimitato. La deontologia educativa richiede di orientare l’autorità alla crescita e alla libertà della persona.",
+            "Nell’educazione si distribuiscono opportunità, aiuti, conoscenze, apprezzamenti e giudizi. Non tutti seguono lo stesso criterio: il sostegno va calibrato sul bisogno, mentre una valutazione della prestazione richiede criteri espliciti e prove pertinenti. Il richiamo a Don Milani invita a non trattare come uguali condizioni che uguali non sono. Dare più tempo a chi incontra una barriera non significa falsificare il risultato.",
+            "Il rapporto con famiglie e società può sostenere o ostacolare l’autorità istituzionale. La risposta non è richiedere obbedienza senza discussione, ma rendere trasparenti fini, responsabilità e criteri. Il potere educativo è un servizio: deve contribuire all’autonomia personale, sociale e professionale e poter essere valutato alla luce di quel fine."
+          ],
+          "example": "Due allievi svolgono lo stesso obiettivo con sostegni diversi. La rubrica resta esplicita; l’aiuto aggiuntivo rimuove una barriera. Equità degli accessi e correttezza della valutazione sono problemi collegati ma distinti.",
+          "takeaway": "Asimmetria significa responsabilità differenziata; equità non è identica distribuzione di ogni risorsa."
+        },
+        {
+          "id": "schismogenesi",
+          "title": "Bateson: escalation simmetrica e complementare",
+          "text": [
+            "Schismogenesi indica un processo in cui comportamenti reciproci amplificano una differenziazione e possono irrigidire il rapporto. In un’escalation simmetrica ciascuno risponde con una condotta dello stesso tipo: alla pretesa di dominio dell’uno l’altro oppone una pretesa più forte. In un’escalation complementare condotte diverse si rafforzano: più controllo incontra più sottomissione, che può incoraggiare ulteriore controllo.",
+            "Simmetria e complementarità non sono, da sole, sinonimi di conflitto o patologia. La lezione riguarda il rischio di escalation quando il rapporto diventa rigido. Una relazione mista può introdurre un correttivo: riconoscimento reciproco e possibilità di parola dentro una differenza dei ruoli, oppure limiti condivisi dentro una relazione paritaria.",
+            "Per interrompere un circuito bisogna descrivere sequenze, interpretazioni e conseguenze, invece di attribuire un’essenza aggressiva a una persona. Un educatore può ridurre l’intensificazione, chiarire una regola e offrire uno spazio di decisione. Non esiste una forma che garantisca automaticamente assenza di conflitti: l’equilibrio va costruito e osservato nel caso concreto."
+          ],
+          "example": "“Ti impongo di tacere” provoca “non puoi comandarmi”, seguito da minacce più forti: escalation simmetrica. Se ogni imposizione produce rinuncia e il controllo aumenta ancora, si descrive un’escalation complementare.",
+          "takeaway": "Il problema è l’escalation rigida, non la semplice presenza di ruoli simmetrici o complementari.",
+          "table": {
+            "headers": [
+              "Schema",
+              "Sequenza possibile"
+            ],
+            "rows": [
+              [
+                "Simmetrico in escalation",
+                "Pretesa → contropretesa più forte → intensificazione"
+              ],
+              [
+                "Complementare in escalation",
+                "Controllo → sottomissione → ulteriore controllo"
+              ],
+              [
+                "Correttivo misto",
+                "Responsabilità distinta + riconoscimento e parola reciproci"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "estremi",
+          "title": "Autoritarismo e abdicazione educativa",
+          "text": [
+            "La predominanza assoluta dell’educatore produce un modello autoritario: controllo, imposizione e scarsa attenzione alle esigenze dell’altro. Può favorire timore, passività, ribellione o identificazione con modi aggressivi. Sono rischi possibili, non esiti inevitabili diagnosticabili dalla singola scena. Il potere orientato a sé stesso perde la funzione educativa.",
+            "All’estremo opposto l’abdicazione dell’adulto lascia l’allievo senza riferimenti e senza un sostegno alla responsabilità. Una libertà intesa come assenza di ogni limite può non essere emancipante. In un gruppo, il ritiro dell’educatore non elimina i rapporti di potere: può favorire il predominio dei più forti e lasciare senza protezione chi dispone di meno risorse.",
+            "Nella discussione questi estremi vengono indicati come educazione autoritaria ed educazione anarchica. Il secondo termine descrive qui una rinuncia alla guida, non tutte le tradizioni politiche o pedagogiche libertarie. Per valutare una pratica bisogna chiedere se i partecipanti possano sviluppare giudizio, assumere responsabilità e rispettare la libertà altrui."
+          ],
+          "example": "L’adulto lascia scegliere sempre i capitani più popolari senza regole né confronto. Il gruppo sembra libero, ma alcuni non vengono mai scelti: l’assenza di guida ha lasciato operare un potere informale.",
+          "takeaway": "Rinunciare alla guida non elimina il potere: può trasferirlo ai più forti del gruppo."
+        },
+        {
+          "id": "autorevolezza",
+          "title": "Fermezza, credibilità e autonomia",
+          "text": [
+            "Autorevolezza è autorità sostenuta da competenza, coerenza, giustizia e fiducia. Non è semplice popolarità né capacità di suscitare paura. L’educatore testimonia i principi che propone, spiega decisioni e riconosce errori. Fermezza e pacatezza permettono di mantenere un limite senza umiliare.",
+            "La relazione implica rispetto verso l’educatore e verso l’educando: l’integrità della persona non è un mezzo negoziabile. Confronto, dialogo, negoziazione e mediazione sostituiscono l’idea di onnipotenza educativa. Non tutto deve essere deciso dall’allievo, ma occorre distinguere ciò che tutela la sicurezza e la dignità da ciò su cui può assumere decisioni progressive.",
+            "L’autorità riesce nel proprio fine quando rende meno necessaria la dipendenza dall’autorità stessa. Si verifica quindi se l’allievo comprende le ragioni, rispetta accordi anche senza controllo, sa discutere una regola e riconosce le conseguenze delle proprie scelte. Una relazione di fiducia può sostenere questo passaggio, purché non diventi obbedienza alla persona per compiacerla."
+          ],
+          "example": "L’allenatrice spiega un limite di sicurezza, ascolta l’obiezione e lascia al gruppo scegliere l’ordine delle attività. Il limite resta, ma una parte della responsabilità è realmente esercitata dagli allievi.",
+          "takeaway": "Autorevolezza combina competenza, rispetto e possibilità progressiva di decidere."
+        }
+      ],
+      "oral": {
+        "prompt": "Analizza una squadra in cui il controllo dell’allenatore aumenta insieme alla passività degli allievi. Proponi una revisione.",
+        "answer": "Descrivo una possibile escalation complementare, senza diagnosticare i partecipanti. Il mandato attribuisce responsabilità, non potere illimitato. Mantengo limiti motivati, distinguo supporti secondo bisogno e criteri di valutazione, introduco scelte reali e verifico comprensione e partecipazione. L’autorevolezza si fonda su competenza e coerenza. Evito sia minacce crescenti sia ritiro totale, che potrebbe consegnare il gruppo a poteri informali.",
+        "criteria": [
+          "Riconosce la configurazione complementare",
+          "Distingue mandato e arbitrio",
+          "Propone scelte e limiti concreti",
+          "Verifica autonomia e partecipazione"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-liberta",
+      "subject": "pedagogia",
+      "title": "Autorità e libertà: modelli a confronto",
+      "description": "Gentile, Lambruschini, Gramsci, Neill e Lapassade: argomenti e problemi aperti.",
+      "minutes": 16,
+      "bookIds": [],
+      "sources": [
+        "summerhill-autogestione"
+      ],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Gentile e Lambruschini: unità e accettazione",
+        "Gramsci: dalla formazione iniziale all’autonomia",
+        "Neill e Lapassade: libertà e istituzioni",
+        "Bertin: ipotesi situate e istituzioni democratiche"
+      ],
+      "sections": [
+        {
+          "id": "conciliazione",
+          "title": "Gentile e Lambruschini: unità e accettazione",
+          "text": [
+            "L’antinomia autorità-libertà è la tensione fra necessità di guida e formazione di un soggetto autonomo. Una soluzione non può limitarsi a cancellare uno dei poli. Il confronto storico distingue proposte che privilegiano l’autorità, proposte che privilegiano la libertà e tentativi di equilibrio situato.",
+            "Nella posizione idealista di Gentile la vera relazione educativa realizza un’unità spirituale: la volontà del maestro viene vissuta dall’allievo come espressione della propria coscienza. La critica pedagogica a questa conciliazione la considera astratta quando identifica idealmente le volontà senza mostrare come gestire divergenze e poteri reali. È una critica del modello, non la prova che ogni relazione concreta funzioni così.",
+            "La posizione spiritualista di Lambruschini valorizza l’accettazione dell’autorità attraverso il rapporto interpersonale, invece dell’imposizione con la forza. Resta però da distinguere adesione consapevole e suggestione: un allievo può seguire l’adulto perché lo ammira senza aver elaborato un giudizio. La qualità del rapporto va quindi valutata anche attraverso comprensione e possibilità di dissenso."
+          ],
+          "example": "Un ragazzo accetta ogni proposta del docente ammirato. La fiducia è una risorsa; per parlare di autonomia occorre verificare se sa spiegare una scelta e discuterne rispettosamente una diversa.",
+          "takeaway": "Accettazione dell’autorità e autonomia non sono automaticamente la stessa cosa."
+        },
+        {
+          "id": "gramsci",
+          "title": "Gramsci: dalla formazione iniziale all’autonomia",
+          "text": [
+            "Nel confronto proposto, Gramsci rappresenta una prospettiva in cui una prima formazione guidata e disciplinata deve rendere possibile una successiva fase di autonomia e creatività. L’intervento educativo ha il compito di liberare anche dai condizionamenti sociali: lasciare tutto alla spontaneità può conservare ciò che l’ambiente ha già imposto.",
+            "Il problema è il passaggio fra le fasi. Se il conformismo iniziale diventa assoluto, può cristallizzare abiti che rendono difficile il giudizio indipendente. Per questo la formazione comune va intesa come relativa e orientata a un fine emancipativo, non come obbedienza senza termine. L’autonomia non appare automaticamente quando l’adulto decide che è arrivato il momento.",
+            "Un’interpretazione operativa deve quindi indicare occasioni progressive di responsabilità, strumenti culturali e possibilità di rielaborare quanto appreso. L’obiettivo non è eliminare ogni apprendimento condiviso, ma farne una risorsa per comprendere e trasformare la propria condizione. La critica del modello riguarda le condizioni della transizione, che devono diventare esplicite e verificabili."
+          ],
+          "example": "Un corso insegna inizialmente strumenti comuni di analisi; poi gli studenti li usano per confrontare scelte e formulare un progetto. Se resta soltanto la ripetizione autorizzata, il passaggio all’autonomia non è dimostrato.",
+          "takeaway": "Una formazione guidata può preparare autonomia soltanto se il passaggio viene costruito."
+        },
+        {
+          "id": "autogestione",
+          "title": "Neill e Lapassade: libertà e istituzioni",
+          "text": [
+            "Libertà negativa significa libertà da vincoli o interferenze; libertà positiva indica capacità di autodeterminarsi responsabilmente. Le due dimensioni possono sostenersi, ma rimuovere un ordine non fornisce da solo strumenti, opportunità o capacità di scegliere. La questione educativa è rendere la libertà effettivamente esercitabile.",
+            "A. S. Neill, legato all’esperienza di Summerhill, valorizza autoregolazione, fiducia e libertà di essere sé stessi, anche rispetto alla frequenza delle lezioni. La libertà non equivale però a licenza di ledere gli altri: la scuola descrive un’autogestione con assemblee e regole condivise. La critica da discutere riguarda il rischio che una scelta apparentemente libera rimanga vincolata alle opportunità e ai condizionamenti precedenti.",
+            "Nel modello socioanalitico di Georges Lapassade, la trasformazione riguarda l’istituzione: gli educandi partecipano all’organizzazione e all’autogestione del lavoro. L’educatore riduce il monopolio decisionale e la trasmissione autoritaria. Non basta tuttavia ritirarsi: bisogna chiedere quali strumenti consentano partecipazione anche a chi ha meno risorse. Il confronto riguarda potere, condizioni di scelta e accesso al sapere, non la contrapposizione fra regole e caos."
+          ],
+          "example": "Un’assemblea decide le regole di un laboratorio. È autogestione se i partecipanti possono realmente comprendere e deliberare; se parlano sempre solo i più esperti, occorrono sostegni alla partecipazione.",
+          "takeaway": "Libertà da vincoli e libertà di scegliere richiedono anche condizioni e strumenti."
+        },
+        {
+          "id": "equilibrio",
+          "title": "Bertin: ipotesi situate e istituzioni democratiche",
+          "text": [
+            "Una soluzione equilibrata non è semplicemente metà autorità e metà libertà. L’educatore mantiene responsabilità, mentre l’educando esercita spazi crescenti di iniziativa. Negoziare significa cercare un accordo che consideri esigenze reciproche, distinguendo fini, limiti e scelte possibili. La direzione è una maggiore autonomia, non una dipendenza sempre più raffinata.",
+            "Nel richiamo a Bertin il modello scelto resta un’ipotesi di lavoro da giudicare nella situazione e nella sua storia. Età, competenze, rischi, relazioni precedenti e risorse possono richiedere sostegni differenti. La scelta viene verificata e rivista: nessun autore fornisce una formula applicabile senza interpretazione a ogni gruppo.",
+            "La struttura dell’istituzione conta. Educatori esclusi da ogni decisione possono incontrare ostacoli nel costruire relazioni democratiche; partecipazione degli adulti e degli allievi richiede procedure, trasparenza e possibilità di discutere. Una cornice democratica sostiene l’educazione democratica, ma non garantisce da sola che ogni singola interazione lo sia. L’analisi deve collegare livello personale e istituzionale."
+          ],
+          "example": "Il gruppo decide turni e ruoli entro un limite di sicurezza spiegato. Dopo due incontri valuta se tutti hanno avuto voce e modifica la procedura. L’accordo è una prova rivedibile, non una soluzione definitiva.",
+          "takeaway": "L’equilibrio è un’ipotesi situata, orientata a libertà responsabile e verificata negli effetti.",
+          "table": {
+            "headers": [
+              "Proposta",
+              "Questione critica"
+            ],
+            "rows": [
+              [
+                "Gentile",
+                "Unità ideale e divergenze reali"
+              ],
+              [
+                "Lambruschini",
+                "Accettazione o suggestione?"
+              ],
+              [
+                "Gramsci",
+                "Come costruire il passaggio all’autonomia?"
+              ],
+              [
+                "Neill",
+                "Libertà effettiva e condizionamenti"
+              ],
+              [
+                "Lapassade",
+                "Autogestione e strumenti per partecipare"
+              ],
+              [
+                "Bertin",
+                "Scelta situata e revisione dell’ipotesi"
+              ]
+            ]
+          }
+        }
+      ],
+      "oral": {
+        "prompt": "Confronta almeno tre soluzioni dell’antinomia autorità-libertà e proponi un equilibrio per un gruppo sportivo.",
+        "answer": "Gentile propone l’unità spirituale, ma resta il problema delle divergenze concrete. Lambruschini valorizza l’accettazione, da distinguere dalla suggestione. Gramsci collega guida iniziale e autonomia, rendendo cruciale la transizione. Neill e Lapassade valorizzano libertà e autogestione, con la questione delle condizioni effettive di scelta. In una prospettiva situata mantengo limiti motivati, attribuisco decisioni reali al gruppo e verifico voce, accesso e responsabilità, rivedendo la procedura.",
+        "criteria": [
+          "Ricostruisce almeno tre modelli",
+          "Formula una critica pertinente per ciascuno",
+          "Distingue libertà e assenza di regole",
+          "Propone un equilibrio verificabile"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-insegnare",
+      "subject": "pedagogia",
+      "title": "Comunicare per insegnare: che, come e a",
+      "description": "Conoscenze, abilità e abiti richiedono attività e verifiche coerenti.",
+      "minutes": 14,
+      "bookIds": [],
+      "sources": [],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Insegnamento e apprendimento si richiamano",
+        "Insegnare che, insegnare come, insegnare a",
+        "Riorganizzare significati senza provocare crisi"
+      ],
+      "sections": [
+        {
+          "id": "comunicazione",
+          "title": "Insegnamento e apprendimento si richiamano",
+          "text": [
+            "Laporta propone di considerare l’apprendimento dal lato dell’educando e la comunicazione dal lato dell’educatore. Questa distinzione mette in luce due funzioni, ma non esaurisce una relazione circolare: l’allievo comunica domande e interpretazioni, mentre l’educatore apprende dai riscontri e modifica il proprio insegnamento.",
+            "Insegnare è una forma di comunicazione connessa alla strutturazione delle condizioni per apprendere. Esporre correttamente un contenuto è necessario ma non sufficiente: occorre verificare che cosa venga compreso e utilizzato. Nel riferimento a Bateson, comunicazione e apprendimento possono essere studiati attraverso livelli logici; ciò suggerisce di allineare il tipo di intervento al cambiamento atteso.",
+            "Un obiettivo informativo, uno operativo e uno relativo a disposizioni richiedono prove diverse. Ascoltare una spiegazione sul gioco di squadra non dimostra saper cooperare; eseguire un gesto non dimostra saperne descrivere la regola. Il riscontro dell’allievo diventa informazione per l’educatore: se il compito non funziona, anche la comunicazione e le condizioni devono essere riesaminate."
+          ],
+          "example": "Dopo una spiegazione l’allievo ripete le parole ma non sa applicarle. L’educatrice introduce un esempio, chiede una scelta motivata e osserva la pratica. Il suo insegnamento cambia grazie al riscontro.",
+          "takeaway": "Comunicare non garantisce apprendimento: bisogna verificare il cambiamento atteso."
+        },
+        {
+          "id": "livelli",
+          "title": "Insegnare che, insegnare come, insegnare a",
+          "text": [
+            "Insegnare che riguarda conoscenze e informazioni: sapere che una regola ha un certo significato. Insegnare come riguarda abilità e procedure: saper svolgere un compito. Insegnare a riguarda disposizioni più generali, come essere disponibili al confronto o comportarsi responsabilmente. Per queste ultime servono esperienze ripetute, contesti e riflessione, non soltanto una definizione.",
+            "Una schematizzazione didattica accosta che, come e a rispettivamente ai livelli zero, I e II di Bateson. Va letta come ipotesi di corrispondenza, non identità rigorosa: il livello zero è definito dall’assenza di correzione della risposta, non dal fatto che una conoscenza sia dichiarativa. Apprendere un fatto correggendo un errore può appartenere al primo livello.",
+            "L’idea metodologica utile resta la coerenza: se voglio una procedura, organizzo dimostrazione, pratica e riscontro; se voglio un abito di responsabilità, offro ruoli e occasioni di scelta nel tempo. La valutazione deve interrogare il bersaglio reale. Sapere che si deve collaborare, saper svolgere un ruolo e assumere abitualmente responsabilità sono risultati collegati ma distinguibili."
+          ],
+          "example": "Conoscere la regola dei turni è un sapere che; organizzare materialmente una rotazione è un sapere come; considerare abitualmente la partecipazione altrui riguarda un imparare a. Un quiz verifica soprattutto conoscenze e ragionamenti, non certifica da solo un abito.",
+          "takeaway": "Conoscenza, abilità e disposizione richiedono evidenze diverse; la mappa con Bateson è orientativa.",
+          "table": {
+            "headers": [
+              "Obiettivo",
+              "Esperienza",
+              "Verifica"
+            ],
+            "rows": [
+              [
+                "Sapere che",
+                "Spiegazione e confronto di esempi",
+                "Definire e distinguere"
+              ],
+              [
+                "Sapere come",
+                "Dimostrazione e pratica",
+                "Eseguire e correggere"
+              ],
+              [
+                "Imparare a",
+                "Responsabilità e riflessione nel tempo",
+                "Osservare disposizioni in più contesti"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "dissonanza",
+          "title": "Riorganizzare significati senza provocare crisi",
+          "text": [
+            "Nel terzo livello di Bateson cambia l’organizzazione delle premesse con cui si costruiscono gli abiti. Un’esperienza che contraddice aspettative consolidate può aprire una revisione: ciò che prima sembrava naturale o inevitabile diventa discutibile. Non esiste però un insegnamento meccanico capace di produrre a comando questo livello.",
+            "La discussione pedagogica collega tale possibilità a esperienze dissonanti e, in alcuni contesti, a processi di rieducazione. Occorre sostenere la persona nell’interpretazione e nella ricostruzione di significati, non limitarsi a creare spaesamento. Una sorpresa, un errore o un disagio non dimostrano da soli una trasformazione profonda; possono anche richiedere protezione e chiarimento.",
+            "Un educatore propone alternative comprensibili e situazioni affrontabili, lasciando tempo e possibilità di parola. Non deve provocare umiliazioni o crisi per ottenere un presunto salto di livello. La prova educativa è nella possibilità di rivedere un modo rigido di comprendere e poi agire con maggiore autonomia, valutando la continuità del cambiamento e i limiti del proprio ruolo."
+          ],
+          "example": "Chi pensa che chiedere aiuto significhi essere incapace incontra un esperto che chiede feedback. La contraddizione può aprire una riflessione sulle proprie premesse, ma non autorizza a dichiarare automaticamente raggiunto il terzo livello.",
+          "takeaway": "La dissonanza può aprire una revisione; richiede sostegno e non garantisce apprendimento III."
+        }
+      ],
+      "oral": {
+        "prompt": "Progetta una microlezione che distingua sapere che, sapere come e imparare a. Spiega il limite del collegamento con Bateson.",
+        "answer": "Sul tema dei turni spiego il significato della regola, faccio costruire e correggere una rotazione, poi assegno responsabilità in più occasioni e discuto la partecipazione. Verifico separatamente definizione, procedura e disposizione. La corrispondenza con zero, I e II è una schematizzazione: il livello zero non equivale a ogni sapere dichiarativo. Un cambiamento profondo delle premesse richiede evidenze ulteriori e non può essere provocato semplicemente creando disagio.",
+        "criteria": [
+          "Allinea obiettivi e verifiche",
+          "Distingue i tre bersagli",
+          "Spiega il limite della corrispondenza",
+          "Non usa il disagio come prova di crescita"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-scuola-senso",
+      "subject": "pedagogia",
+      "title": "Scuola, identità e ricerca di senso",
+      "description": "Leggere la crisi educativa senza ridurre il disagio a una sola causa.",
+      "minutes": 16,
+      "bookIds": [],
+      "sources": [],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Vite accelerate e pensiero sbrigativo",
+        "Crisi dei valori: una tesi da discutere",
+        "Maieutica, istruzione e disagio pluricausale",
+        "Bauman, Mounier e solidarietà fra generazioni"
+      ],
+      "sections": [
+        {
+          "id": "accelerazione",
+          "title": "Vite accelerate e pensiero sbrigativo",
+          "text": [
+            "La riflessione sulla crisi educativa richiama l’accelerazione dei tempi: richieste continue, passaggi rapidi e pressione a rispondere possono ridurre lo spazio per interrogarsi. Contini usa l’idea di pensiero sbrigativo per criticare soluzioni che semplificano la complessità ed evitano la fatica del confronto. La critica non riguarda ogni risposta breve, ma l’abitudine a chiudere una domanda prima di averla compresa.",
+            "Una scuola orientata alla formazione deve organizzare anche tempi di attenzione, elaborazione e verifica. Ciò non richiede lezioni interminabili: una pausa mirata, una domanda ben costruita e un confronto fra due interpretazioni possono rendere riflessiva un’attività breve. Il problema è il rapporto fra tempo e qualità del processo, non la durata in sé.",
+            "Un orizzonte di senso collega ciò che si apprende a domande, valori e possibilità di vita. Per l’adolescente la domanda su chi sia e chi possa diventare rende significativo il rapporto con gli altri. L’educatore sostiene questa ricerca senza fornire un’identità prefabbricata, collegando conoscenza, impegno e responsabilità."
+          ],
+          "example": "Dopo un errore si evita la risposta immediata “non ti impegni”. Si chiede che cosa sia stato capito, quale strategia sia stata usata e quale ostacolo sia comparso. Il tempo aggiuntivo serve a formulare un problema più preciso.",
+          "takeaway": "Rallentare serve a comprendere e scegliere; la riflessione non coincide con la sola durata."
+        },
+        {
+          "id": "valori",
+          "title": "Crisi dei valori: una tesi da discutere",
+          "text": [
+            "Una linea di interpretazione collega la crisi educativa all’indebolimento di riferimenti come verità, giustizia, solidarietà, persona e responsabilità. Famiglia, Stato, scuola e istituzioni religiose non vengono più vissuti nello stesso modo come guide. È una tesi storico-filosofica da ricostruire, non una diagnosi unanime e misurata di tutta la società.",
+            "Nel dibattito compaiono nichilismo, relativismo e pensiero debole, con richiami a Nietzsche, Heidegger e Vattimo. Nichilismo riguarda il problema del venir meno o della critica dei valori fondanti; relativismo riguarda la dipendenza dei giudizi da prospettive e contesti. Non sono parole intercambiabili né dimostrano che ogni scelta personale sia puro gusto. La genealogia proposta è una lettura del problema, non una catena causale sperimentalmente provata.",
+            "La domanda pedagogica resta concreta: come costruire un riferimento di senso discutibile e condivisibile senza imporre un’adesione cieca? Il pluralismo può richiedere più argomentazione, non meno responsabilità. Un’esposizione accurata distingue posizione dell’autore, ragioni a sostegno, possibili obiezioni e conseguenze educative. Il disagio o l’abbandono non si spiegano con una sola etichetta filosofica."
+          ],
+          "example": "Due studenti motivano diversamente il valore del rispetto. La scuola può chiedere ragioni, conseguenze e coerenza delle condotte senza concludere che il disaccordo dimostri assenza di ogni valore.",
+          "takeaway": "Una tesi sulla crisi dei valori va argomentata; non sostituisce l’analisi delle condizioni concrete."
+        },
+        {
+          "id": "disagio",
+          "title": "Maieutica, istruzione e disagio pluricausale",
+          "text": [
+            "Una scuola che forma non si limita a somministrare nozioni. Lo stile maieutico sostiene domande e strumenti con cui l’allievo costruisce risposte, senza rinunciare alla competenza del docente. Conoscenze sociologiche e psicologiche aiutano a interpretare il contesto; non autorizzano a classificare rapidamente chi sia autentico e chi no. Il fine è sviluppare un pensiero critico, plurale e personale.",
+            "Disagio, disadattamento, dispersione e abbandono sono fenomeni distinti e complessi. Nel richiamo al pedagogista Giuseppe Vico, non vanno attribuiti soltanto alla scuola: condizioni sociali, familiari, culturali, economiche e psicologiche si intrecciano. La scuola può sostenere o aggravare difficoltà, ma la sola intenzione positiva non garantisce un intervento efficace.",
+            "Istruire ed educare devono essere collegati. Una spiegazione competente senza accesso, ascolto e attenzione alla partecipazione può lasciare ai margini chi incontra ostacoli. Viceversa, vicinanza emotiva senza strumenti culturali non basta. Famiglie, istituzioni e risorse territoriali devono essere coinvolte secondo i bisogni, evitando di attribuire una colpa generale a una forma familiare o a una classe sociale."
+          ],
+          "example": "Un’allieva manca spesso. Si esplorano orari, trasporti, vissuto nel gruppo, difficoltà di comprensione e risorse disponibili. Un compito accessibile e un raccordo con gli adulti possono aiutare; la causa non viene dedotta dalle sole assenze.",
+          "takeaway": "Il disagio richiede un’analisi di fattori intrecciati e unione di istruzione e cura educativa."
+        },
+        {
+          "id": "persona",
+          "title": "Bauman, Mounier e solidarietà fra generazioni",
+          "text": [
+            "L’immagine della società liquida di Bauman richiama instabilità di legami, riferimenti e progetti. Consumo, rapidità e incertezza possono rendere difficile costruire continuità. È una chiave interpretativa, non una descrizione identica di ogni famiglia. Forme monogenitoriali, ricomposte o altre configurazioni non sono di per sé prove di inadeguatezza educativa.",
+            "La riflessione sull’adultescenza mette a tema adulti che faticano ad assumere responsabilità e cercano una posizione indistinta rispetto ai figli. L’età biologica non garantisce competenza educativa; tuttavia non si può diagnosticare una famiglia dalla sola vicinanza affettiva. Conta se l’adulto sa offrire ascolto, limiti e sostegno senza delegare al minore le proprie responsabilità.",
+            "Nel personalismo di Mounier comunicazione, incarnazione e vocazione descrivono dimensioni della persona: relazione con gli altri, esistenza concreta e orientamento del proprio progetto. La formazione passa attraverso conoscenza di sé, impegno e dialogo. Solidarietà generazionale significa riconoscere risorse reciproche fra adulti e giovani, mantenendo responsabilità adeguate e aprendo la famiglia alla comunità."
+          ],
+          "example": "Un adulto può condividere un interesse con il figlio e restare responsabile delle decisioni necessarie. Il problema non è divertirsi insieme, ma lasciare al minore un peso decisionale o emotivo che non gli compete.",
+          "takeaway": "Legami e ruoli vanno valutati nelle pratiche, senza dedurre il disagio dalla forma della famiglia."
+        }
+      ],
+      "oral": {
+        "prompt": "Spiega come scuola e adulti possano sostenere identità e senso senza ridurre il disagio a una crisi morale unica.",
+        "answer": "Considero tempi accelerati e semplificazioni, ma analizzo anche barriere materiali, relazioni e comprensione. Presento la crisi dei valori come interpretazione discutibile, distinguendo nichilismo, relativismo e pluralismo. Una scuola maieutica collega saperi e domande personali e verifica gli effetti dei sostegni. Bauman aiuta a interrogare l’instabilità; Mounier richiama persona concreta, dialogo e progetto. La solidarietà generazionale unisce vicinanza e responsabilità senza stigmatizzare forme familiari.",
+        "criteria": [
+          "Distingue tesi filosofica e spiegazione causale",
+          "Considera fattori plurimi",
+          "Collega istruzione e relazione",
+          "Evita stereotipi su famiglie e generazioni"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-famiglia",
+      "subject": "pedagogia",
+      "title": "Famiglia: legami, comunicazione e reciprocità",
+      "description": "Affetti, responsabilità e dialogo nella prima agenzia di socializzazione.",
+      "minutes": 16,
+      "bookIds": [],
+      "sources": [],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Affettività, stabilità e progetto educativo",
+        "Comunicazione congruente e doppio legame",
+        "Il genitore quasi perfetto e il conflitto evolutivo",
+        "Famiglia aperta e solidarietà generazionale"
+      ],
+      "sections": [
+        {
+          "id": "legami",
+          "title": "Affettività, stabilità e progetto educativo",
+          "text": [
+            "La famiglia è una prima agenzia di socializzazione: offre linguaggi, modelli e strumenti per entrare in relazione. I legami contribuiscono alla costruzione dell’identità e continuano a influenzare il percorso di vita. Dalla seconda metà del Novecento trasformazioni sociali e culturali hanno modificato assetti e ruoli, senza eliminare funzioni affettive, sociali ed economiche.",
+            "Un progetto educativo familiare collega ascolto, condivisione e scelte responsabili. La reciprocità formativa significa che anche gli adulti possono crescere nel rapporto, non che adulti e minori abbiano identiche responsabilità. Nel richiamo a Vigna, affettività e legame si sostengono: la prima dà calore alla relazione, il secondo continuità e affidabilità. La stabilità non richiede assenza di qualsiasi conflitto.",
+            "Elia mette in evidenza l’apertura all’altro come occasione di crescita; il riferimento a Buber richiama incontro e condivisione. Valori comuni, libertà e intenzionalità educativa danno un orientamento al percorso. La qualità non si deduce dal nome o dalla forma del nucleo, ma da come si tutelano persone, relazioni e possibilità di sviluppo."
+          ],
+          "example": "Dopo un disaccordo, un adulto torna sul dialogo e mantiene un impegno preso. Il legame offre continuità anche quando l’emozione del momento cambia; l’ascolto impedisce che la stabilità diventi rigidità.",
+          "takeaway": "Affetti e legami si sostengono: calore, continuità e responsabilità rendono possibile la reciprocità."
+        },
+        {
+          "id": "doppio-legame",
+          "title": "Comunicazione congruente e doppio legame",
+          "text": [
+            "La scuola di Palo Alto ha studiato le conseguenze relazionali della comunicazione. Parole, tono, gesti e contesto possono sostenersi oppure contraddirsi. La frase “puoi parlarmi” accompagnata da sistematica derisione trasmette un messaggio relazionale diverso da quello letterale. Gli scambi possono alimentare fiducia o rendere difficile esprimere una difficoltà.",
+            "Il doppio legame, nel modello storico, non è ogni contraddizione occasionale. Riguarda messaggi incompatibili su livelli diversi entro una relazione significativa, ripetuti in condizioni in cui è difficile sottrarsi o chiarire la contraddizione. Non è corretto diagnosticare una patologia o attribuirne la causa a una famiglia sulla base di una frase. Il concetto serve qui a leggere ostacoli comunicativi con precisione.",
+            "Un intervento educativo rende possibile la meta-comunicazione: parlare del modo in cui ci si sta parlando. Si esplicita il contrasto, si ascolta come il messaggio viene ricevuto e si cerca una risposta coerente. L’adulto può riconoscere un’incongruenza senza perdere autorevolezza; la riparazione mostra responsabilità. La qualità va osservata nel tempo, non in una formula verbale isolata."
+          ],
+          "example": "“Dimmi sinceramente cosa pensi”, seguito ogni volta da una punizione per il disaccordo, crea un vincolo contraddittorio. Una riparazione richiede cambiare anche la risposta al dissenso, non soltanto ripetere l’invito a parlare.",
+          "takeaway": "Una contraddizione isolata non basta a definire doppio legame; servono contesto e dinamica relazionale."
+        },
+        {
+          "id": "genitori",
+          "title": "Il genitore quasi perfetto e il conflitto evolutivo",
+          "text": [
+            "La formula del genitore quasi perfetto richiama un compito realistico: accogliere l’unicità del figlio, ascoltare, offrire fiducia e strumenti, condividere esperienze di gioia, dolore e speranza. Non richiede infallibilità. Giustizia, speranza e amore diventano pratiche educative attraverso attenzione, empatia e disponibilità a rivedere le proprie risposte.",
+            "L’adolescente cerca affetto e sicurezza, ma sperimenta anche distanza e autonomia. Conflitti, distacchi e ritorni possono accompagnare la crescita; non ogni disaccordo indica fallimento. Gli adulti sono chiamati ad accogliere cambiamenti e a cercare soluzioni, distinguendo comprensione e rinuncia alle responsabilità. La relazione conserva un rispetto bidirezionale.",
+            "Stili autoritari o eccessivamente permissivi possono comportare rischi, ma non determinano meccanicamente una personalità. Una guida autorevole collega limiti motivati e vicinanza emotiva. L’iperprotezione può restringere esperienze e decisioni; l’immagine del genitore-amico diventa problematica quando nasconde abdicazione. È il funzionamento del rapporto, non il soprannome, a dover essere valutato."
+          ],
+          "example": "Un adolescente chiede di organizzare un’attività. L’adulto discute condizioni, responsabilità e un controllo concordato, invece di vietare tutto o lasciare ogni onere al ragazzo. Dopo l’esperienza valutano insieme ciò che ha funzionato.",
+          "takeaway": "Una guida affidabile può riconoscere errori e conflitti, mantenendo ascolto e responsabilità."
+        },
+        {
+          "id": "generazioni",
+          "title": "Famiglia aperta e solidarietà generazionale",
+          "text": [
+            "La famiglia può diventare una risorsa educativa anche aprendosi alla comunità. Scambi, associazioni, scuola e relazioni di vicinato offrono modelli e occasioni ulteriori. Una chiusura difensiva permanente può presentare il mondo solo come minaccia e ridurre esperienze di responsabilità. Apertura non significa assenza di protezione, ma scelta di relazioni e sostegni adeguati.",
+            "La solidarietà generazionale riconosce che adulti e minori possono essere risorse reciproche. Gli adulti offrono continuità, testimonianza e responsabilità; i giovani portano domande ed esperienze nuove. L’asimmetria non autorizza svalutazione, mentre la reciprocità non trasferisce al minore la cura dei problemi dell’adulto.",
+            "Tempi e spazi per educare devono diventare concreti: un momento di confronto, un impegno mantenuto, una partecipazione condivisa. Le condizioni economiche e di lavoro possono rendere difficile questa organizzazione: l’analisi non deve ridursi a colpevolizzare chi dispone di meno tempo. Reti accessibili e collaborazione con la scuola possono ampliare le possibilità, rispettando la dignità e la storia delle famiglie."
+          ],
+          "example": "Una famiglia con turni di lavoro complessi concorda con la scuola un canale asincrono e partecipa quando può a un’attività del quartiere. L’apertura si realizza con condizioni accessibili, non misurando l’affetto dal numero di presenze a una riunione.",
+          "takeaway": "Solidarietà e apertura richiedono opportunità concrete, rispetto dei ruoli e accessibilità."
+        }
+      ],
+      "oral": {
+        "prompt": "Analizza una relazione familiare con conflitti sulla scuola, distinguendo legami, comunicazione e autonomia.",
+        "answer": "La famiglia offre modelli di socializzazione e continuità, ma può attraversare conflitti senza perdere ogni funzione educativa. Esamino parole, comportamenti e possibilità di chiarire incongruenze, senza diagnosticare un doppio legame da una frase. Una guida quasi perfetta ascolta, riconosce errori e mantiene limiti motivati. Costruisco spazi di autonomia e raccordi accessibili con la comunità, rispettando vincoli di tempo e responsabilità generazionali.",
+        "criteria": [
+          "Collega affettività e stabilità",
+          "Usa con precisione il doppio legame",
+          "Propone autonomia sostenuta",
+          "Considera risorse e vincoli della famiglia"
+        ]
+      }
+    },
+    {
+      "id": "pedagogia-alleanza",
+      "subject": "pedagogia",
+      "title": "Scuola e famiglia: aspettative, valutazione e alleanza",
+      "description": "Comprendere sfiducia e speranze di riscatto per costruire un progetto condiviso.",
+      "minutes": 14,
+      "bookIds": [],
+      "sources": [],
+      "prerequisites": [
+        "pedagogia-fondamenti"
+      ],
+      "objectives": [
+        "Storie familiari e significato dello studio",
+        "Scolarizzazione, partecipazione e rischio di stigma",
+        "Da sfiducia o attese assolute a un’alleanza concreta"
+      ],
+      "sections": [
+        {
+          "id": "storie",
+          "title": "Storie familiari e significato dello studio",
+          "text": [
+            "L’ambiente umano è fatto soprattutto di relazioni, i cui effetti non sono interamente prevedibili. La famiglia contribuisce all’immagine di sé e al modo di vivere la scuola attraverso comportamenti, racconti e aspettative. Contano l’esperienza scolastica dei genitori, il loro orientamento verso la vita sociale e il significato attribuito al futuro dei figli.",
+            "Valori espliciti e impliciti possono divergere: si può dichiarare che studiare è importante e contemporaneamente comunicare che ogni sforzo è inutile. L’esperienza di dipendere da condizioni poco controllabili può sostenere una percezione eterodiretta della vita, come se caso o destino sociale decidessero tutto. Ciò può ridurre fiducia e motivazione, ma non descrive automaticamente una classe sociale.",
+            "Le difficoltà materiali incidono su opportunità e attese; non permettono però di assegnare valori scolastici uniformi a tutti i gruppi. La riflessione pedagogica deve capire il caso e rendere riconoscibili possibilità d’azione, senza promettere che il solo impegno elimini ogni barriera. Ascoltare la storia aiuta a distinguere disinteresse, sfiducia e vincoli concreti."
+          ],
+          "example": "Un genitore dice che il diploma non cambierà nulla perché ha vissuto esclusione lavorativa. Prima di chiamarlo disinteressato, si riconosce la storia e si discutono opportunità e limiti reali del percorso del figlio.",
+          "takeaway": "Le aspettative hanno una storia; condizione sociale e atteggiamento scolastico non coincidono automaticamente."
+        },
+        {
+          "id": "valutazione",
+          "title": "Scolarizzazione, partecipazione e rischio di stigma",
+          "text": [
+            "L’espansione della scolarizzazione nel dopoguerra ha modificato accesso all’istruzione e aspettative familiari. L’interesse per lo studio si è diffuso fra ceti diversi, ma opportunità e partecipazione restano differenziate. Riconoscere il valore dell’alfabetizzazione o dell’obbligo scolastico non significa poter partecipare a tutte le attività proposte dall’istituzione.",
+            "La continuità della frequenza può incontrare difficoltà nei passaggi scolastici e nei territori; senza dati datati non si trasformano questi richiami in percentuali attuali. Anche nella primaria aspettative e sostegni variano. Vissuti di successo o insuccesso dei genitori possono alimentare desiderio di riscatto oppure percezione di ostacoli insuperabili.",
+            "La valutazione di una prestazione può essere ricevuta come giudizio sull’intera persona e sulla famiglia. Pregiudizi legati allo svantaggio possono a loro volta orientare le aspettative della scuola. Occorre rendere chiari oggetto, criteri e possibilità di miglioramento: un risultato insufficiente non definisce il valore umano né il destino sociale dell’allievo. La valutazione deve fornire informazioni per il percorso."
+          ],
+          "example": "Invece di “non è portato, come la sua famiglia”, il docente descrive quale relazione non sia stata compresa, mostra un esempio e concorda una verifica successiva. Il giudizio riguarda una prestazione e apre un intervento.",
+          "takeaway": "Valutare una prestazione non significa etichettare persona, famiglia o futuro."
+        },
+        {
+          "id": "dialogo",
+          "title": "Da sfiducia o attese assolute a un’alleanza concreta",
+          "text": [
+            "La scuola può essere percepita come parte di un sistema che esclude oppure come via quasi automatica di riscatto. Anche una fiducia molto alta può convivere con scarsa partecipazione: delegare tutto all’istituzione non equivale a collaborare. I titoli certificano percorsi e qualifiche, ma non garantiscono da soli ogni opportunità futura.",
+            "Un dialogo positivo permette di rileggere esperienze precedenti di insuccesso o abbandono e di distinguere la storia dell’adulto dal percorso del figlio. Non si chiede di dimenticare i torti né di accettare acriticamente la scuola. Si costruiscono obiettivi condivisi, criteri comprensibili, canali di comunicazione e impegni realistici.",
+            "Un’alleanza educativa può seguire quattro passaggi: ascoltare le diverse letture; identificare bisogno e risorse; concordare azioni e responsabilità; verificare e rivedere gli effetti. La scuola deve interrogare anche le proprie barriere e i propri pregiudizi. L’obiettivo è aumentare opportunità di crescita, non dimostrare quale parte abbia sempre ragione. Le informazioni raccolte vanno usate con rispetto, evitando di trasformare un colloquio in giudizio sulla dignità familiare."
+          ],
+          "example": "Famiglia e docente concordano un obiettivo di comprensione, un materiale accessibile e un breve riscontro dopo due settimane. Il genitore non deve sostituirsi al docente; il docente non presume che la famiglia disponga di tempo e competenze illimitati.",
+          "takeaway": "Alleanza significa obiettivi, responsabilità e verifica condivisi, oltre la fiducia generica.",
+          "flow": [
+            "Ascoltare vissuti e interpretazioni",
+            "Definire bisogno, risorse e obiettivo",
+            "Concordare azioni e responsabilità realistiche",
+            "Verificare gli effetti e rivedere l’accordo"
+          ]
+        }
+      ],
+      "oral": {
+        "prompt": "Una famiglia considera la scuola inutile; un’altra pensa che il titolo garantisca successo e delega tutto. Come costruire un’alleanza?",
+        "answer": "In entrambi i casi ascolto storia, aspettative e vincoli senza etichettare. Distinguo opportunità effettive e promesse assolute, chiarisco che la valutazione riguarda prestazioni e non dignità. Concordo un obiettivo comprensibile, materiali accessibili, responsabilità realistiche e una verifica. Esamino anche barriere e pregiudizi della scuola. L’alleanza si misura nella possibilità di agire e rivedere il percorso, non nella sola dichiarazione di fiducia.",
+        "criteria": [
+          "Interpreta sfiducia e delega senza stereotipi",
+          "Distingue certificazione e successo garantito",
+          "Propone azioni e responsabilità concrete",
+          "Include revisione e responsabilità della scuola"
+        ]
+      }
     }
   ],
   "sources": [
@@ -32664,6 +33987,27 @@
       "url": "https://uniba.coursecatalogue.cineca.it/corsi/2026/11437/insegnamenti/2026/62179/2026/9999?schemaid=40224#1",
       "checked": "2026-11-05",
       "scope": "Letti contenuti (17 voci biologiche e 10 biochimiche), obiettivi, testi e verifica nella risposta pubblica del catalogo. La verifica descrive scritto con sufficienza separata nei due moduli; il campo generale riporta ancora Orale. Confronto editoriale in current-programme-audit.json."
+    },
+    {
+      "id": "gardner-stili-2013",
+      "title": "Howard Gardner · Multiple Intelligences Are Not Learning Styles",
+      "url": "https://www.gse.harvard.edu/ideas/news/13/10/multiple-intelligences-are-not-learning-styles",
+      "scope": "Chiarimento dell’autore sulla distinzione fra intelligenze multiple e stili di apprendimento; non è il manuale del corso.",
+      "checked": "2026-11-26"
+    },
+    {
+      "id": "ledoux-intervista",
+      "title": "Joseph LeDoux · Intervista su emozioni e circuiti della minaccia",
+      "url": "https://emotionresearcher.com/interview-with-joe-ledoux/",
+      "scope": "Chiarimenti dell’autore su vie corticali, risposte difensive e sentimento cosciente. Approfondimento in inglese.",
+      "checked": "2026-11-26"
+    },
+    {
+      "id": "summerhill-autogestione",
+      "title": "Summerhill · Self Government",
+      "url": "https://www.summerhillschool.co.uk/self-government/",
+      "scope": "Descrizione della scuola: assemblea e autogestione; serve a distinguere libertà e assenza di regole.",
+      "checked": "2026-11-26"
     }
   ],
   "curriculum": {
@@ -35268,9 +36612,23 @@
             "pedagogia-autori",
             "pedagogia-comunita",
             "pedagogia-progetto",
-            "pedagogia-caso-esteso"
+            "pedagogia-caso-esteso",
+            "pedagogia-opportunita",
+            "pedagogia-abiti",
+            "pedagogia-morale",
+            "pedagogia-affetti",
+            "pedagogia-rousseau",
+            "pedagogia-intelligenze",
+            "pedagogia-esperienza",
+            "pedagogia-rete",
+            "pedagogia-autorita",
+            "pedagogia-liberta",
+            "pedagogia-insegnare",
+            "pedagogia-scuola-senso",
+            "pedagogia-famiglia",
+            "pedagogia-alleanza"
           ],
-          "coverage": "Lezioni ampliate attraverso le due presentazioni di Pedagogia generale: cura, statuto disciplinare, storia, formazione, metafore e apprendimento. Il confronto delle dispense è registrato separatamente; il programma corrente e gli altri materiali restano da verificare."
+          "coverage": "Percorso con fondamenti, storia, cura, educabilità, Rousseau, formazione morale e affettiva, relazione, autorità/libertà, scuola e famiglia. Integrate le quattro parti fornite: I e II già presenti, III e IV ampliate in 14 capitoli con casi, tabelle e quiz. La corrispondenza al programma corrente e alle letture monografiche resta da verificare."
         },
         {
           "id": "didattica",
@@ -35923,10 +37281,63 @@
               "pedagogia-cultura-apprendere/forme",
               "pedagogia-cultura-apprendere/neuroscienze",
               "pedagogia-cultura-apprendere/emozioni",
-              "pedagogia-cultura-apprendere/trasmissione"
+              "pedagogia-cultura-apprendere/trasmissione",
+              "pedagogia-opportunita/partecipare",
+              "pedagogia-opportunita/poverta",
+              "pedagogia-opportunita/itard",
+              "pedagogia-opportunita/aspettative",
+              "pedagogia-abiti/disposizioni",
+              "pedagogia-abiti/zero-primo",
+              "pedagogia-abiti/secondo-terzo",
+              "pedagogia-abiti/metacognizione",
+              "pedagogia-morale/aristotele",
+              "pedagogia-morale/kant-percorso",
+              "pedagogia-morale/massime",
+              "pedagogia-morale/dewey",
+              "pedagogia-affetti/freud",
+              "pedagogia-affetti/nussbaum",
+              "pedagogia-affetti/ledoux",
+              "pedagogia-rousseau/societa",
+              "pedagogia-rousseau/maestri",
+              "pedagogia-rousseau/infanzia",
+              "pedagogia-rousseau/adolescenza",
+              "pedagogia-rousseau/sofia",
+              "pedagogia-intelligenze/helvetius",
+              "pedagogia-intelligenze/interazione",
+              "pedagogia-intelligenze/gardner",
+              "pedagogia-esperienza/direzione",
+              "pedagogia-esperienza/sistema",
+              "pedagogia-esperienza/selezione",
+              "pedagogia-esperienza/progettare",
+              "pedagogia-rete/agenzie",
+              "pedagogia-rete/transazione",
+              "pedagogia-rete/significati",
+              "pedagogia-rete/rogers",
+              "pedagogia-autorita/mandato",
+              "pedagogia-autorita/schismogenesi",
+              "pedagogia-autorita/estremi",
+              "pedagogia-autorita/autorevolezza",
+              "pedagogia-liberta/conciliazione",
+              "pedagogia-liberta/gramsci",
+              "pedagogia-liberta/autogestione",
+              "pedagogia-liberta/equilibrio",
+              "pedagogia-insegnare/comunicazione",
+              "pedagogia-insegnare/livelli",
+              "pedagogia-insegnare/dissonanza",
+              "pedagogia-scuola-senso/accelerazione",
+              "pedagogia-scuola-senso/valori",
+              "pedagogia-scuola-senso/disagio",
+              "pedagogia-scuola-senso/persona",
+              "pedagogia-famiglia/legami",
+              "pedagogia-famiglia/doppio-legame",
+              "pedagogia-famiglia/genitori",
+              "pedagogia-famiglia/generazioni",
+              "pedagogia-alleanza/storie",
+              "pedagogia-alleanza/valutazione",
+              "pedagogia-alleanza/dialogo"
             ],
             "status": "partial",
-            "note": "Approfonditi nuclei del programma storico 2017/18, con fonte originale, casi e confronto Dewey/Montessori/Freire. La parte monografica specifica e i materiali correnti restano non verificati integralmente; la copertura resta parziale.",
+            "note": "Approfonditi nuclei del programma storico 2017/18, con fonte originale, casi e confronto Dewey/Montessori/Freire. La parte monografica specifica e i materiali correnti restano non verificati integralmente; la copertura resta parziale. Il 26 novembre integrate integralmente le nozioni delle parti III e IV fornite (112 slide e 75 pagine), con 14 capitoli, 212 quiz e 14 prove aperte. I e II sono duplicati identici dei file già integrati. Questo confronto non certifica i testi non forniti né il syllabus corrente.",
             "id": "scienze-psicopedagogiche-10",
             "questionIds": [
               "y1-pedagogia-fondamenti-termini",
@@ -36022,7 +37433,219 @@
               "nov04-detail-c-20",
               "nov04-detail-c-21",
               "nov04-detail-c-22",
-              "nov04-detail-c-23"
+              "nov04-detail-c-23",
+              "nov26-pedagogia-opportunita-partecipare-1",
+              "nov26-pedagogia-opportunita-partecipare-2",
+              "nov26-pedagogia-opportunita-partecipare-3",
+              "nov26-pedagogia-opportunita-partecipare-4",
+              "nov26-pedagogia-opportunita-poverta-1",
+              "nov26-pedagogia-opportunita-poverta-2",
+              "nov26-pedagogia-opportunita-poverta-3",
+              "nov26-pedagogia-opportunita-poverta-4",
+              "nov26-pedagogia-opportunita-itard-1",
+              "nov26-pedagogia-opportunita-itard-2",
+              "nov26-pedagogia-opportunita-itard-3",
+              "nov26-pedagogia-opportunita-itard-4",
+              "nov26-pedagogia-opportunita-aspettative-1",
+              "nov26-pedagogia-opportunita-aspettative-2",
+              "nov26-pedagogia-opportunita-aspettative-3",
+              "nov26-pedagogia-opportunita-aspettative-4",
+              "nov26-pedagogia-abiti-disposizioni-1",
+              "nov26-pedagogia-abiti-disposizioni-2",
+              "nov26-pedagogia-abiti-disposizioni-3",
+              "nov26-pedagogia-abiti-disposizioni-4",
+              "nov26-pedagogia-abiti-zero-primo-1",
+              "nov26-pedagogia-abiti-zero-primo-2",
+              "nov26-pedagogia-abiti-zero-primo-3",
+              "nov26-pedagogia-abiti-zero-primo-4",
+              "nov26-pedagogia-abiti-secondo-terzo-1",
+              "nov26-pedagogia-abiti-secondo-terzo-2",
+              "nov26-pedagogia-abiti-secondo-terzo-3",
+              "nov26-pedagogia-abiti-secondo-terzo-4",
+              "nov26-pedagogia-abiti-metacognizione-1",
+              "nov26-pedagogia-abiti-metacognizione-2",
+              "nov26-pedagogia-abiti-metacognizione-3",
+              "nov26-pedagogia-abiti-metacognizione-4",
+              "nov26-pedagogia-morale-aristotele-1",
+              "nov26-pedagogia-morale-aristotele-2",
+              "nov26-pedagogia-morale-aristotele-3",
+              "nov26-pedagogia-morale-aristotele-4",
+              "nov26-pedagogia-morale-kant-percorso-1",
+              "nov26-pedagogia-morale-kant-percorso-2",
+              "nov26-pedagogia-morale-kant-percorso-3",
+              "nov26-pedagogia-morale-kant-percorso-4",
+              "nov26-pedagogia-morale-massime-1",
+              "nov26-pedagogia-morale-massime-2",
+              "nov26-pedagogia-morale-massime-3",
+              "nov26-pedagogia-morale-massime-4",
+              "nov26-pedagogia-morale-dewey-1",
+              "nov26-pedagogia-morale-dewey-2",
+              "nov26-pedagogia-morale-dewey-3",
+              "nov26-pedagogia-morale-dewey-4",
+              "nov26-pedagogia-affetti-freud-1",
+              "nov26-pedagogia-affetti-freud-2",
+              "nov26-pedagogia-affetti-freud-3",
+              "nov26-pedagogia-affetti-freud-4",
+              "nov26-pedagogia-affetti-nussbaum-1",
+              "nov26-pedagogia-affetti-nussbaum-2",
+              "nov26-pedagogia-affetti-nussbaum-3",
+              "nov26-pedagogia-affetti-nussbaum-4",
+              "nov26-pedagogia-affetti-ledoux-1",
+              "nov26-pedagogia-affetti-ledoux-2",
+              "nov26-pedagogia-affetti-ledoux-3",
+              "nov26-pedagogia-affetti-ledoux-4",
+              "nov26-pedagogia-rousseau-societa-1",
+              "nov26-pedagogia-rousseau-societa-2",
+              "nov26-pedagogia-rousseau-societa-3",
+              "nov26-pedagogia-rousseau-societa-4",
+              "nov26-pedagogia-rousseau-maestri-1",
+              "nov26-pedagogia-rousseau-maestri-2",
+              "nov26-pedagogia-rousseau-maestri-3",
+              "nov26-pedagogia-rousseau-maestri-4",
+              "nov26-pedagogia-rousseau-infanzia-1",
+              "nov26-pedagogia-rousseau-infanzia-2",
+              "nov26-pedagogia-rousseau-infanzia-3",
+              "nov26-pedagogia-rousseau-infanzia-4",
+              "nov26-pedagogia-rousseau-adolescenza-1",
+              "nov26-pedagogia-rousseau-adolescenza-2",
+              "nov26-pedagogia-rousseau-adolescenza-3",
+              "nov26-pedagogia-rousseau-adolescenza-4",
+              "nov26-pedagogia-rousseau-sofia-1",
+              "nov26-pedagogia-rousseau-sofia-2",
+              "nov26-pedagogia-rousseau-sofia-3",
+              "nov26-pedagogia-rousseau-sofia-4",
+              "nov26-pedagogia-intelligenze-helvetius-1",
+              "nov26-pedagogia-intelligenze-helvetius-2",
+              "nov26-pedagogia-intelligenze-helvetius-3",
+              "nov26-pedagogia-intelligenze-helvetius-4",
+              "nov26-pedagogia-intelligenze-interazione-1",
+              "nov26-pedagogia-intelligenze-interazione-2",
+              "nov26-pedagogia-intelligenze-interazione-3",
+              "nov26-pedagogia-intelligenze-interazione-4",
+              "nov26-pedagogia-intelligenze-gardner-1",
+              "nov26-pedagogia-intelligenze-gardner-2",
+              "nov26-pedagogia-intelligenze-gardner-3",
+              "nov26-pedagogia-intelligenze-gardner-4",
+              "nov26-pedagogia-esperienza-direzione-1",
+              "nov26-pedagogia-esperienza-direzione-2",
+              "nov26-pedagogia-esperienza-direzione-3",
+              "nov26-pedagogia-esperienza-direzione-4",
+              "nov26-pedagogia-esperienza-sistema-1",
+              "nov26-pedagogia-esperienza-sistema-2",
+              "nov26-pedagogia-esperienza-sistema-3",
+              "nov26-pedagogia-esperienza-sistema-4",
+              "nov26-pedagogia-esperienza-selezione-1",
+              "nov26-pedagogia-esperienza-selezione-2",
+              "nov26-pedagogia-esperienza-selezione-3",
+              "nov26-pedagogia-esperienza-selezione-4",
+              "nov26-pedagogia-esperienza-progettare-1",
+              "nov26-pedagogia-esperienza-progettare-2",
+              "nov26-pedagogia-esperienza-progettare-3",
+              "nov26-pedagogia-esperienza-progettare-4",
+              "nov26-pedagogia-rete-agenzie-1",
+              "nov26-pedagogia-rete-agenzie-2",
+              "nov26-pedagogia-rete-agenzie-3",
+              "nov26-pedagogia-rete-agenzie-4",
+              "nov26-pedagogia-rete-transazione-1",
+              "nov26-pedagogia-rete-transazione-2",
+              "nov26-pedagogia-rete-transazione-3",
+              "nov26-pedagogia-rete-transazione-4",
+              "nov26-pedagogia-rete-significati-1",
+              "nov26-pedagogia-rete-significati-2",
+              "nov26-pedagogia-rete-significati-3",
+              "nov26-pedagogia-rete-significati-4",
+              "nov26-pedagogia-rete-rogers-1",
+              "nov26-pedagogia-rete-rogers-2",
+              "nov26-pedagogia-rete-rogers-3",
+              "nov26-pedagogia-rete-rogers-4",
+              "nov26-pedagogia-autorita-mandato-1",
+              "nov26-pedagogia-autorita-mandato-2",
+              "nov26-pedagogia-autorita-mandato-3",
+              "nov26-pedagogia-autorita-mandato-4",
+              "nov26-pedagogia-autorita-schismogenesi-1",
+              "nov26-pedagogia-autorita-schismogenesi-2",
+              "nov26-pedagogia-autorita-schismogenesi-3",
+              "nov26-pedagogia-autorita-schismogenesi-4",
+              "nov26-pedagogia-autorita-estremi-1",
+              "nov26-pedagogia-autorita-estremi-2",
+              "nov26-pedagogia-autorita-estremi-3",
+              "nov26-pedagogia-autorita-estremi-4",
+              "nov26-pedagogia-autorita-autorevolezza-1",
+              "nov26-pedagogia-autorita-autorevolezza-2",
+              "nov26-pedagogia-autorita-autorevolezza-3",
+              "nov26-pedagogia-autorita-autorevolezza-4",
+              "nov26-pedagogia-liberta-conciliazione-1",
+              "nov26-pedagogia-liberta-conciliazione-2",
+              "nov26-pedagogia-liberta-conciliazione-3",
+              "nov26-pedagogia-liberta-conciliazione-4",
+              "nov26-pedagogia-liberta-gramsci-1",
+              "nov26-pedagogia-liberta-gramsci-2",
+              "nov26-pedagogia-liberta-gramsci-3",
+              "nov26-pedagogia-liberta-gramsci-4",
+              "nov26-pedagogia-liberta-autogestione-1",
+              "nov26-pedagogia-liberta-autogestione-2",
+              "nov26-pedagogia-liberta-autogestione-3",
+              "nov26-pedagogia-liberta-autogestione-4",
+              "nov26-pedagogia-liberta-equilibrio-1",
+              "nov26-pedagogia-liberta-equilibrio-2",
+              "nov26-pedagogia-liberta-equilibrio-3",
+              "nov26-pedagogia-liberta-equilibrio-4",
+              "nov26-pedagogia-insegnare-comunicazione-1",
+              "nov26-pedagogia-insegnare-comunicazione-2",
+              "nov26-pedagogia-insegnare-comunicazione-3",
+              "nov26-pedagogia-insegnare-comunicazione-4",
+              "nov26-pedagogia-insegnare-livelli-1",
+              "nov26-pedagogia-insegnare-livelli-2",
+              "nov26-pedagogia-insegnare-livelli-3",
+              "nov26-pedagogia-insegnare-livelli-4",
+              "nov26-pedagogia-insegnare-dissonanza-1",
+              "nov26-pedagogia-insegnare-dissonanza-2",
+              "nov26-pedagogia-insegnare-dissonanza-3",
+              "nov26-pedagogia-insegnare-dissonanza-4",
+              "nov26-pedagogia-scuola-senso-accelerazione-1",
+              "nov26-pedagogia-scuola-senso-accelerazione-2",
+              "nov26-pedagogia-scuola-senso-accelerazione-3",
+              "nov26-pedagogia-scuola-senso-accelerazione-4",
+              "nov26-pedagogia-scuola-senso-valori-1",
+              "nov26-pedagogia-scuola-senso-valori-2",
+              "nov26-pedagogia-scuola-senso-valori-3",
+              "nov26-pedagogia-scuola-senso-valori-4",
+              "nov26-pedagogia-scuola-senso-disagio-1",
+              "nov26-pedagogia-scuola-senso-disagio-2",
+              "nov26-pedagogia-scuola-senso-disagio-3",
+              "nov26-pedagogia-scuola-senso-disagio-4",
+              "nov26-pedagogia-scuola-senso-persona-1",
+              "nov26-pedagogia-scuola-senso-persona-2",
+              "nov26-pedagogia-scuola-senso-persona-3",
+              "nov26-pedagogia-scuola-senso-persona-4",
+              "nov26-pedagogia-famiglia-legami-1",
+              "nov26-pedagogia-famiglia-legami-2",
+              "nov26-pedagogia-famiglia-legami-3",
+              "nov26-pedagogia-famiglia-legami-4",
+              "nov26-pedagogia-famiglia-doppio-legame-1",
+              "nov26-pedagogia-famiglia-doppio-legame-2",
+              "nov26-pedagogia-famiglia-doppio-legame-3",
+              "nov26-pedagogia-famiglia-doppio-legame-4",
+              "nov26-pedagogia-famiglia-genitori-1",
+              "nov26-pedagogia-famiglia-genitori-2",
+              "nov26-pedagogia-famiglia-genitori-3",
+              "nov26-pedagogia-famiglia-genitori-4",
+              "nov26-pedagogia-famiglia-generazioni-1",
+              "nov26-pedagogia-famiglia-generazioni-2",
+              "nov26-pedagogia-famiglia-generazioni-3",
+              "nov26-pedagogia-famiglia-generazioni-4",
+              "nov26-pedagogia-alleanza-storie-1",
+              "nov26-pedagogia-alleanza-storie-2",
+              "nov26-pedagogia-alleanza-storie-3",
+              "nov26-pedagogia-alleanza-storie-4",
+              "nov26-pedagogia-alleanza-valutazione-1",
+              "nov26-pedagogia-alleanza-valutazione-2",
+              "nov26-pedagogia-alleanza-valutazione-3",
+              "nov26-pedagogia-alleanza-valutazione-4",
+              "nov26-pedagogia-alleanza-dialogo-1",
+              "nov26-pedagogia-alleanza-dialogo-2",
+              "nov26-pedagogia-alleanza-dialogo-3",
+              "nov26-pedagogia-alleanza-dialogo-4"
             ]
           },
           {
@@ -36036,7 +37659,11 @@
               "pedagogia-caso-esteso/sequenza",
               "pedagogia-caso-esteso/rubrica",
               "pedagogia-caso-esteso/revisione",
-              "pedagogia-comunita/caso"
+              "pedagogia-comunita/caso",
+              "pedagogia-esperienza/direzione",
+              "pedagogia-esperienza/sistema",
+              "pedagogia-esperienza/selezione",
+              "pedagogia-esperienza/progettare"
             ],
             "status": "introduced",
             "note": "Aggiunto un caso esteso in quattro incontri con allineamento, trasferimento, rubrica analitica e interpretazione dei risultati. È un esempio originale, non una sperimentazione validata.",
@@ -36057,7 +37684,23 @@
               "ped-pedagogia-comunita-caso-0",
               "ped-pedagogia-comunita-caso-1",
               "ped-pedagogia-comunita-caso-2",
-              "ped-pedagogia-comunita-caso-3"
+              "ped-pedagogia-comunita-caso-3",
+              "nov26-pedagogia-esperienza-direzione-1",
+              "nov26-pedagogia-esperienza-direzione-2",
+              "nov26-pedagogia-esperienza-direzione-3",
+              "nov26-pedagogia-esperienza-direzione-4",
+              "nov26-pedagogia-esperienza-sistema-1",
+              "nov26-pedagogia-esperienza-sistema-2",
+              "nov26-pedagogia-esperienza-sistema-3",
+              "nov26-pedagogia-esperienza-sistema-4",
+              "nov26-pedagogia-esperienza-selezione-1",
+              "nov26-pedagogia-esperienza-selezione-2",
+              "nov26-pedagogia-esperienza-selezione-3",
+              "nov26-pedagogia-esperienza-selezione-4",
+              "nov26-pedagogia-esperienza-progettare-1",
+              "nov26-pedagogia-esperienza-progettare-2",
+              "nov26-pedagogia-esperienza-progettare-3",
+              "nov26-pedagogia-esperienza-progettare-4"
             ]
           },
           {
@@ -39848,8 +41491,8 @@
   ],
   "checkpoint": {
     "status": "paused",
-    "updated": "2026-11-05",
-    "summary": "Sviluppo in pausa su richiesta del 5 novembre. Recuperati i programmi analitici 2026/27 di Scienze biologiche e Anatomia. Confrontate 27 voci di Scienze biologiche e aggiunti due capitoli, 26 quiz e tre prove aperte. Anatomia richiede ora un confronto specifico e una prova di riconoscimento di 15 strutture.",
+    "updated": "2026-11-26",
+    "summary": "Aggiornamento circoscritto del 26 novembre: integrate le parti III e IV di Pedagogia in 14 capitoli, 212 quiz e 14 prove aperte; I e II erano già presenti e identiche. Aggiunta autovalutazione da 30 domande casuali per ogni esame. L’ampliamento generale del primo anno resta in pausa; il programma non è dichiarato completo.",
     "next": "Alla prossima richiesta: Priorità: confrontare integralmente il programma Anatomia 2026/27, i relativi obiettivi e la prova con 15 strutture su una immagine/disegno; integrare le lacune risultanti. Per gli altri otto esami le schede consultate non contengono ancora testo analitico.",
     "examNotes": [
       {
@@ -39870,7 +41513,7 @@
       {
         "id": "scienze-psicopedagogiche",
         "label": "Materiali ampliati; esame da verificare",
-        "remaining": "49 lezioni complessive; Psicologia dello sviluppo passa da quattro a sei, con osservazione delle capacità precoci, azione, comunicazione, funzioni esecutive, memoria, credenze e regolazione emotiva. Restano letture specifiche assegnate, monografia di Persano e confronto analitico corrente dei quattro moduli; le fonti storiche non certificano il programma 2026/27."
+        "remaining": "63 lezioni complessive, di cui 25 nel modulo Pedagogia. Le quattro parti fornite sono confrontate pagina per pagina; I e II già integrate, III e IV aggiunte con 212 quiz. Restano letture assegnate non fornite, monografia di Persano e confronto analitico corrente dei quattro moduli."
       },
       {
         "id": "scienze-giuridiche",

@@ -1,0 +1,6196 @@
+{
+  "date": "2026-11-26",
+  "scope": "Quattro file forniti: due duplicati identici già integrati e due nuovi documenti pedagogici. Tutte le 187 pagine nuove lette e mappate, inclusi i due frontespizi.",
+  "currentSyllabusConfirmed": false,
+  "documents": [
+    {
+      "file": "Pedagogia generale I parte.pptx",
+      "sha256": "05c1200393d89c381b3de25b9ef0a89e2163e6783cdfa606a80fcbdf020bd5ef",
+      "pageCount": 131,
+      "kind": "slides",
+      "status": "unchanged-previous-integration",
+      "review": "Identità byte per byte confermata con SHA-256. Conservati lezioni, quiz e mappa della precedente integrazione, senza duplicarli.",
+      "groups": [
+        {
+          "from": 1,
+          "to": 1,
+          "topic": "Titolo",
+          "refs": [],
+          "status": "non-instructional",
+          "questionIds": []
+        },
+        {
+          "from": 2,
+          "to": 2,
+          "topic": "Programma: orientamento ai capitoli sviluppati",
+          "refs": [
+            "pedagogia-fondamenti/termini"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "y1-pedagogia-fondamenti-termini"
+          ]
+        },
+        {
+          "from": 3,
+          "to": 7,
+          "topic": "Cura, cure/care, responsabilità e persona",
+          "refs": [
+            "pedagogia-cura/curare"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-cura-curare",
+            "nov04-detail-c-1"
+          ]
+        },
+        {
+          "from": 8,
+          "to": 10,
+          "topic": "Accoglienza e incontro: Todorov, Buber e Guardini",
+          "refs": [
+            "pedagogia-cura/incontro"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-cura-incontro",
+            "nov04-detail-c-2"
+          ]
+        },
+        {
+          "from": 11,
+          "to": 25,
+          "topic": "Valore educativo, sociale e inclusivo dello sport",
+          "refs": [
+            "pedagogia-cura/sport"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-cura-sport",
+            "nov04-detail-c-3"
+          ]
+        },
+        {
+          "from": 26,
+          "to": 28,
+          "topic": "Oggetto e identità della pedagogia",
+          "refs": [
+            "pedagogia-sapere/disciplina"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-sapere-disciplina",
+            "nov04-detail-c-5"
+          ]
+        },
+        {
+          "from": 29,
+          "to": 40,
+          "topic": "Polis, Sparta, Atene, paideia e istruzione antica",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-storia-formazione-greci",
+            "nov04-detail-c-10"
+          ]
+        },
+        {
+          "from": 41,
+          "to": 44,
+          "topic": "Ricerca e azione educativa, contributi disciplinari",
+          "refs": [
+            "pedagogia-sapere/prassi"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-sapere-prassi",
+            "nov04-detail-c-8"
+          ]
+        },
+        {
+          "from": 45,
+          "to": 48,
+          "topic": "Quattro livelli e distinzione teorico/teoretico",
+          "refs": [
+            "pedagogia-sapere/livelli"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-sapere-livelli",
+            "nov04-detail-c-6"
+          ]
+        },
+        {
+          "from": 49,
+          "to": 55,
+          "topic": "Critica, progettazione, filosofia e sapere plurale",
+          "refs": [
+            "pedagogia-sapere/disciplina",
+            "pedagogia-sapere/prassi"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-sapere-disciplina",
+            "nov04-pedagogia-sapere-prassi",
+            "nov04-detail-c-5",
+            "nov04-detail-c-8"
+          ]
+        },
+        {
+          "from": 56,
+          "to": 59,
+          "topic": "Cura sui, autobiografia e rielaborazione",
+          "refs": [
+            "pedagogia-storia-formazione/autobiografia"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-storia-formazione-autobiografia",
+            "nov04-detail-c-14"
+          ]
+        },
+        {
+          "from": 60,
+          "to": 63,
+          "topic": "Autonomia scientifica e dialogo disciplinare",
+          "refs": [
+            "pedagogia-sapere/autonomia"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-sapere-autonomia",
+            "nov04-detail-c-7"
+          ]
+        },
+        {
+          "from": 64,
+          "to": 68,
+          "topic": "Identità, Ricoeur, alterità, hospes/hostis e differenza",
+          "refs": [
+            "pedagogia-cura/identita"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-cura-identita",
+            "nov04-detail-c-4"
+          ]
+        },
+        {
+          "from": 69,
+          "to": 73,
+          "topic": "Funzioni e fasi epistemologiche, limiti e ricomposizione",
+          "refs": [
+            "pedagogia-sapere/autonomia",
+            "pedagogia-sapere/prassi"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-sapere-autonomia",
+            "nov04-pedagogia-sapere-prassi",
+            "nov04-detail-c-7",
+            "nov04-detail-c-8"
+          ]
+        },
+        {
+          "from": 74,
+          "to": 78,
+          "topic": "Tecnica, consumo, senso e formazione integrale",
+          "refs": [
+            "pedagogia-storia-formazione/autobiografia"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-storia-formazione-autobiografia",
+            "nov04-detail-c-14"
+          ]
+        },
+        {
+          "from": 79,
+          "to": 92,
+          "topic": "Educazione sociale, pedagogia popolare, scuola, precettistica e sapere formale",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-storia-formazione-scuola",
+            "nov04-detail-c-11"
+          ]
+        },
+        {
+          "from": 93,
+          "to": 96,
+          "topic": "Teoria/pratica, problemi, teorie e modelli",
+          "refs": [
+            "pedagogia-sapere/prassi"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-sapere-prassi",
+            "nov04-detail-c-8"
+          ]
+        },
+        {
+          "from": 97,
+          "to": 115,
+          "topic": "Educazione, educabilità, autori e quattro significati",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-storia-formazione-significati",
+            "nov04-detail-c-12"
+          ]
+        },
+        {
+          "from": 116,
+          "to": 131,
+          "topic": "Istruzione educativa, Herbart, Bildung, formazione permanente e auto/eteroeducazione",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-storia-formazione-bildung",
+            "nov04-detail-c-13"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "status": "non-instructional",
+          "refs": []
+        },
+        {
+          "page": 2,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-fondamenti/termini"
+          ]
+        },
+        {
+          "page": 3,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/curare"
+          ]
+        },
+        {
+          "page": 4,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/curare"
+          ]
+        },
+        {
+          "page": 5,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/curare"
+          ]
+        },
+        {
+          "page": 6,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/curare"
+          ]
+        },
+        {
+          "page": 7,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/curare"
+          ]
+        },
+        {
+          "page": 8,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/incontro"
+          ]
+        },
+        {
+          "page": 9,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/incontro"
+          ]
+        },
+        {
+          "page": 10,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/incontro"
+          ]
+        },
+        {
+          "page": 11,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 12,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 13,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 14,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 15,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 16,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 17,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 18,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 19,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 20,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 21,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 22,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 23,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 24,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 25,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/sport"
+          ]
+        },
+        {
+          "page": 26,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/disciplina"
+          ]
+        },
+        {
+          "page": 27,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/disciplina"
+          ]
+        },
+        {
+          "page": 28,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/disciplina"
+          ]
+        },
+        {
+          "page": 29,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ]
+        },
+        {
+          "page": 30,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ]
+        },
+        {
+          "page": 31,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ]
+        },
+        {
+          "page": 32,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ]
+        },
+        {
+          "page": 33,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ]
+        },
+        {
+          "page": 34,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ]
+        },
+        {
+          "page": 35,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ]
+        },
+        {
+          "page": 36,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ]
+        },
+        {
+          "page": 37,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ]
+        },
+        {
+          "page": 38,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ]
+        },
+        {
+          "page": 39,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ]
+        },
+        {
+          "page": 40,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/greci"
+          ]
+        },
+        {
+          "page": 41,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 42,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 43,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 44,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 45,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/livelli"
+          ]
+        },
+        {
+          "page": 46,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/livelli"
+          ]
+        },
+        {
+          "page": 47,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/livelli"
+          ]
+        },
+        {
+          "page": 48,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/livelli"
+          ]
+        },
+        {
+          "page": 49,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/disciplina",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 50,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/disciplina",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 51,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/disciplina",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 52,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/disciplina",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 53,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/disciplina",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 54,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/disciplina",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 55,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/disciplina",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 56,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/autobiografia"
+          ]
+        },
+        {
+          "page": 57,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/autobiografia"
+          ]
+        },
+        {
+          "page": 58,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/autobiografia"
+          ]
+        },
+        {
+          "page": 59,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/autobiografia"
+          ]
+        },
+        {
+          "page": 60,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia"
+          ]
+        },
+        {
+          "page": 61,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia"
+          ]
+        },
+        {
+          "page": 62,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia"
+          ]
+        },
+        {
+          "page": 63,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia"
+          ]
+        },
+        {
+          "page": 64,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/identita"
+          ]
+        },
+        {
+          "page": 65,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/identita"
+          ]
+        },
+        {
+          "page": 66,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/identita"
+          ]
+        },
+        {
+          "page": 67,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/identita"
+          ]
+        },
+        {
+          "page": 68,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cura/identita"
+          ]
+        },
+        {
+          "page": 69,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 70,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 71,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 72,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 73,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 74,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/autobiografia"
+          ]
+        },
+        {
+          "page": 75,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/autobiografia"
+          ]
+        },
+        {
+          "page": 76,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/autobiografia"
+          ]
+        },
+        {
+          "page": 77,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/autobiografia"
+          ]
+        },
+        {
+          "page": 78,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/autobiografia"
+          ]
+        },
+        {
+          "page": 79,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 80,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 81,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 82,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 83,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 84,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 85,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 86,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 87,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 88,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 89,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 90,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 91,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 92,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/scuola"
+          ]
+        },
+        {
+          "page": 93,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 94,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 95,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 96,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 97,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 98,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 99,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 100,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 101,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 102,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 103,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 104,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 105,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 106,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 107,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 108,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 109,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 110,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 111,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 112,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 113,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 114,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 115,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/significati"
+          ]
+        },
+        {
+          "page": 116,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 117,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 118,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 119,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 120,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 121,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 122,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 123,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 124,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 125,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 126,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 127,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 128,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 129,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 130,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        },
+        {
+          "page": 131,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-storia-formazione/bildung"
+          ]
+        }
+      ],
+      "previousAudit": "materials-20261104-audit.json"
+    },
+    {
+      "file": "Pedagogia generale II parte.pptx",
+      "sha256": "4fb32507c58e3860ba7a99273896a442f61400b8a9b13e22a671619038c1d657",
+      "pageCount": 89,
+      "kind": "slides",
+      "status": "unchanged-previous-integration",
+      "review": "Identità byte per byte confermata con SHA-256. Conservati lezioni, quiz e mappa della precedente integrazione, senza duplicarli.",
+      "groups": [
+        {
+          "from": 1,
+          "to": 1,
+          "topic": "Titolo",
+          "refs": [],
+          "status": "non-instructional",
+          "questionIds": []
+        },
+        {
+          "from": 2,
+          "to": 10,
+          "topic": "Problematicismo, Bertin/Banfi, Cives, Morin e complessità",
+          "refs": [
+            "pedagogia-sapere/paradigmi"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-sapere-paradigmi",
+            "nov04-detail-c-9"
+          ]
+        },
+        {
+          "from": 11,
+          "to": 15,
+          "topic": "Scienze dell’educazione, dialettica e trasformazione",
+          "refs": [
+            "pedagogia-sapere/autonomia",
+            "pedagogia-sapere/prassi"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-sapere-autonomia",
+            "nov04-pedagogia-sapere-prassi",
+            "nov04-detail-c-7",
+            "nov04-detail-c-8"
+          ]
+        },
+        {
+          "from": 16,
+          "to": 17,
+          "topic": "Esperienza e prassi educativa",
+          "refs": [
+            "pedagogia-sapere/livelli",
+            "pedagogia-sapere/prassi"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-sapere-livelli",
+            "nov04-pedagogia-sapere-prassi",
+            "nov04-detail-c-6",
+            "nov04-detail-c-8"
+          ]
+        },
+        {
+          "from": 18,
+          "to": 24,
+          "topic": "Stereotipo, asimmetria e intenzione/effetto",
+          "refs": [
+            "pedagogia-metafore/intenzione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-metafore-intenzione",
+            "nov04-detail-c-15"
+          ]
+        },
+        {
+          "from": 25,
+          "to": 35,
+          "topic": "Umanistico/scientifico, riduzione empirica, senso, crescita e categorie",
+          "refs": [
+            "pedagogia-metafore/senso"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-metafore-senso",
+            "nov04-detail-c-16"
+          ]
+        },
+        {
+          "from": 36,
+          "to": 41,
+          "topic": "Educatore, educando, azione, risultato, educativo ed educabile",
+          "refs": [
+            "pedagogia-metafore/categorie"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-metafore-categorie",
+            "nov04-detail-c-18"
+          ]
+        },
+        {
+          "from": 42,
+          "to": 52,
+          "topic": "Lakoff/Johnson, metafore, giardiniere/scultore e Montessori",
+          "refs": [
+            "pedagogia-metafore/immagini"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-metafore-immagini",
+            "nov04-detail-c-17"
+          ]
+        },
+        {
+          "from": 53,
+          "to": 58,
+          "topic": "Bruner, Dewey, apprendimento diretto/mediato e stabilità",
+          "refs": [
+            "pedagogia-cultura-apprendere/mediazione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-cultura-apprendere-mediazione",
+            "nov04-detail-c-19"
+          ]
+        },
+        {
+          "from": 59,
+          "to": 67,
+          "topic": "Classico, operante, tentativi/errori, cognitivo e Bandura",
+          "refs": [
+            "pedagogia-cultura-apprendere/forme"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-cultura-apprendere-forme",
+            "nov04-detail-c-20"
+          ]
+        },
+        {
+          "from": 68,
+          "to": 74,
+          "topic": "Neuroni specchio, livelli di prova e approccio biopsicosociale",
+          "refs": [
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-cultura-apprendere-neuroscienze",
+            "nov04-detail-c-21"
+          ]
+        },
+        {
+          "from": 75,
+          "to": 79,
+          "topic": "Socio-emotivo, meta-analisi, autoconsapevolezza e biopedagogia",
+          "refs": [
+            "pedagogia-cultura-apprendere/emozioni",
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-cultura-apprendere-neuroscienze",
+            "nov04-pedagogia-cultura-apprendere-emozioni",
+            "nov04-detail-c-21",
+            "nov04-detail-c-22"
+          ]
+        },
+        {
+          "from": 80,
+          "to": 85,
+          "topic": "Linguaggio, cultura, direzioni della trasmissione e triade",
+          "refs": [
+            "pedagogia-cultura-apprendere/trasmissione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-cultura-apprendere-trasmissione",
+            "nov04-detail-c-23"
+          ]
+        },
+        {
+          "from": 86,
+          "to": 89,
+          "topic": "Dono, cura, Rogers, orientamento e Milani",
+          "refs": [
+            "pedagogia-cultura-apprendere/emozioni",
+            "pedagogia-cultura-apprendere/trasmissione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov04-pedagogia-cultura-apprendere-emozioni",
+            "nov04-pedagogia-cultura-apprendere-trasmissione",
+            "nov04-detail-c-22",
+            "nov04-detail-c-23"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "status": "non-instructional",
+          "refs": []
+        },
+        {
+          "page": 2,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/paradigmi"
+          ]
+        },
+        {
+          "page": 3,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/paradigmi"
+          ]
+        },
+        {
+          "page": 4,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/paradigmi"
+          ]
+        },
+        {
+          "page": 5,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/paradigmi"
+          ]
+        },
+        {
+          "page": 6,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/paradigmi"
+          ]
+        },
+        {
+          "page": 7,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/paradigmi"
+          ]
+        },
+        {
+          "page": 8,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/paradigmi"
+          ]
+        },
+        {
+          "page": 9,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/paradigmi"
+          ]
+        },
+        {
+          "page": 10,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/paradigmi"
+          ]
+        },
+        {
+          "page": 11,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 12,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 13,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 14,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 15,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/autonomia",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 16,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/livelli",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 17,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-sapere/livelli",
+            "pedagogia-sapere/prassi"
+          ]
+        },
+        {
+          "page": 18,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/intenzione"
+          ]
+        },
+        {
+          "page": 19,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/intenzione"
+          ]
+        },
+        {
+          "page": 20,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/intenzione"
+          ]
+        },
+        {
+          "page": 21,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/intenzione"
+          ]
+        },
+        {
+          "page": 22,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/intenzione"
+          ]
+        },
+        {
+          "page": 23,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/intenzione"
+          ]
+        },
+        {
+          "page": 24,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/intenzione"
+          ]
+        },
+        {
+          "page": 25,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/senso"
+          ]
+        },
+        {
+          "page": 26,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/senso"
+          ]
+        },
+        {
+          "page": 27,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/senso"
+          ]
+        },
+        {
+          "page": 28,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/senso"
+          ]
+        },
+        {
+          "page": 29,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/senso"
+          ]
+        },
+        {
+          "page": 30,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/senso"
+          ]
+        },
+        {
+          "page": 31,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/senso"
+          ]
+        },
+        {
+          "page": 32,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/senso"
+          ]
+        },
+        {
+          "page": 33,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/senso"
+          ]
+        },
+        {
+          "page": 34,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/senso"
+          ]
+        },
+        {
+          "page": 35,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/senso"
+          ]
+        },
+        {
+          "page": 36,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/categorie"
+          ]
+        },
+        {
+          "page": 37,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/categorie"
+          ]
+        },
+        {
+          "page": 38,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/categorie"
+          ]
+        },
+        {
+          "page": 39,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/categorie"
+          ]
+        },
+        {
+          "page": 40,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/categorie"
+          ]
+        },
+        {
+          "page": 41,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/categorie"
+          ]
+        },
+        {
+          "page": 42,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/immagini"
+          ]
+        },
+        {
+          "page": 43,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/immagini"
+          ]
+        },
+        {
+          "page": 44,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/immagini"
+          ]
+        },
+        {
+          "page": 45,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/immagini"
+          ]
+        },
+        {
+          "page": 46,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/immagini"
+          ]
+        },
+        {
+          "page": 47,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/immagini"
+          ]
+        },
+        {
+          "page": 48,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/immagini"
+          ]
+        },
+        {
+          "page": 49,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/immagini"
+          ]
+        },
+        {
+          "page": 50,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/immagini"
+          ]
+        },
+        {
+          "page": 51,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/immagini"
+          ]
+        },
+        {
+          "page": 52,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-metafore/immagini"
+          ]
+        },
+        {
+          "page": 53,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/mediazione"
+          ]
+        },
+        {
+          "page": 54,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/mediazione"
+          ]
+        },
+        {
+          "page": 55,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/mediazione"
+          ]
+        },
+        {
+          "page": 56,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/mediazione"
+          ]
+        },
+        {
+          "page": 57,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/mediazione"
+          ]
+        },
+        {
+          "page": 58,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/mediazione"
+          ]
+        },
+        {
+          "page": 59,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/forme"
+          ]
+        },
+        {
+          "page": 60,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/forme"
+          ]
+        },
+        {
+          "page": 61,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/forme"
+          ]
+        },
+        {
+          "page": 62,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/forme"
+          ]
+        },
+        {
+          "page": 63,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/forme"
+          ]
+        },
+        {
+          "page": 64,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/forme"
+          ]
+        },
+        {
+          "page": 65,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/forme"
+          ]
+        },
+        {
+          "page": 66,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/forme"
+          ]
+        },
+        {
+          "page": 67,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/forme"
+          ]
+        },
+        {
+          "page": 68,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ]
+        },
+        {
+          "page": 69,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ]
+        },
+        {
+          "page": 70,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ]
+        },
+        {
+          "page": 71,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ]
+        },
+        {
+          "page": 72,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ]
+        },
+        {
+          "page": 73,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ]
+        },
+        {
+          "page": 74,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ]
+        },
+        {
+          "page": 75,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/emozioni",
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ]
+        },
+        {
+          "page": 76,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/emozioni",
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ]
+        },
+        {
+          "page": 77,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/emozioni",
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ]
+        },
+        {
+          "page": 78,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/emozioni",
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ]
+        },
+        {
+          "page": 79,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/emozioni",
+            "pedagogia-cultura-apprendere/neuroscienze"
+          ]
+        },
+        {
+          "page": 80,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/trasmissione"
+          ]
+        },
+        {
+          "page": 81,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/trasmissione"
+          ]
+        },
+        {
+          "page": 82,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/trasmissione"
+          ]
+        },
+        {
+          "page": 83,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/trasmissione"
+          ]
+        },
+        {
+          "page": 84,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/trasmissione"
+          ]
+        },
+        {
+          "page": 85,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/trasmissione"
+          ]
+        },
+        {
+          "page": 86,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/emozioni",
+            "pedagogia-cultura-apprendere/trasmissione"
+          ]
+        },
+        {
+          "page": 87,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/emozioni",
+            "pedagogia-cultura-apprendere/trasmissione"
+          ]
+        },
+        {
+          "page": 88,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/emozioni",
+            "pedagogia-cultura-apprendere/trasmissione"
+          ]
+        },
+        {
+          "page": 89,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-cultura-apprendere/emozioni",
+            "pedagogia-cultura-apprendere/trasmissione"
+          ]
+        }
+      ],
+      "previousAudit": "materials-20261104-audit.json"
+    },
+    {
+      "file": "Pedagogia generale III parte.pptx",
+      "sha256": "bf1e58500a7cc513824411b36e92a324c1b78064c084171cc2581f88d3a0ed44",
+      "pageCount": 112,
+      "kind": "slides",
+      "status": "concepts-integrated",
+      "review": "Letto tutto il testo. Nessuna immagine incorporata; note PPT prive di contenuti aggiuntivi. Schemi testuali rielaborati in tabelle e sequenze originali. Ripetizioni riunite senza omettere nuclei didattici.",
+      "groups": [
+        {
+          "from": 1,
+          "to": 1,
+          "topic": "Frontespizio",
+          "refs": [],
+          "status": "non-instructional",
+          "questionIds": []
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "topic": "Apprendimento socio-emotivo, partecipazione e capacità reali",
+          "refs": [
+            "pedagogia-opportunita/partecipare"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-opportunita-partecipare-1",
+            "nov26-pedagogia-opportunita-partecipare-2",
+            "nov26-pedagogia-opportunita-partecipare-3",
+            "nov26-pedagogia-opportunita-partecipare-4"
+          ]
+        },
+        {
+          "from": 4,
+          "to": 7,
+          "topic": "Motivazione, povertà educativa, IPE, NEET, diritti e opportunità",
+          "refs": [
+            "pedagogia-opportunita/partecipare",
+            "pedagogia-opportunita/poverta"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-opportunita-partecipare-1",
+            "nov26-pedagogia-opportunita-partecipare-2",
+            "nov26-pedagogia-opportunita-partecipare-3",
+            "nov26-pedagogia-opportunita-partecipare-4",
+            "nov26-pedagogia-opportunita-poverta-1",
+            "nov26-pedagogia-opportunita-poverta-2",
+            "nov26-pedagogia-opportunita-poverta-3",
+            "nov26-pedagogia-opportunita-poverta-4"
+          ]
+        },
+        {
+          "from": 8,
+          "to": 9,
+          "topic": "Crescita, educazione, diseducazione e carattere",
+          "refs": [
+            "pedagogia-abiti/metacognizione",
+            "pedagogia-abiti/disposizioni"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-abiti-disposizioni-1",
+            "nov26-pedagogia-abiti-disposizioni-2",
+            "nov26-pedagogia-abiti-disposizioni-3",
+            "nov26-pedagogia-abiti-disposizioni-4",
+            "nov26-pedagogia-abiti-metacognizione-1",
+            "nov26-pedagogia-abiti-metacognizione-2",
+            "nov26-pedagogia-abiti-metacognizione-3",
+            "nov26-pedagogia-abiti-metacognizione-4"
+          ]
+        },
+        {
+          "from": 10,
+          "to": 13,
+          "topic": "Forma mentis, hexis, habit, habitus e contesto",
+          "refs": [
+            "pedagogia-abiti/disposizioni"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-abiti-disposizioni-1",
+            "nov26-pedagogia-abiti-disposizioni-2",
+            "nov26-pedagogia-abiti-disposizioni-3",
+            "nov26-pedagogia-abiti-disposizioni-4"
+          ]
+        },
+        {
+          "from": 14,
+          "to": 16,
+          "topic": "Bateson: livelli, protoapprendimento e contesti di condizionamento",
+          "refs": [
+            "pedagogia-abiti/zero-primo",
+            "pedagogia-abiti/secondo-terzo"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-abiti-zero-primo-1",
+            "nov26-pedagogia-abiti-zero-primo-2",
+            "nov26-pedagogia-abiti-zero-primo-3",
+            "nov26-pedagogia-abiti-zero-primo-4",
+            "nov26-pedagogia-abiti-secondo-terzo-1",
+            "nov26-pedagogia-abiti-secondo-terzo-2",
+            "nov26-pedagogia-abiti-secondo-terzo-3",
+            "nov26-pedagogia-abiti-secondo-terzo-4"
+          ]
+        },
+        {
+          "from": 17,
+          "to": 18,
+          "topic": "Deuteroapprendimento, trasferimento e cambiamento delle premesse",
+          "refs": [
+            "pedagogia-abiti/secondo-terzo"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-abiti-secondo-terzo-1",
+            "nov26-pedagogia-abiti-secondo-terzo-2",
+            "nov26-pedagogia-abiti-secondo-terzo-3",
+            "nov26-pedagogia-abiti-secondo-terzo-4"
+          ]
+        },
+        {
+          "from": 19,
+          "to": 21,
+          "topic": "Educabilità, Itard, Victor e disabilità",
+          "refs": [
+            "pedagogia-opportunita/itard"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-opportunita-itard-1",
+            "nov26-pedagogia-opportunita-itard-2",
+            "nov26-pedagogia-opportunita-itard-3",
+            "nov26-pedagogia-opportunita-itard-4"
+          ]
+        },
+        {
+          "from": 22,
+          "to": 23,
+          "topic": "Plasticità e condizioni dello sviluppo",
+          "refs": [
+            "pedagogia-opportunita/aspettative"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-opportunita-aspettative-1",
+            "nov26-pedagogia-opportunita-aspettative-2",
+            "nov26-pedagogia-opportunita-aspettative-3",
+            "nov26-pedagogia-opportunita-aspettative-4"
+          ]
+        },
+        {
+          "from": 24,
+          "to": 28,
+          "topic": "Aristotele: virtù, piacere, abiti e saggezza pratica",
+          "refs": [
+            "pedagogia-morale/aristotele"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-morale-aristotele-1",
+            "nov26-pedagogia-morale-aristotele-2",
+            "nov26-pedagogia-morale-aristotele-3",
+            "nov26-pedagogia-morale-aristotele-4"
+          ]
+        },
+        {
+          "from": 29,
+          "to": 32,
+          "topic": "Kant: anomia, eteronomia, autonomia ed educazione fisica/pratica",
+          "refs": [
+            "pedagogia-morale/kant-percorso"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-morale-kant-percorso-1",
+            "nov26-pedagogia-morale-kant-percorso-2",
+            "nov26-pedagogia-morale-kant-percorso-3",
+            "nov26-pedagogia-morale-kant-percorso-4"
+          ]
+        },
+        {
+          "from": 33,
+          "to": 39,
+          "topic": "Massime, leggi, educazione morale e confronto con Aristotele",
+          "refs": [
+            "pedagogia-morale/massime",
+            "pedagogia-morale/dewey"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-morale-massime-1",
+            "nov26-pedagogia-morale-massime-2",
+            "nov26-pedagogia-morale-massime-3",
+            "nov26-pedagogia-morale-massime-4",
+            "nov26-pedagogia-morale-dewey-1",
+            "nov26-pedagogia-morale-dewey-2",
+            "nov26-pedagogia-morale-dewey-3",
+            "nov26-pedagogia-morale-dewey-4"
+          ]
+        },
+        {
+          "from": 40,
+          "to": 40,
+          "topic": "Disciplina, cultura, civilizzazione e moralità",
+          "refs": [
+            "pedagogia-morale/kant-percorso"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-morale-kant-percorso-1",
+            "nov26-pedagogia-morale-kant-percorso-2",
+            "nov26-pedagogia-morale-kant-percorso-3",
+            "nov26-pedagogia-morale-kant-percorso-4"
+          ]
+        },
+        {
+          "from": 41,
+          "to": 42,
+          "topic": "Dewey: riflessività, carattere e personalità",
+          "refs": [
+            "pedagogia-morale/dewey"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-morale-dewey-1",
+            "nov26-pedagogia-morale-dewey-2",
+            "nov26-pedagogia-morale-dewey-3",
+            "nov26-pedagogia-morale-dewey-4"
+          ]
+        },
+        {
+          "from": 43,
+          "to": 46,
+          "topic": "Educabilità affettiva, modello a due momenti e Freud",
+          "refs": [
+            "pedagogia-affetti/freud",
+            "pedagogia-affetti/nussbaum"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-affetti-freud-1",
+            "nov26-pedagogia-affetti-freud-2",
+            "nov26-pedagogia-affetti-freud-3",
+            "nov26-pedagogia-affetti-freud-4",
+            "nov26-pedagogia-affetti-nussbaum-1",
+            "nov26-pedagogia-affetti-nussbaum-2",
+            "nov26-pedagogia-affetti-nussbaum-3",
+            "nov26-pedagogia-affetti-nussbaum-4"
+          ]
+        },
+        {
+          "from": 47,
+          "to": 47,
+          "topic": "Nussbaum e prospettiva cognitiva neostoica",
+          "refs": [
+            "pedagogia-affetti/nussbaum"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-affetti-nussbaum-1",
+            "nov26-pedagogia-affetti-nussbaum-2",
+            "nov26-pedagogia-affetti-nussbaum-3",
+            "nov26-pedagogia-affetti-nussbaum-4"
+          ]
+        },
+        {
+          "from": 48,
+          "to": 49,
+          "topic": "LeDoux, circuiti e rielaborazione affettiva",
+          "refs": [
+            "pedagogia-affetti/ledoux",
+            "pedagogia-affetti/nussbaum"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-affetti-nussbaum-1",
+            "nov26-pedagogia-affetti-nussbaum-2",
+            "nov26-pedagogia-affetti-nussbaum-3",
+            "nov26-pedagogia-affetti-nussbaum-4",
+            "nov26-pedagogia-affetti-ledoux-1",
+            "nov26-pedagogia-affetti-ledoux-2",
+            "nov26-pedagogia-affetti-ledoux-3",
+            "nov26-pedagogia-affetti-ledoux-4"
+          ]
+        },
+        {
+          "from": 50,
+          "to": 51,
+          "topic": "Educabilità cognitiva e aspettative",
+          "refs": [
+            "pedagogia-opportunita/aspettative"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-opportunita-aspettative-1",
+            "nov26-pedagogia-opportunita-aspettative-2",
+            "nov26-pedagogia-opportunita-aspettative-3",
+            "nov26-pedagogia-opportunita-aspettative-4"
+          ]
+        },
+        {
+          "from": 52,
+          "to": 58,
+          "topic": "Rousseau, politica, natura e società",
+          "refs": [
+            "pedagogia-rousseau/societa"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-rousseau-societa-1",
+            "nov26-pedagogia-rousseau-societa-2",
+            "nov26-pedagogia-rousseau-societa-3",
+            "nov26-pedagogia-rousseau-societa-4"
+          ]
+        },
+        {
+          "from": 59,
+          "to": 61,
+          "topic": "Natura fisica, Emilio come opera e precettore",
+          "refs": [
+            "pedagogia-rousseau/maestri",
+            "pedagogia-rousseau/infanzia"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4"
+          ]
+        },
+        {
+          "from": 62,
+          "to": 63,
+          "topic": "Fasi del percorso e tre maestri",
+          "refs": [
+            "pedagogia-rousseau/maestri",
+            "pedagogia-rousseau/infanzia",
+            "pedagogia-rousseau/adolescenza"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4",
+            "nov26-pedagogia-rousseau-adolescenza-1",
+            "nov26-pedagogia-rousseau-adolescenza-2",
+            "nov26-pedagogia-rousseau-adolescenza-3",
+            "nov26-pedagogia-rousseau-adolescenza-4"
+          ]
+        },
+        {
+          "from": 64,
+          "to": 68,
+          "topic": "Libri I e II: cure, sensi, desideri, linguaggio e regia",
+          "refs": [
+            "pedagogia-rousseau/infanzia",
+            "pedagogia-rousseau/maestri"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4"
+          ]
+        },
+        {
+          "from": 69,
+          "to": 70,
+          "topic": "Libri III e IV: utilità, lavoro, passioni e religione",
+          "refs": [
+            "pedagogia-rousseau/adolescenza"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-rousseau-adolescenza-1",
+            "nov26-pedagogia-rousseau-adolescenza-2",
+            "nov26-pedagogia-rousseau-adolescenza-3",
+            "nov26-pedagogia-rousseau-adolescenza-4"
+          ]
+        },
+        {
+          "from": 71,
+          "to": 71,
+          "topic": "Libro V: Sofia e educazione femminile",
+          "refs": [
+            "pedagogia-rousseau/sofia"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-rousseau-sofia-1",
+            "nov26-pedagogia-rousseau-sofia-2",
+            "nov26-pedagogia-rousseau-sofia-3",
+            "nov26-pedagogia-rousseau-sofia-4"
+          ]
+        },
+        {
+          "from": 72,
+          "to": 74,
+          "topic": "Sintesi, potenzialità individuali e critica della società",
+          "refs": [
+            "pedagogia-rousseau/sofia",
+            "pedagogia-rousseau/societa"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-rousseau-societa-1",
+            "nov26-pedagogia-rousseau-societa-2",
+            "nov26-pedagogia-rousseau-societa-3",
+            "nov26-pedagogia-rousseau-societa-4",
+            "nov26-pedagogia-rousseau-sofia-1",
+            "nov26-pedagogia-rousseau-sofia-2",
+            "nov26-pedagogia-rousseau-sofia-3",
+            "nov26-pedagogia-rousseau-sofia-4"
+          ]
+        },
+        {
+          "from": 75,
+          "to": 78,
+          "topic": "Helvétius: sensibilità, memoria, ambiente e istruzione pubblica",
+          "refs": [
+            "pedagogia-intelligenze/helvetius"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-intelligenze-helvetius-1",
+            "nov26-pedagogia-intelligenze-helvetius-2",
+            "nov26-pedagogia-intelligenze-helvetius-3",
+            "nov26-pedagogia-intelligenze-helvetius-4"
+          ]
+        },
+        {
+          "from": 79,
+          "to": 83,
+          "topic": "Interazionismo, Gardner, ereditabilità e personalizzazione",
+          "refs": [
+            "pedagogia-intelligenze/interazione",
+            "pedagogia-intelligenze/gardner"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-intelligenze-interazione-1",
+            "nov26-pedagogia-intelligenze-interazione-2",
+            "nov26-pedagogia-intelligenze-interazione-3",
+            "nov26-pedagogia-intelligenze-interazione-4",
+            "nov26-pedagogia-intelligenze-gardner-1",
+            "nov26-pedagogia-intelligenze-gardner-2",
+            "nov26-pedagogia-intelligenze-gardner-3",
+            "nov26-pedagogia-intelligenze-gardner-4"
+          ]
+        },
+        {
+          "from": 84,
+          "to": 86,
+          "topic": "Metacognizione, flessibilità e arte dell’educare",
+          "refs": [
+            "pedagogia-abiti/metacognizione",
+            "pedagogia-esperienza/direzione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-abiti-metacognizione-1",
+            "nov26-pedagogia-abiti-metacognizione-2",
+            "nov26-pedagogia-abiti-metacognizione-3",
+            "nov26-pedagogia-abiti-metacognizione-4",
+            "nov26-pedagogia-esperienza-direzione-1",
+            "nov26-pedagogia-esperienza-direzione-2",
+            "nov26-pedagogia-esperienza-direzione-3",
+            "nov26-pedagogia-esperienza-direzione-4"
+          ]
+        },
+        {
+          "from": 87,
+          "to": 88,
+          "topic": "Continuità e direzionalità dell’esperienza",
+          "refs": [
+            "pedagogia-esperienza/direzione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-esperienza-direzione-1",
+            "nov26-pedagogia-esperienza-direzione-2",
+            "nov26-pedagogia-esperienza-direzione-3",
+            "nov26-pedagogia-esperienza-direzione-4"
+          ]
+        },
+        {
+          "from": 89,
+          "to": 91,
+          "topic": "Herbart, sistematicità ed esperienze critiche",
+          "refs": [
+            "pedagogia-esperienza/sistema"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-esperienza-sistema-1",
+            "nov26-pedagogia-esperienza-sistema-2",
+            "nov26-pedagogia-esperienza-sistema-3",
+            "nov26-pedagogia-esperienza-sistema-4"
+          ]
+        },
+        {
+          "from": 92,
+          "to": 95,
+          "topic": "Bertin, interferenze, selettività e media",
+          "refs": [
+            "pedagogia-esperienza/selezione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-esperienza-selezione-1",
+            "nov26-pedagogia-esperienza-selezione-2",
+            "nov26-pedagogia-esperienza-selezione-3",
+            "nov26-pedagogia-esperienza-selezione-4"
+          ]
+        },
+        {
+          "from": 96,
+          "to": 98,
+          "topic": "Educatore, educando, triade, agenti e agenzie",
+          "refs": [
+            "pedagogia-rete/agenzie",
+            "pedagogia-rete/transazione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-rete-agenzie-1",
+            "nov26-pedagogia-rete-agenzie-2",
+            "nov26-pedagogia-rete-agenzie-3",
+            "nov26-pedagogia-rete-agenzie-4",
+            "nov26-pedagogia-rete-transazione-1",
+            "nov26-pedagogia-rete-transazione-2",
+            "nov26-pedagogia-rete-transazione-3",
+            "nov26-pedagogia-rete-transazione-4"
+          ]
+        },
+        {
+          "from": 99,
+          "to": 101,
+          "topic": "Reti, intenzionalità e coordinamento fra agenzie",
+          "refs": [
+            "pedagogia-rete/agenzie",
+            "pedagogia-esperienza/progettare"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-esperienza-progettare-1",
+            "nov26-pedagogia-esperienza-progettare-2",
+            "nov26-pedagogia-esperienza-progettare-3",
+            "nov26-pedagogia-esperienza-progettare-4",
+            "nov26-pedagogia-rete-agenzie-1",
+            "nov26-pedagogia-rete-agenzie-2",
+            "nov26-pedagogia-rete-agenzie-3",
+            "nov26-pedagogia-rete-agenzie-4"
+          ]
+        },
+        {
+          "from": 102,
+          "to": 107,
+          "topic": "Asimmetria, attori, circolarità, Dewey e transazione",
+          "refs": [
+            "pedagogia-rete/transazione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-rete-transazione-1",
+            "nov26-pedagogia-rete-transazione-2",
+            "nov26-pedagogia-rete-transazione-3",
+            "nov26-pedagogia-rete-transazione-4"
+          ]
+        },
+        {
+          "from": 108,
+          "to": 112,
+          "topic": "Autoazione e due significati della meta-azione",
+          "refs": [
+            "pedagogia-rete/significati"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-rete-significati-1",
+            "nov26-pedagogia-rete-significati-2",
+            "nov26-pedagogia-rete-significati-3",
+            "nov26-pedagogia-rete-significati-4"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "status": "non-instructional",
+          "refs": [],
+          "questionIds": []
+        },
+        {
+          "page": 2,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/partecipare"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-partecipare-1",
+            "nov26-pedagogia-opportunita-partecipare-2",
+            "nov26-pedagogia-opportunita-partecipare-3",
+            "nov26-pedagogia-opportunita-partecipare-4"
+          ]
+        },
+        {
+          "page": 3,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/partecipare"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-partecipare-1",
+            "nov26-pedagogia-opportunita-partecipare-2",
+            "nov26-pedagogia-opportunita-partecipare-3",
+            "nov26-pedagogia-opportunita-partecipare-4"
+          ]
+        },
+        {
+          "page": 4,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/partecipare",
+            "pedagogia-opportunita/poverta"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-partecipare-1",
+            "nov26-pedagogia-opportunita-partecipare-2",
+            "nov26-pedagogia-opportunita-partecipare-3",
+            "nov26-pedagogia-opportunita-partecipare-4",
+            "nov26-pedagogia-opportunita-poverta-1",
+            "nov26-pedagogia-opportunita-poverta-2",
+            "nov26-pedagogia-opportunita-poverta-3",
+            "nov26-pedagogia-opportunita-poverta-4"
+          ]
+        },
+        {
+          "page": 5,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/partecipare",
+            "pedagogia-opportunita/poverta"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-partecipare-1",
+            "nov26-pedagogia-opportunita-partecipare-2",
+            "nov26-pedagogia-opportunita-partecipare-3",
+            "nov26-pedagogia-opportunita-partecipare-4",
+            "nov26-pedagogia-opportunita-poverta-1",
+            "nov26-pedagogia-opportunita-poverta-2",
+            "nov26-pedagogia-opportunita-poverta-3",
+            "nov26-pedagogia-opportunita-poverta-4"
+          ]
+        },
+        {
+          "page": 6,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/partecipare",
+            "pedagogia-opportunita/poverta"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-partecipare-1",
+            "nov26-pedagogia-opportunita-partecipare-2",
+            "nov26-pedagogia-opportunita-partecipare-3",
+            "nov26-pedagogia-opportunita-partecipare-4",
+            "nov26-pedagogia-opportunita-poverta-1",
+            "nov26-pedagogia-opportunita-poverta-2",
+            "nov26-pedagogia-opportunita-poverta-3",
+            "nov26-pedagogia-opportunita-poverta-4"
+          ]
+        },
+        {
+          "page": 7,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/partecipare",
+            "pedagogia-opportunita/poverta"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-partecipare-1",
+            "nov26-pedagogia-opportunita-partecipare-2",
+            "nov26-pedagogia-opportunita-partecipare-3",
+            "nov26-pedagogia-opportunita-partecipare-4",
+            "nov26-pedagogia-opportunita-poverta-1",
+            "nov26-pedagogia-opportunita-poverta-2",
+            "nov26-pedagogia-opportunita-poverta-3",
+            "nov26-pedagogia-opportunita-poverta-4"
+          ]
+        },
+        {
+          "page": 8,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/metacognizione",
+            "pedagogia-abiti/disposizioni"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-disposizioni-1",
+            "nov26-pedagogia-abiti-disposizioni-2",
+            "nov26-pedagogia-abiti-disposizioni-3",
+            "nov26-pedagogia-abiti-disposizioni-4",
+            "nov26-pedagogia-abiti-metacognizione-1",
+            "nov26-pedagogia-abiti-metacognizione-2",
+            "nov26-pedagogia-abiti-metacognizione-3",
+            "nov26-pedagogia-abiti-metacognizione-4"
+          ]
+        },
+        {
+          "page": 9,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/metacognizione",
+            "pedagogia-abiti/disposizioni"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-disposizioni-1",
+            "nov26-pedagogia-abiti-disposizioni-2",
+            "nov26-pedagogia-abiti-disposizioni-3",
+            "nov26-pedagogia-abiti-disposizioni-4",
+            "nov26-pedagogia-abiti-metacognizione-1",
+            "nov26-pedagogia-abiti-metacognizione-2",
+            "nov26-pedagogia-abiti-metacognizione-3",
+            "nov26-pedagogia-abiti-metacognizione-4"
+          ]
+        },
+        {
+          "page": 10,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/disposizioni"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-disposizioni-1",
+            "nov26-pedagogia-abiti-disposizioni-2",
+            "nov26-pedagogia-abiti-disposizioni-3",
+            "nov26-pedagogia-abiti-disposizioni-4"
+          ]
+        },
+        {
+          "page": 11,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/disposizioni"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-disposizioni-1",
+            "nov26-pedagogia-abiti-disposizioni-2",
+            "nov26-pedagogia-abiti-disposizioni-3",
+            "nov26-pedagogia-abiti-disposizioni-4"
+          ]
+        },
+        {
+          "page": 12,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/disposizioni"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-disposizioni-1",
+            "nov26-pedagogia-abiti-disposizioni-2",
+            "nov26-pedagogia-abiti-disposizioni-3",
+            "nov26-pedagogia-abiti-disposizioni-4"
+          ]
+        },
+        {
+          "page": 13,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/disposizioni"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-disposizioni-1",
+            "nov26-pedagogia-abiti-disposizioni-2",
+            "nov26-pedagogia-abiti-disposizioni-3",
+            "nov26-pedagogia-abiti-disposizioni-4"
+          ]
+        },
+        {
+          "page": 14,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/zero-primo",
+            "pedagogia-abiti/secondo-terzo"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-zero-primo-1",
+            "nov26-pedagogia-abiti-zero-primo-2",
+            "nov26-pedagogia-abiti-zero-primo-3",
+            "nov26-pedagogia-abiti-zero-primo-4",
+            "nov26-pedagogia-abiti-secondo-terzo-1",
+            "nov26-pedagogia-abiti-secondo-terzo-2",
+            "nov26-pedagogia-abiti-secondo-terzo-3",
+            "nov26-pedagogia-abiti-secondo-terzo-4"
+          ]
+        },
+        {
+          "page": 15,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/zero-primo",
+            "pedagogia-abiti/secondo-terzo"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-zero-primo-1",
+            "nov26-pedagogia-abiti-zero-primo-2",
+            "nov26-pedagogia-abiti-zero-primo-3",
+            "nov26-pedagogia-abiti-zero-primo-4",
+            "nov26-pedagogia-abiti-secondo-terzo-1",
+            "nov26-pedagogia-abiti-secondo-terzo-2",
+            "nov26-pedagogia-abiti-secondo-terzo-3",
+            "nov26-pedagogia-abiti-secondo-terzo-4"
+          ]
+        },
+        {
+          "page": 16,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/zero-primo",
+            "pedagogia-abiti/secondo-terzo"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-zero-primo-1",
+            "nov26-pedagogia-abiti-zero-primo-2",
+            "nov26-pedagogia-abiti-zero-primo-3",
+            "nov26-pedagogia-abiti-zero-primo-4",
+            "nov26-pedagogia-abiti-secondo-terzo-1",
+            "nov26-pedagogia-abiti-secondo-terzo-2",
+            "nov26-pedagogia-abiti-secondo-terzo-3",
+            "nov26-pedagogia-abiti-secondo-terzo-4"
+          ]
+        },
+        {
+          "page": 17,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/secondo-terzo"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-secondo-terzo-1",
+            "nov26-pedagogia-abiti-secondo-terzo-2",
+            "nov26-pedagogia-abiti-secondo-terzo-3",
+            "nov26-pedagogia-abiti-secondo-terzo-4"
+          ]
+        },
+        {
+          "page": 18,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/secondo-terzo"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-secondo-terzo-1",
+            "nov26-pedagogia-abiti-secondo-terzo-2",
+            "nov26-pedagogia-abiti-secondo-terzo-3",
+            "nov26-pedagogia-abiti-secondo-terzo-4"
+          ]
+        },
+        {
+          "page": 19,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/itard"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-itard-1",
+            "nov26-pedagogia-opportunita-itard-2",
+            "nov26-pedagogia-opportunita-itard-3",
+            "nov26-pedagogia-opportunita-itard-4"
+          ]
+        },
+        {
+          "page": 20,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/itard"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-itard-1",
+            "nov26-pedagogia-opportunita-itard-2",
+            "nov26-pedagogia-opportunita-itard-3",
+            "nov26-pedagogia-opportunita-itard-4"
+          ]
+        },
+        {
+          "page": 21,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/itard"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-itard-1",
+            "nov26-pedagogia-opportunita-itard-2",
+            "nov26-pedagogia-opportunita-itard-3",
+            "nov26-pedagogia-opportunita-itard-4"
+          ]
+        },
+        {
+          "page": 22,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/aspettative"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-aspettative-1",
+            "nov26-pedagogia-opportunita-aspettative-2",
+            "nov26-pedagogia-opportunita-aspettative-3",
+            "nov26-pedagogia-opportunita-aspettative-4"
+          ]
+        },
+        {
+          "page": 23,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/aspettative"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-aspettative-1",
+            "nov26-pedagogia-opportunita-aspettative-2",
+            "nov26-pedagogia-opportunita-aspettative-3",
+            "nov26-pedagogia-opportunita-aspettative-4"
+          ]
+        },
+        {
+          "page": 24,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/aristotele"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-aristotele-1",
+            "nov26-pedagogia-morale-aristotele-2",
+            "nov26-pedagogia-morale-aristotele-3",
+            "nov26-pedagogia-morale-aristotele-4"
+          ]
+        },
+        {
+          "page": 25,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/aristotele"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-aristotele-1",
+            "nov26-pedagogia-morale-aristotele-2",
+            "nov26-pedagogia-morale-aristotele-3",
+            "nov26-pedagogia-morale-aristotele-4"
+          ]
+        },
+        {
+          "page": 26,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/aristotele"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-aristotele-1",
+            "nov26-pedagogia-morale-aristotele-2",
+            "nov26-pedagogia-morale-aristotele-3",
+            "nov26-pedagogia-morale-aristotele-4"
+          ]
+        },
+        {
+          "page": 27,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/aristotele"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-aristotele-1",
+            "nov26-pedagogia-morale-aristotele-2",
+            "nov26-pedagogia-morale-aristotele-3",
+            "nov26-pedagogia-morale-aristotele-4"
+          ]
+        },
+        {
+          "page": 28,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/aristotele"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-aristotele-1",
+            "nov26-pedagogia-morale-aristotele-2",
+            "nov26-pedagogia-morale-aristotele-3",
+            "nov26-pedagogia-morale-aristotele-4"
+          ]
+        },
+        {
+          "page": 29,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/kant-percorso"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-kant-percorso-1",
+            "nov26-pedagogia-morale-kant-percorso-2",
+            "nov26-pedagogia-morale-kant-percorso-3",
+            "nov26-pedagogia-morale-kant-percorso-4"
+          ]
+        },
+        {
+          "page": 30,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/kant-percorso"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-kant-percorso-1",
+            "nov26-pedagogia-morale-kant-percorso-2",
+            "nov26-pedagogia-morale-kant-percorso-3",
+            "nov26-pedagogia-morale-kant-percorso-4"
+          ]
+        },
+        {
+          "page": 31,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/kant-percorso"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-kant-percorso-1",
+            "nov26-pedagogia-morale-kant-percorso-2",
+            "nov26-pedagogia-morale-kant-percorso-3",
+            "nov26-pedagogia-morale-kant-percorso-4"
+          ]
+        },
+        {
+          "page": 32,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/kant-percorso"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-kant-percorso-1",
+            "nov26-pedagogia-morale-kant-percorso-2",
+            "nov26-pedagogia-morale-kant-percorso-3",
+            "nov26-pedagogia-morale-kant-percorso-4"
+          ]
+        },
+        {
+          "page": 33,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/massime",
+            "pedagogia-morale/dewey"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-massime-1",
+            "nov26-pedagogia-morale-massime-2",
+            "nov26-pedagogia-morale-massime-3",
+            "nov26-pedagogia-morale-massime-4",
+            "nov26-pedagogia-morale-dewey-1",
+            "nov26-pedagogia-morale-dewey-2",
+            "nov26-pedagogia-morale-dewey-3",
+            "nov26-pedagogia-morale-dewey-4"
+          ]
+        },
+        {
+          "page": 34,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/massime",
+            "pedagogia-morale/dewey"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-massime-1",
+            "nov26-pedagogia-morale-massime-2",
+            "nov26-pedagogia-morale-massime-3",
+            "nov26-pedagogia-morale-massime-4",
+            "nov26-pedagogia-morale-dewey-1",
+            "nov26-pedagogia-morale-dewey-2",
+            "nov26-pedagogia-morale-dewey-3",
+            "nov26-pedagogia-morale-dewey-4"
+          ]
+        },
+        {
+          "page": 35,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/massime",
+            "pedagogia-morale/dewey"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-massime-1",
+            "nov26-pedagogia-morale-massime-2",
+            "nov26-pedagogia-morale-massime-3",
+            "nov26-pedagogia-morale-massime-4",
+            "nov26-pedagogia-morale-dewey-1",
+            "nov26-pedagogia-morale-dewey-2",
+            "nov26-pedagogia-morale-dewey-3",
+            "nov26-pedagogia-morale-dewey-4"
+          ]
+        },
+        {
+          "page": 36,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/massime",
+            "pedagogia-morale/dewey"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-massime-1",
+            "nov26-pedagogia-morale-massime-2",
+            "nov26-pedagogia-morale-massime-3",
+            "nov26-pedagogia-morale-massime-4",
+            "nov26-pedagogia-morale-dewey-1",
+            "nov26-pedagogia-morale-dewey-2",
+            "nov26-pedagogia-morale-dewey-3",
+            "nov26-pedagogia-morale-dewey-4"
+          ]
+        },
+        {
+          "page": 37,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/massime",
+            "pedagogia-morale/dewey"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-massime-1",
+            "nov26-pedagogia-morale-massime-2",
+            "nov26-pedagogia-morale-massime-3",
+            "nov26-pedagogia-morale-massime-4",
+            "nov26-pedagogia-morale-dewey-1",
+            "nov26-pedagogia-morale-dewey-2",
+            "nov26-pedagogia-morale-dewey-3",
+            "nov26-pedagogia-morale-dewey-4"
+          ]
+        },
+        {
+          "page": 38,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/massime",
+            "pedagogia-morale/dewey"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-massime-1",
+            "nov26-pedagogia-morale-massime-2",
+            "nov26-pedagogia-morale-massime-3",
+            "nov26-pedagogia-morale-massime-4",
+            "nov26-pedagogia-morale-dewey-1",
+            "nov26-pedagogia-morale-dewey-2",
+            "nov26-pedagogia-morale-dewey-3",
+            "nov26-pedagogia-morale-dewey-4"
+          ]
+        },
+        {
+          "page": 39,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/massime",
+            "pedagogia-morale/dewey"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-massime-1",
+            "nov26-pedagogia-morale-massime-2",
+            "nov26-pedagogia-morale-massime-3",
+            "nov26-pedagogia-morale-massime-4",
+            "nov26-pedagogia-morale-dewey-1",
+            "nov26-pedagogia-morale-dewey-2",
+            "nov26-pedagogia-morale-dewey-3",
+            "nov26-pedagogia-morale-dewey-4"
+          ]
+        },
+        {
+          "page": 40,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/kant-percorso"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-kant-percorso-1",
+            "nov26-pedagogia-morale-kant-percorso-2",
+            "nov26-pedagogia-morale-kant-percorso-3",
+            "nov26-pedagogia-morale-kant-percorso-4"
+          ]
+        },
+        {
+          "page": 41,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/dewey"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-dewey-1",
+            "nov26-pedagogia-morale-dewey-2",
+            "nov26-pedagogia-morale-dewey-3",
+            "nov26-pedagogia-morale-dewey-4"
+          ]
+        },
+        {
+          "page": 42,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-morale/dewey"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-morale-dewey-1",
+            "nov26-pedagogia-morale-dewey-2",
+            "nov26-pedagogia-morale-dewey-3",
+            "nov26-pedagogia-morale-dewey-4"
+          ]
+        },
+        {
+          "page": 43,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-affetti/freud",
+            "pedagogia-affetti/nussbaum"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-affetti-freud-1",
+            "nov26-pedagogia-affetti-freud-2",
+            "nov26-pedagogia-affetti-freud-3",
+            "nov26-pedagogia-affetti-freud-4",
+            "nov26-pedagogia-affetti-nussbaum-1",
+            "nov26-pedagogia-affetti-nussbaum-2",
+            "nov26-pedagogia-affetti-nussbaum-3",
+            "nov26-pedagogia-affetti-nussbaum-4"
+          ]
+        },
+        {
+          "page": 44,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-affetti/freud",
+            "pedagogia-affetti/nussbaum"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-affetti-freud-1",
+            "nov26-pedagogia-affetti-freud-2",
+            "nov26-pedagogia-affetti-freud-3",
+            "nov26-pedagogia-affetti-freud-4",
+            "nov26-pedagogia-affetti-nussbaum-1",
+            "nov26-pedagogia-affetti-nussbaum-2",
+            "nov26-pedagogia-affetti-nussbaum-3",
+            "nov26-pedagogia-affetti-nussbaum-4"
+          ]
+        },
+        {
+          "page": 45,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-affetti/freud",
+            "pedagogia-affetti/nussbaum"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-affetti-freud-1",
+            "nov26-pedagogia-affetti-freud-2",
+            "nov26-pedagogia-affetti-freud-3",
+            "nov26-pedagogia-affetti-freud-4",
+            "nov26-pedagogia-affetti-nussbaum-1",
+            "nov26-pedagogia-affetti-nussbaum-2",
+            "nov26-pedagogia-affetti-nussbaum-3",
+            "nov26-pedagogia-affetti-nussbaum-4"
+          ]
+        },
+        {
+          "page": 46,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-affetti/freud",
+            "pedagogia-affetti/nussbaum"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-affetti-freud-1",
+            "nov26-pedagogia-affetti-freud-2",
+            "nov26-pedagogia-affetti-freud-3",
+            "nov26-pedagogia-affetti-freud-4",
+            "nov26-pedagogia-affetti-nussbaum-1",
+            "nov26-pedagogia-affetti-nussbaum-2",
+            "nov26-pedagogia-affetti-nussbaum-3",
+            "nov26-pedagogia-affetti-nussbaum-4"
+          ]
+        },
+        {
+          "page": 47,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-affetti/nussbaum"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-affetti-nussbaum-1",
+            "nov26-pedagogia-affetti-nussbaum-2",
+            "nov26-pedagogia-affetti-nussbaum-3",
+            "nov26-pedagogia-affetti-nussbaum-4"
+          ]
+        },
+        {
+          "page": 48,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-affetti/ledoux",
+            "pedagogia-affetti/nussbaum"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-affetti-nussbaum-1",
+            "nov26-pedagogia-affetti-nussbaum-2",
+            "nov26-pedagogia-affetti-nussbaum-3",
+            "nov26-pedagogia-affetti-nussbaum-4",
+            "nov26-pedagogia-affetti-ledoux-1",
+            "nov26-pedagogia-affetti-ledoux-2",
+            "nov26-pedagogia-affetti-ledoux-3",
+            "nov26-pedagogia-affetti-ledoux-4"
+          ]
+        },
+        {
+          "page": 49,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-affetti/ledoux",
+            "pedagogia-affetti/nussbaum"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-affetti-nussbaum-1",
+            "nov26-pedagogia-affetti-nussbaum-2",
+            "nov26-pedagogia-affetti-nussbaum-3",
+            "nov26-pedagogia-affetti-nussbaum-4",
+            "nov26-pedagogia-affetti-ledoux-1",
+            "nov26-pedagogia-affetti-ledoux-2",
+            "nov26-pedagogia-affetti-ledoux-3",
+            "nov26-pedagogia-affetti-ledoux-4"
+          ]
+        },
+        {
+          "page": 50,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/aspettative"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-aspettative-1",
+            "nov26-pedagogia-opportunita-aspettative-2",
+            "nov26-pedagogia-opportunita-aspettative-3",
+            "nov26-pedagogia-opportunita-aspettative-4"
+          ]
+        },
+        {
+          "page": 51,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-opportunita/aspettative"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-opportunita-aspettative-1",
+            "nov26-pedagogia-opportunita-aspettative-2",
+            "nov26-pedagogia-opportunita-aspettative-3",
+            "nov26-pedagogia-opportunita-aspettative-4"
+          ]
+        },
+        {
+          "page": 52,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/societa"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-societa-1",
+            "nov26-pedagogia-rousseau-societa-2",
+            "nov26-pedagogia-rousseau-societa-3",
+            "nov26-pedagogia-rousseau-societa-4"
+          ]
+        },
+        {
+          "page": 53,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/societa"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-societa-1",
+            "nov26-pedagogia-rousseau-societa-2",
+            "nov26-pedagogia-rousseau-societa-3",
+            "nov26-pedagogia-rousseau-societa-4"
+          ]
+        },
+        {
+          "page": 54,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/societa"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-societa-1",
+            "nov26-pedagogia-rousseau-societa-2",
+            "nov26-pedagogia-rousseau-societa-3",
+            "nov26-pedagogia-rousseau-societa-4"
+          ]
+        },
+        {
+          "page": 55,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/societa"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-societa-1",
+            "nov26-pedagogia-rousseau-societa-2",
+            "nov26-pedagogia-rousseau-societa-3",
+            "nov26-pedagogia-rousseau-societa-4"
+          ]
+        },
+        {
+          "page": 56,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/societa"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-societa-1",
+            "nov26-pedagogia-rousseau-societa-2",
+            "nov26-pedagogia-rousseau-societa-3",
+            "nov26-pedagogia-rousseau-societa-4"
+          ]
+        },
+        {
+          "page": 57,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/societa"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-societa-1",
+            "nov26-pedagogia-rousseau-societa-2",
+            "nov26-pedagogia-rousseau-societa-3",
+            "nov26-pedagogia-rousseau-societa-4"
+          ]
+        },
+        {
+          "page": 58,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/societa"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-societa-1",
+            "nov26-pedagogia-rousseau-societa-2",
+            "nov26-pedagogia-rousseau-societa-3",
+            "nov26-pedagogia-rousseau-societa-4"
+          ]
+        },
+        {
+          "page": 59,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/maestri",
+            "pedagogia-rousseau/infanzia"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4"
+          ]
+        },
+        {
+          "page": 60,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/maestri",
+            "pedagogia-rousseau/infanzia"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4"
+          ]
+        },
+        {
+          "page": 61,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/maestri",
+            "pedagogia-rousseau/infanzia"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4"
+          ]
+        },
+        {
+          "page": 62,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/maestri",
+            "pedagogia-rousseau/infanzia",
+            "pedagogia-rousseau/adolescenza"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4",
+            "nov26-pedagogia-rousseau-adolescenza-1",
+            "nov26-pedagogia-rousseau-adolescenza-2",
+            "nov26-pedagogia-rousseau-adolescenza-3",
+            "nov26-pedagogia-rousseau-adolescenza-4"
+          ]
+        },
+        {
+          "page": 63,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/maestri",
+            "pedagogia-rousseau/infanzia",
+            "pedagogia-rousseau/adolescenza"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4",
+            "nov26-pedagogia-rousseau-adolescenza-1",
+            "nov26-pedagogia-rousseau-adolescenza-2",
+            "nov26-pedagogia-rousseau-adolescenza-3",
+            "nov26-pedagogia-rousseau-adolescenza-4"
+          ]
+        },
+        {
+          "page": 64,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/infanzia",
+            "pedagogia-rousseau/maestri"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4"
+          ]
+        },
+        {
+          "page": 65,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/infanzia",
+            "pedagogia-rousseau/maestri"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4"
+          ]
+        },
+        {
+          "page": 66,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/infanzia",
+            "pedagogia-rousseau/maestri"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4"
+          ]
+        },
+        {
+          "page": 67,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/infanzia",
+            "pedagogia-rousseau/maestri"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4"
+          ]
+        },
+        {
+          "page": 68,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/infanzia",
+            "pedagogia-rousseau/maestri"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-maestri-1",
+            "nov26-pedagogia-rousseau-maestri-2",
+            "nov26-pedagogia-rousseau-maestri-3",
+            "nov26-pedagogia-rousseau-maestri-4",
+            "nov26-pedagogia-rousseau-infanzia-1",
+            "nov26-pedagogia-rousseau-infanzia-2",
+            "nov26-pedagogia-rousseau-infanzia-3",
+            "nov26-pedagogia-rousseau-infanzia-4"
+          ]
+        },
+        {
+          "page": 69,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/adolescenza"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-adolescenza-1",
+            "nov26-pedagogia-rousseau-adolescenza-2",
+            "nov26-pedagogia-rousseau-adolescenza-3",
+            "nov26-pedagogia-rousseau-adolescenza-4"
+          ]
+        },
+        {
+          "page": 70,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/adolescenza"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-adolescenza-1",
+            "nov26-pedagogia-rousseau-adolescenza-2",
+            "nov26-pedagogia-rousseau-adolescenza-3",
+            "nov26-pedagogia-rousseau-adolescenza-4"
+          ]
+        },
+        {
+          "page": 71,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/sofia"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-sofia-1",
+            "nov26-pedagogia-rousseau-sofia-2",
+            "nov26-pedagogia-rousseau-sofia-3",
+            "nov26-pedagogia-rousseau-sofia-4"
+          ]
+        },
+        {
+          "page": 72,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/sofia",
+            "pedagogia-rousseau/societa"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-societa-1",
+            "nov26-pedagogia-rousseau-societa-2",
+            "nov26-pedagogia-rousseau-societa-3",
+            "nov26-pedagogia-rousseau-societa-4",
+            "nov26-pedagogia-rousseau-sofia-1",
+            "nov26-pedagogia-rousseau-sofia-2",
+            "nov26-pedagogia-rousseau-sofia-3",
+            "nov26-pedagogia-rousseau-sofia-4"
+          ]
+        },
+        {
+          "page": 73,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/sofia",
+            "pedagogia-rousseau/societa"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-societa-1",
+            "nov26-pedagogia-rousseau-societa-2",
+            "nov26-pedagogia-rousseau-societa-3",
+            "nov26-pedagogia-rousseau-societa-4",
+            "nov26-pedagogia-rousseau-sofia-1",
+            "nov26-pedagogia-rousseau-sofia-2",
+            "nov26-pedagogia-rousseau-sofia-3",
+            "nov26-pedagogia-rousseau-sofia-4"
+          ]
+        },
+        {
+          "page": 74,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rousseau/sofia",
+            "pedagogia-rousseau/societa"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rousseau-societa-1",
+            "nov26-pedagogia-rousseau-societa-2",
+            "nov26-pedagogia-rousseau-societa-3",
+            "nov26-pedagogia-rousseau-societa-4",
+            "nov26-pedagogia-rousseau-sofia-1",
+            "nov26-pedagogia-rousseau-sofia-2",
+            "nov26-pedagogia-rousseau-sofia-3",
+            "nov26-pedagogia-rousseau-sofia-4"
+          ]
+        },
+        {
+          "page": 75,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-intelligenze/helvetius"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-intelligenze-helvetius-1",
+            "nov26-pedagogia-intelligenze-helvetius-2",
+            "nov26-pedagogia-intelligenze-helvetius-3",
+            "nov26-pedagogia-intelligenze-helvetius-4"
+          ]
+        },
+        {
+          "page": 76,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-intelligenze/helvetius"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-intelligenze-helvetius-1",
+            "nov26-pedagogia-intelligenze-helvetius-2",
+            "nov26-pedagogia-intelligenze-helvetius-3",
+            "nov26-pedagogia-intelligenze-helvetius-4"
+          ]
+        },
+        {
+          "page": 77,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-intelligenze/helvetius"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-intelligenze-helvetius-1",
+            "nov26-pedagogia-intelligenze-helvetius-2",
+            "nov26-pedagogia-intelligenze-helvetius-3",
+            "nov26-pedagogia-intelligenze-helvetius-4"
+          ]
+        },
+        {
+          "page": 78,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-intelligenze/helvetius"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-intelligenze-helvetius-1",
+            "nov26-pedagogia-intelligenze-helvetius-2",
+            "nov26-pedagogia-intelligenze-helvetius-3",
+            "nov26-pedagogia-intelligenze-helvetius-4"
+          ]
+        },
+        {
+          "page": 79,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-intelligenze/interazione",
+            "pedagogia-intelligenze/gardner"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-intelligenze-interazione-1",
+            "nov26-pedagogia-intelligenze-interazione-2",
+            "nov26-pedagogia-intelligenze-interazione-3",
+            "nov26-pedagogia-intelligenze-interazione-4",
+            "nov26-pedagogia-intelligenze-gardner-1",
+            "nov26-pedagogia-intelligenze-gardner-2",
+            "nov26-pedagogia-intelligenze-gardner-3",
+            "nov26-pedagogia-intelligenze-gardner-4"
+          ]
+        },
+        {
+          "page": 80,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-intelligenze/interazione",
+            "pedagogia-intelligenze/gardner"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-intelligenze-interazione-1",
+            "nov26-pedagogia-intelligenze-interazione-2",
+            "nov26-pedagogia-intelligenze-interazione-3",
+            "nov26-pedagogia-intelligenze-interazione-4",
+            "nov26-pedagogia-intelligenze-gardner-1",
+            "nov26-pedagogia-intelligenze-gardner-2",
+            "nov26-pedagogia-intelligenze-gardner-3",
+            "nov26-pedagogia-intelligenze-gardner-4"
+          ]
+        },
+        {
+          "page": 81,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-intelligenze/interazione",
+            "pedagogia-intelligenze/gardner"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-intelligenze-interazione-1",
+            "nov26-pedagogia-intelligenze-interazione-2",
+            "nov26-pedagogia-intelligenze-interazione-3",
+            "nov26-pedagogia-intelligenze-interazione-4",
+            "nov26-pedagogia-intelligenze-gardner-1",
+            "nov26-pedagogia-intelligenze-gardner-2",
+            "nov26-pedagogia-intelligenze-gardner-3",
+            "nov26-pedagogia-intelligenze-gardner-4"
+          ]
+        },
+        {
+          "page": 82,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-intelligenze/interazione",
+            "pedagogia-intelligenze/gardner"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-intelligenze-interazione-1",
+            "nov26-pedagogia-intelligenze-interazione-2",
+            "nov26-pedagogia-intelligenze-interazione-3",
+            "nov26-pedagogia-intelligenze-interazione-4",
+            "nov26-pedagogia-intelligenze-gardner-1",
+            "nov26-pedagogia-intelligenze-gardner-2",
+            "nov26-pedagogia-intelligenze-gardner-3",
+            "nov26-pedagogia-intelligenze-gardner-4"
+          ]
+        },
+        {
+          "page": 83,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-intelligenze/interazione",
+            "pedagogia-intelligenze/gardner"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-intelligenze-interazione-1",
+            "nov26-pedagogia-intelligenze-interazione-2",
+            "nov26-pedagogia-intelligenze-interazione-3",
+            "nov26-pedagogia-intelligenze-interazione-4",
+            "nov26-pedagogia-intelligenze-gardner-1",
+            "nov26-pedagogia-intelligenze-gardner-2",
+            "nov26-pedagogia-intelligenze-gardner-3",
+            "nov26-pedagogia-intelligenze-gardner-4"
+          ]
+        },
+        {
+          "page": 84,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/metacognizione",
+            "pedagogia-esperienza/direzione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-metacognizione-1",
+            "nov26-pedagogia-abiti-metacognizione-2",
+            "nov26-pedagogia-abiti-metacognizione-3",
+            "nov26-pedagogia-abiti-metacognizione-4",
+            "nov26-pedagogia-esperienza-direzione-1",
+            "nov26-pedagogia-esperienza-direzione-2",
+            "nov26-pedagogia-esperienza-direzione-3",
+            "nov26-pedagogia-esperienza-direzione-4"
+          ]
+        },
+        {
+          "page": 85,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/metacognizione",
+            "pedagogia-esperienza/direzione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-metacognizione-1",
+            "nov26-pedagogia-abiti-metacognizione-2",
+            "nov26-pedagogia-abiti-metacognizione-3",
+            "nov26-pedagogia-abiti-metacognizione-4",
+            "nov26-pedagogia-esperienza-direzione-1",
+            "nov26-pedagogia-esperienza-direzione-2",
+            "nov26-pedagogia-esperienza-direzione-3",
+            "nov26-pedagogia-esperienza-direzione-4"
+          ]
+        },
+        {
+          "page": 86,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-abiti/metacognizione",
+            "pedagogia-esperienza/direzione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-abiti-metacognizione-1",
+            "nov26-pedagogia-abiti-metacognizione-2",
+            "nov26-pedagogia-abiti-metacognizione-3",
+            "nov26-pedagogia-abiti-metacognizione-4",
+            "nov26-pedagogia-esperienza-direzione-1",
+            "nov26-pedagogia-esperienza-direzione-2",
+            "nov26-pedagogia-esperienza-direzione-3",
+            "nov26-pedagogia-esperienza-direzione-4"
+          ]
+        },
+        {
+          "page": 87,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-esperienza/direzione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-direzione-1",
+            "nov26-pedagogia-esperienza-direzione-2",
+            "nov26-pedagogia-esperienza-direzione-3",
+            "nov26-pedagogia-esperienza-direzione-4"
+          ]
+        },
+        {
+          "page": 88,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-esperienza/direzione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-direzione-1",
+            "nov26-pedagogia-esperienza-direzione-2",
+            "nov26-pedagogia-esperienza-direzione-3",
+            "nov26-pedagogia-esperienza-direzione-4"
+          ]
+        },
+        {
+          "page": 89,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-esperienza/sistema"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-sistema-1",
+            "nov26-pedagogia-esperienza-sistema-2",
+            "nov26-pedagogia-esperienza-sistema-3",
+            "nov26-pedagogia-esperienza-sistema-4"
+          ]
+        },
+        {
+          "page": 90,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-esperienza/sistema"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-sistema-1",
+            "nov26-pedagogia-esperienza-sistema-2",
+            "nov26-pedagogia-esperienza-sistema-3",
+            "nov26-pedagogia-esperienza-sistema-4"
+          ]
+        },
+        {
+          "page": 91,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-esperienza/sistema"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-sistema-1",
+            "nov26-pedagogia-esperienza-sistema-2",
+            "nov26-pedagogia-esperienza-sistema-3",
+            "nov26-pedagogia-esperienza-sistema-4"
+          ]
+        },
+        {
+          "page": 92,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-esperienza/selezione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-selezione-1",
+            "nov26-pedagogia-esperienza-selezione-2",
+            "nov26-pedagogia-esperienza-selezione-3",
+            "nov26-pedagogia-esperienza-selezione-4"
+          ]
+        },
+        {
+          "page": 93,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-esperienza/selezione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-selezione-1",
+            "nov26-pedagogia-esperienza-selezione-2",
+            "nov26-pedagogia-esperienza-selezione-3",
+            "nov26-pedagogia-esperienza-selezione-4"
+          ]
+        },
+        {
+          "page": 94,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-esperienza/selezione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-selezione-1",
+            "nov26-pedagogia-esperienza-selezione-2",
+            "nov26-pedagogia-esperienza-selezione-3",
+            "nov26-pedagogia-esperienza-selezione-4"
+          ]
+        },
+        {
+          "page": 95,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-esperienza/selezione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-selezione-1",
+            "nov26-pedagogia-esperienza-selezione-2",
+            "nov26-pedagogia-esperienza-selezione-3",
+            "nov26-pedagogia-esperienza-selezione-4"
+          ]
+        },
+        {
+          "page": 96,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/agenzie",
+            "pedagogia-rete/transazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-agenzie-1",
+            "nov26-pedagogia-rete-agenzie-2",
+            "nov26-pedagogia-rete-agenzie-3",
+            "nov26-pedagogia-rete-agenzie-4",
+            "nov26-pedagogia-rete-transazione-1",
+            "nov26-pedagogia-rete-transazione-2",
+            "nov26-pedagogia-rete-transazione-3",
+            "nov26-pedagogia-rete-transazione-4"
+          ]
+        },
+        {
+          "page": 97,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/agenzie",
+            "pedagogia-rete/transazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-agenzie-1",
+            "nov26-pedagogia-rete-agenzie-2",
+            "nov26-pedagogia-rete-agenzie-3",
+            "nov26-pedagogia-rete-agenzie-4",
+            "nov26-pedagogia-rete-transazione-1",
+            "nov26-pedagogia-rete-transazione-2",
+            "nov26-pedagogia-rete-transazione-3",
+            "nov26-pedagogia-rete-transazione-4"
+          ]
+        },
+        {
+          "page": 98,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/agenzie",
+            "pedagogia-rete/transazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-agenzie-1",
+            "nov26-pedagogia-rete-agenzie-2",
+            "nov26-pedagogia-rete-agenzie-3",
+            "nov26-pedagogia-rete-agenzie-4",
+            "nov26-pedagogia-rete-transazione-1",
+            "nov26-pedagogia-rete-transazione-2",
+            "nov26-pedagogia-rete-transazione-3",
+            "nov26-pedagogia-rete-transazione-4"
+          ]
+        },
+        {
+          "page": 99,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/agenzie",
+            "pedagogia-esperienza/progettare"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-progettare-1",
+            "nov26-pedagogia-esperienza-progettare-2",
+            "nov26-pedagogia-esperienza-progettare-3",
+            "nov26-pedagogia-esperienza-progettare-4",
+            "nov26-pedagogia-rete-agenzie-1",
+            "nov26-pedagogia-rete-agenzie-2",
+            "nov26-pedagogia-rete-agenzie-3",
+            "nov26-pedagogia-rete-agenzie-4"
+          ]
+        },
+        {
+          "page": 100,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/agenzie",
+            "pedagogia-esperienza/progettare"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-progettare-1",
+            "nov26-pedagogia-esperienza-progettare-2",
+            "nov26-pedagogia-esperienza-progettare-3",
+            "nov26-pedagogia-esperienza-progettare-4",
+            "nov26-pedagogia-rete-agenzie-1",
+            "nov26-pedagogia-rete-agenzie-2",
+            "nov26-pedagogia-rete-agenzie-3",
+            "nov26-pedagogia-rete-agenzie-4"
+          ]
+        },
+        {
+          "page": 101,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/agenzie",
+            "pedagogia-esperienza/progettare"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-progettare-1",
+            "nov26-pedagogia-esperienza-progettare-2",
+            "nov26-pedagogia-esperienza-progettare-3",
+            "nov26-pedagogia-esperienza-progettare-4",
+            "nov26-pedagogia-rete-agenzie-1",
+            "nov26-pedagogia-rete-agenzie-2",
+            "nov26-pedagogia-rete-agenzie-3",
+            "nov26-pedagogia-rete-agenzie-4"
+          ]
+        },
+        {
+          "page": 102,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/transazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-transazione-1",
+            "nov26-pedagogia-rete-transazione-2",
+            "nov26-pedagogia-rete-transazione-3",
+            "nov26-pedagogia-rete-transazione-4"
+          ]
+        },
+        {
+          "page": 103,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/transazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-transazione-1",
+            "nov26-pedagogia-rete-transazione-2",
+            "nov26-pedagogia-rete-transazione-3",
+            "nov26-pedagogia-rete-transazione-4"
+          ]
+        },
+        {
+          "page": 104,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/transazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-transazione-1",
+            "nov26-pedagogia-rete-transazione-2",
+            "nov26-pedagogia-rete-transazione-3",
+            "nov26-pedagogia-rete-transazione-4"
+          ]
+        },
+        {
+          "page": 105,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/transazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-transazione-1",
+            "nov26-pedagogia-rete-transazione-2",
+            "nov26-pedagogia-rete-transazione-3",
+            "nov26-pedagogia-rete-transazione-4"
+          ]
+        },
+        {
+          "page": 106,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/transazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-transazione-1",
+            "nov26-pedagogia-rete-transazione-2",
+            "nov26-pedagogia-rete-transazione-3",
+            "nov26-pedagogia-rete-transazione-4"
+          ]
+        },
+        {
+          "page": 107,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/transazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-transazione-1",
+            "nov26-pedagogia-rete-transazione-2",
+            "nov26-pedagogia-rete-transazione-3",
+            "nov26-pedagogia-rete-transazione-4"
+          ]
+        },
+        {
+          "page": 108,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/significati"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-significati-1",
+            "nov26-pedagogia-rete-significati-2",
+            "nov26-pedagogia-rete-significati-3",
+            "nov26-pedagogia-rete-significati-4"
+          ]
+        },
+        {
+          "page": 109,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/significati"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-significati-1",
+            "nov26-pedagogia-rete-significati-2",
+            "nov26-pedagogia-rete-significati-3",
+            "nov26-pedagogia-rete-significati-4"
+          ]
+        },
+        {
+          "page": 110,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/significati"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-significati-1",
+            "nov26-pedagogia-rete-significati-2",
+            "nov26-pedagogia-rete-significati-3",
+            "nov26-pedagogia-rete-significati-4"
+          ]
+        },
+        {
+          "page": 111,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/significati"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-significati-1",
+            "nov26-pedagogia-rete-significati-2",
+            "nov26-pedagogia-rete-significati-3",
+            "nov26-pedagogia-rete-significati-4"
+          ]
+        },
+        {
+          "page": 112,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/significati"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-significati-1",
+            "nov26-pedagogia-rete-significati-2",
+            "nov26-pedagogia-rete-significati-3",
+            "nov26-pedagogia-rete-significati-4"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "Pedagogia generale IV parte - ultimo-1-75.pdf",
+      "sha256": "bec663d054937aa0de0c4b7098d0c68b0a7cae638e62a8295e2743a0ef44547c",
+      "pageCount": 75,
+      "kind": "pdf",
+      "status": "concepts-integrated",
+      "review": "Letto tutto il testo. Nessuna immagine incorporata; note PPT prive di contenuti aggiuntivi. Schemi testuali rielaborati in tabelle e sequenze originali. Ripetizioni riunite senza omettere nuclei didattici.",
+      "groups": [
+        {
+          "from": 1,
+          "to": 1,
+          "topic": "Frontespizio",
+          "refs": [],
+          "status": "non-instructional",
+          "questionIds": []
+        },
+        {
+          "from": 2,
+          "to": 4,
+          "topic": "Reti, sistematicità, raccordo e selettività dei media",
+          "refs": [
+            "pedagogia-rete/agenzie",
+            "pedagogia-esperienza/selezione",
+            "pedagogia-esperienza/progettare"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-esperienza-selezione-1",
+            "nov26-pedagogia-esperienza-selezione-2",
+            "nov26-pedagogia-esperienza-selezione-3",
+            "nov26-pedagogia-esperienza-selezione-4",
+            "nov26-pedagogia-esperienza-progettare-1",
+            "nov26-pedagogia-esperienza-progettare-2",
+            "nov26-pedagogia-esperienza-progettare-3",
+            "nov26-pedagogia-esperienza-progettare-4",
+            "nov26-pedagogia-rete-agenzie-1",
+            "nov26-pedagogia-rete-agenzie-2",
+            "nov26-pedagogia-rete-agenzie-3",
+            "nov26-pedagogia-rete-agenzie-4"
+          ]
+        },
+        {
+          "from": 5,
+          "to": 5,
+          "topic": "Rogers: autenticità, accettazione ed empatia",
+          "refs": [
+            "pedagogia-rete/rogers"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-rete-rogers-1",
+            "nov26-pedagogia-rete-rogers-2",
+            "nov26-pedagogia-rete-rogers-3",
+            "nov26-pedagogia-rete-rogers-4"
+          ]
+        },
+        {
+          "from": 6,
+          "to": 8,
+          "topic": "Asimmetria, risorse, Don Milani, mandato e deontologia",
+          "refs": [
+            "pedagogia-autorita/mandato"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-autorita-mandato-1",
+            "nov26-pedagogia-autorita-mandato-2",
+            "nov26-pedagogia-autorita-mandato-3",
+            "nov26-pedagogia-autorita-mandato-4"
+          ]
+        },
+        {
+          "from": 9,
+          "to": 11,
+          "topic": "Potere di servizio, circolarità e dialogo",
+          "refs": [
+            "pedagogia-autorita/autorevolezza"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-autorita-autorevolezza-1",
+            "nov26-pedagogia-autorita-autorevolezza-2",
+            "nov26-pedagogia-autorita-autorevolezza-3",
+            "nov26-pedagogia-autorita-autorevolezza-4"
+          ]
+        },
+        {
+          "from": 12,
+          "to": 14,
+          "topic": "Bateson: schismogenesi, simmetria, complementarità e correttivi",
+          "refs": [
+            "pedagogia-autorita/schismogenesi"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-autorita-schismogenesi-1",
+            "nov26-pedagogia-autorita-schismogenesi-2",
+            "nov26-pedagogia-autorita-schismogenesi-3",
+            "nov26-pedagogia-autorita-schismogenesi-4"
+          ]
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "topic": "Autoritarismo, abdicazione e poteri informali",
+          "refs": [
+            "pedagogia-autorita/estremi"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-autorita-estremi-1",
+            "nov26-pedagogia-autorita-estremi-2",
+            "nov26-pedagogia-autorita-estremi-3",
+            "nov26-pedagogia-autorita-estremi-4"
+          ]
+        },
+        {
+          "from": 20,
+          "to": 20,
+          "topic": "Gentile e la critica della conciliazione astratta",
+          "refs": [
+            "pedagogia-liberta/conciliazione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-liberta-conciliazione-1",
+            "nov26-pedagogia-liberta-conciliazione-2",
+            "nov26-pedagogia-liberta-conciliazione-3",
+            "nov26-pedagogia-liberta-conciliazione-4"
+          ]
+        },
+        {
+          "from": 21,
+          "to": 22,
+          "topic": "Autorevolezza, rispetto e testimonianza",
+          "refs": [
+            "pedagogia-autorita/autorevolezza"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-autorita-autorevolezza-1",
+            "nov26-pedagogia-autorita-autorevolezza-2",
+            "nov26-pedagogia-autorita-autorevolezza-3",
+            "nov26-pedagogia-autorita-autorevolezza-4"
+          ]
+        },
+        {
+          "from": 23,
+          "to": 23,
+          "topic": "Lambruschini e Gramsci",
+          "refs": [
+            "pedagogia-liberta/conciliazione",
+            "pedagogia-liberta/gramsci"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-liberta-conciliazione-1",
+            "nov26-pedagogia-liberta-conciliazione-2",
+            "nov26-pedagogia-liberta-conciliazione-3",
+            "nov26-pedagogia-liberta-conciliazione-4",
+            "nov26-pedagogia-liberta-gramsci-1",
+            "nov26-pedagogia-liberta-gramsci-2",
+            "nov26-pedagogia-liberta-gramsci-3",
+            "nov26-pedagogia-liberta-gramsci-4"
+          ]
+        },
+        {
+          "from": 24,
+          "to": 26,
+          "topic": "Libertà negativa/positiva, Neill e Lapassade",
+          "refs": [
+            "pedagogia-liberta/autogestione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-liberta-autogestione-1",
+            "nov26-pedagogia-liberta-autogestione-2",
+            "nov26-pedagogia-liberta-autogestione-3",
+            "nov26-pedagogia-liberta-autogestione-4"
+          ]
+        },
+        {
+          "from": 27,
+          "to": 29,
+          "topic": "Equilibrio, Bertin e istituzioni democratiche",
+          "refs": [
+            "pedagogia-liberta/equilibrio"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-liberta-equilibrio-1",
+            "nov26-pedagogia-liberta-equilibrio-2",
+            "nov26-pedagogia-liberta-equilibrio-3",
+            "nov26-pedagogia-liberta-equilibrio-4"
+          ]
+        },
+        {
+          "from": 30,
+          "to": 32,
+          "topic": "Laporta, circolarità e insegnamento come comunicazione",
+          "refs": [
+            "pedagogia-insegnare/comunicazione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-insegnare-comunicazione-1",
+            "nov26-pedagogia-insegnare-comunicazione-2",
+            "nov26-pedagogia-insegnare-comunicazione-3",
+            "nov26-pedagogia-insegnare-comunicazione-4"
+          ]
+        },
+        {
+          "from": 33,
+          "to": 34,
+          "topic": "Che, come, a e livelli logici: corrispondenza e limiti",
+          "refs": [
+            "pedagogia-insegnare/livelli"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-insegnare-livelli-1",
+            "nov26-pedagogia-insegnare-livelli-2",
+            "nov26-pedagogia-insegnare-livelli-3",
+            "nov26-pedagogia-insegnare-livelli-4"
+          ]
+        },
+        {
+          "from": 35,
+          "to": 36,
+          "topic": "Terzo livello, dissonanza e rieducazione",
+          "refs": [
+            "pedagogia-insegnare/dissonanza"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-insegnare-dissonanza-1",
+            "nov26-pedagogia-insegnare-dissonanza-2",
+            "nov26-pedagogia-insegnare-dissonanza-3",
+            "nov26-pedagogia-insegnare-dissonanza-4"
+          ]
+        },
+        {
+          "from": 37,
+          "to": 37,
+          "topic": "Accelerazione e pensiero sbrigativo di Contini",
+          "refs": [
+            "pedagogia-scuola-senso/accelerazione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-accelerazione-1",
+            "nov26-pedagogia-scuola-senso-accelerazione-2",
+            "nov26-pedagogia-scuola-senso-accelerazione-3",
+            "nov26-pedagogia-scuola-senso-accelerazione-4"
+          ]
+        },
+        {
+          "from": 38,
+          "to": 42,
+          "topic": "Crisi dei valori, nichilismo, relativismo e orizzonte di senso",
+          "refs": [
+            "pedagogia-scuola-senso/valori"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-valori-1",
+            "nov26-pedagogia-scuola-senso-valori-2",
+            "nov26-pedagogia-scuola-senso-valori-3",
+            "nov26-pedagogia-scuola-senso-valori-4"
+          ]
+        },
+        {
+          "from": 43,
+          "to": 45,
+          "topic": "Identità, maieutica, pensiero critico e integrazione",
+          "refs": [
+            "pedagogia-scuola-senso/disagio",
+            "pedagogia-scuola-senso/accelerazione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-accelerazione-1",
+            "nov26-pedagogia-scuola-senso-accelerazione-2",
+            "nov26-pedagogia-scuola-senso-accelerazione-3",
+            "nov26-pedagogia-scuola-senso-accelerazione-4",
+            "nov26-pedagogia-scuola-senso-disagio-1",
+            "nov26-pedagogia-scuola-senso-disagio-2",
+            "nov26-pedagogia-scuola-senso-disagio-3",
+            "nov26-pedagogia-scuola-senso-disagio-4"
+          ]
+        },
+        {
+          "from": 46,
+          "to": 50,
+          "topic": "Disagio, Giuseppe Vico, responsabilità e rapporto istruzione/educazione",
+          "refs": [
+            "pedagogia-scuola-senso/disagio"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-disagio-1",
+            "nov26-pedagogia-scuola-senso-disagio-2",
+            "nov26-pedagogia-scuola-senso-disagio-3",
+            "nov26-pedagogia-scuola-senso-disagio-4"
+          ]
+        },
+        {
+          "from": 51,
+          "to": 53,
+          "topic": "Società liquida, adultescenza e personalismo di Mounier",
+          "refs": [
+            "pedagogia-scuola-senso/persona"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-persona-1",
+            "nov26-pedagogia-scuola-senso-persona-2",
+            "nov26-pedagogia-scuola-senso-persona-3",
+            "nov26-pedagogia-scuola-senso-persona-4"
+          ]
+        },
+        {
+          "from": 54,
+          "to": 57,
+          "topic": "Ruoli, autorevolezza, solidarietà e apertura della famiglia",
+          "refs": [
+            "pedagogia-famiglia/genitori",
+            "pedagogia-famiglia/generazioni"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-famiglia-genitori-1",
+            "nov26-pedagogia-famiglia-genitori-2",
+            "nov26-pedagogia-famiglia-genitori-3",
+            "nov26-pedagogia-famiglia-genitori-4",
+            "nov26-pedagogia-famiglia-generazioni-1",
+            "nov26-pedagogia-famiglia-generazioni-2",
+            "nov26-pedagogia-famiglia-generazioni-3",
+            "nov26-pedagogia-famiglia-generazioni-4"
+          ]
+        },
+        {
+          "from": 58,
+          "to": 60,
+          "topic": "Funzioni familiari, Elia, affetti e legami in Vigna",
+          "refs": [
+            "pedagogia-famiglia/legami"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-famiglia-legami-1",
+            "nov26-pedagogia-famiglia-legami-2",
+            "nov26-pedagogia-famiglia-legami-3",
+            "nov26-pedagogia-famiglia-legami-4"
+          ]
+        },
+        {
+          "from": 61,
+          "to": 61,
+          "topic": "Palo Alto e doppio legame: condizioni e limiti",
+          "refs": [
+            "pedagogia-famiglia/doppio-legame"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-famiglia-doppio-legame-1",
+            "nov26-pedagogia-famiglia-doppio-legame-2",
+            "nov26-pedagogia-famiglia-doppio-legame-3",
+            "nov26-pedagogia-famiglia-doppio-legame-4"
+          ]
+        },
+        {
+          "from": 62,
+          "to": 65,
+          "topic": "Adolescenza, Buber, genitore quasi perfetto, valori e dialogo",
+          "refs": [
+            "pedagogia-famiglia/legami",
+            "pedagogia-famiglia/genitori"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-famiglia-legami-1",
+            "nov26-pedagogia-famiglia-legami-2",
+            "nov26-pedagogia-famiglia-legami-3",
+            "nov26-pedagogia-famiglia-legami-4",
+            "nov26-pedagogia-famiglia-genitori-1",
+            "nov26-pedagogia-famiglia-genitori-2",
+            "nov26-pedagogia-famiglia-genitori-3",
+            "nov26-pedagogia-famiglia-genitori-4"
+          ]
+        },
+        {
+          "from": 66,
+          "to": 69,
+          "topic": "Ambiente, storie, valori impliciti, condizioni sociali ed eterodirezione",
+          "refs": [
+            "pedagogia-alleanza/storie"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-alleanza-storie-1",
+            "nov26-pedagogia-alleanza-storie-2",
+            "nov26-pedagogia-alleanza-storie-3",
+            "nov26-pedagogia-alleanza-storie-4"
+          ]
+        },
+        {
+          "from": 70,
+          "to": 73,
+          "topic": "Scolarizzazione, frequenza, partecipazione e stigma valutativo",
+          "refs": [
+            "pedagogia-alleanza/valutazione"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-alleanza-valutazione-1",
+            "nov26-pedagogia-alleanza-valutazione-2",
+            "nov26-pedagogia-alleanza-valutazione-3",
+            "nov26-pedagogia-alleanza-valutazione-4"
+          ]
+        },
+        {
+          "from": 74,
+          "to": 75,
+          "topic": "Sfiducia, riscatto, titoli e dialogo scuola-famiglia",
+          "refs": [
+            "pedagogia-alleanza/dialogo"
+          ],
+          "status": "integrated",
+          "questionIds": [
+            "nov26-pedagogia-alleanza-dialogo-1",
+            "nov26-pedagogia-alleanza-dialogo-2",
+            "nov26-pedagogia-alleanza-dialogo-3",
+            "nov26-pedagogia-alleanza-dialogo-4"
+          ]
+        }
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "status": "non-instructional",
+          "refs": [],
+          "questionIds": []
+        },
+        {
+          "page": 2,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/agenzie",
+            "pedagogia-esperienza/selezione",
+            "pedagogia-esperienza/progettare"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-selezione-1",
+            "nov26-pedagogia-esperienza-selezione-2",
+            "nov26-pedagogia-esperienza-selezione-3",
+            "nov26-pedagogia-esperienza-selezione-4",
+            "nov26-pedagogia-esperienza-progettare-1",
+            "nov26-pedagogia-esperienza-progettare-2",
+            "nov26-pedagogia-esperienza-progettare-3",
+            "nov26-pedagogia-esperienza-progettare-4",
+            "nov26-pedagogia-rete-agenzie-1",
+            "nov26-pedagogia-rete-agenzie-2",
+            "nov26-pedagogia-rete-agenzie-3",
+            "nov26-pedagogia-rete-agenzie-4"
+          ]
+        },
+        {
+          "page": 3,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/agenzie",
+            "pedagogia-esperienza/selezione",
+            "pedagogia-esperienza/progettare"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-selezione-1",
+            "nov26-pedagogia-esperienza-selezione-2",
+            "nov26-pedagogia-esperienza-selezione-3",
+            "nov26-pedagogia-esperienza-selezione-4",
+            "nov26-pedagogia-esperienza-progettare-1",
+            "nov26-pedagogia-esperienza-progettare-2",
+            "nov26-pedagogia-esperienza-progettare-3",
+            "nov26-pedagogia-esperienza-progettare-4",
+            "nov26-pedagogia-rete-agenzie-1",
+            "nov26-pedagogia-rete-agenzie-2",
+            "nov26-pedagogia-rete-agenzie-3",
+            "nov26-pedagogia-rete-agenzie-4"
+          ]
+        },
+        {
+          "page": 4,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/agenzie",
+            "pedagogia-esperienza/selezione",
+            "pedagogia-esperienza/progettare"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-esperienza-selezione-1",
+            "nov26-pedagogia-esperienza-selezione-2",
+            "nov26-pedagogia-esperienza-selezione-3",
+            "nov26-pedagogia-esperienza-selezione-4",
+            "nov26-pedagogia-esperienza-progettare-1",
+            "nov26-pedagogia-esperienza-progettare-2",
+            "nov26-pedagogia-esperienza-progettare-3",
+            "nov26-pedagogia-esperienza-progettare-4",
+            "nov26-pedagogia-rete-agenzie-1",
+            "nov26-pedagogia-rete-agenzie-2",
+            "nov26-pedagogia-rete-agenzie-3",
+            "nov26-pedagogia-rete-agenzie-4"
+          ]
+        },
+        {
+          "page": 5,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-rete/rogers"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-rete-rogers-1",
+            "nov26-pedagogia-rete-rogers-2",
+            "nov26-pedagogia-rete-rogers-3",
+            "nov26-pedagogia-rete-rogers-4"
+          ]
+        },
+        {
+          "page": 6,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/mandato"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-mandato-1",
+            "nov26-pedagogia-autorita-mandato-2",
+            "nov26-pedagogia-autorita-mandato-3",
+            "nov26-pedagogia-autorita-mandato-4"
+          ]
+        },
+        {
+          "page": 7,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/mandato"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-mandato-1",
+            "nov26-pedagogia-autorita-mandato-2",
+            "nov26-pedagogia-autorita-mandato-3",
+            "nov26-pedagogia-autorita-mandato-4"
+          ]
+        },
+        {
+          "page": 8,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/mandato"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-mandato-1",
+            "nov26-pedagogia-autorita-mandato-2",
+            "nov26-pedagogia-autorita-mandato-3",
+            "nov26-pedagogia-autorita-mandato-4"
+          ]
+        },
+        {
+          "page": 9,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/autorevolezza"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-autorevolezza-1",
+            "nov26-pedagogia-autorita-autorevolezza-2",
+            "nov26-pedagogia-autorita-autorevolezza-3",
+            "nov26-pedagogia-autorita-autorevolezza-4"
+          ]
+        },
+        {
+          "page": 10,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/autorevolezza"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-autorevolezza-1",
+            "nov26-pedagogia-autorita-autorevolezza-2",
+            "nov26-pedagogia-autorita-autorevolezza-3",
+            "nov26-pedagogia-autorita-autorevolezza-4"
+          ]
+        },
+        {
+          "page": 11,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/autorevolezza"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-autorevolezza-1",
+            "nov26-pedagogia-autorita-autorevolezza-2",
+            "nov26-pedagogia-autorita-autorevolezza-3",
+            "nov26-pedagogia-autorita-autorevolezza-4"
+          ]
+        },
+        {
+          "page": 12,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/schismogenesi"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-schismogenesi-1",
+            "nov26-pedagogia-autorita-schismogenesi-2",
+            "nov26-pedagogia-autorita-schismogenesi-3",
+            "nov26-pedagogia-autorita-schismogenesi-4"
+          ]
+        },
+        {
+          "page": 13,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/schismogenesi"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-schismogenesi-1",
+            "nov26-pedagogia-autorita-schismogenesi-2",
+            "nov26-pedagogia-autorita-schismogenesi-3",
+            "nov26-pedagogia-autorita-schismogenesi-4"
+          ]
+        },
+        {
+          "page": 14,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/schismogenesi"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-schismogenesi-1",
+            "nov26-pedagogia-autorita-schismogenesi-2",
+            "nov26-pedagogia-autorita-schismogenesi-3",
+            "nov26-pedagogia-autorita-schismogenesi-4"
+          ]
+        },
+        {
+          "page": 15,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/estremi"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-estremi-1",
+            "nov26-pedagogia-autorita-estremi-2",
+            "nov26-pedagogia-autorita-estremi-3",
+            "nov26-pedagogia-autorita-estremi-4"
+          ]
+        },
+        {
+          "page": 16,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/estremi"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-estremi-1",
+            "nov26-pedagogia-autorita-estremi-2",
+            "nov26-pedagogia-autorita-estremi-3",
+            "nov26-pedagogia-autorita-estremi-4"
+          ]
+        },
+        {
+          "page": 17,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/estremi"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-estremi-1",
+            "nov26-pedagogia-autorita-estremi-2",
+            "nov26-pedagogia-autorita-estremi-3",
+            "nov26-pedagogia-autorita-estremi-4"
+          ]
+        },
+        {
+          "page": 18,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/estremi"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-estremi-1",
+            "nov26-pedagogia-autorita-estremi-2",
+            "nov26-pedagogia-autorita-estremi-3",
+            "nov26-pedagogia-autorita-estremi-4"
+          ]
+        },
+        {
+          "page": 19,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/estremi"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-estremi-1",
+            "nov26-pedagogia-autorita-estremi-2",
+            "nov26-pedagogia-autorita-estremi-3",
+            "nov26-pedagogia-autorita-estremi-4"
+          ]
+        },
+        {
+          "page": 20,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-liberta/conciliazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-liberta-conciliazione-1",
+            "nov26-pedagogia-liberta-conciliazione-2",
+            "nov26-pedagogia-liberta-conciliazione-3",
+            "nov26-pedagogia-liberta-conciliazione-4"
+          ]
+        },
+        {
+          "page": 21,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/autorevolezza"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-autorevolezza-1",
+            "nov26-pedagogia-autorita-autorevolezza-2",
+            "nov26-pedagogia-autorita-autorevolezza-3",
+            "nov26-pedagogia-autorita-autorevolezza-4"
+          ]
+        },
+        {
+          "page": 22,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-autorita/autorevolezza"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-autorita-autorevolezza-1",
+            "nov26-pedagogia-autorita-autorevolezza-2",
+            "nov26-pedagogia-autorita-autorevolezza-3",
+            "nov26-pedagogia-autorita-autorevolezza-4"
+          ]
+        },
+        {
+          "page": 23,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-liberta/conciliazione",
+            "pedagogia-liberta/gramsci"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-liberta-conciliazione-1",
+            "nov26-pedagogia-liberta-conciliazione-2",
+            "nov26-pedagogia-liberta-conciliazione-3",
+            "nov26-pedagogia-liberta-conciliazione-4",
+            "nov26-pedagogia-liberta-gramsci-1",
+            "nov26-pedagogia-liberta-gramsci-2",
+            "nov26-pedagogia-liberta-gramsci-3",
+            "nov26-pedagogia-liberta-gramsci-4"
+          ]
+        },
+        {
+          "page": 24,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-liberta/autogestione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-liberta-autogestione-1",
+            "nov26-pedagogia-liberta-autogestione-2",
+            "nov26-pedagogia-liberta-autogestione-3",
+            "nov26-pedagogia-liberta-autogestione-4"
+          ]
+        },
+        {
+          "page": 25,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-liberta/autogestione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-liberta-autogestione-1",
+            "nov26-pedagogia-liberta-autogestione-2",
+            "nov26-pedagogia-liberta-autogestione-3",
+            "nov26-pedagogia-liberta-autogestione-4"
+          ]
+        },
+        {
+          "page": 26,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-liberta/autogestione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-liberta-autogestione-1",
+            "nov26-pedagogia-liberta-autogestione-2",
+            "nov26-pedagogia-liberta-autogestione-3",
+            "nov26-pedagogia-liberta-autogestione-4"
+          ]
+        },
+        {
+          "page": 27,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-liberta/equilibrio"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-liberta-equilibrio-1",
+            "nov26-pedagogia-liberta-equilibrio-2",
+            "nov26-pedagogia-liberta-equilibrio-3",
+            "nov26-pedagogia-liberta-equilibrio-4"
+          ]
+        },
+        {
+          "page": 28,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-liberta/equilibrio"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-liberta-equilibrio-1",
+            "nov26-pedagogia-liberta-equilibrio-2",
+            "nov26-pedagogia-liberta-equilibrio-3",
+            "nov26-pedagogia-liberta-equilibrio-4"
+          ]
+        },
+        {
+          "page": 29,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-liberta/equilibrio"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-liberta-equilibrio-1",
+            "nov26-pedagogia-liberta-equilibrio-2",
+            "nov26-pedagogia-liberta-equilibrio-3",
+            "nov26-pedagogia-liberta-equilibrio-4"
+          ]
+        },
+        {
+          "page": 30,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-insegnare/comunicazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-insegnare-comunicazione-1",
+            "nov26-pedagogia-insegnare-comunicazione-2",
+            "nov26-pedagogia-insegnare-comunicazione-3",
+            "nov26-pedagogia-insegnare-comunicazione-4"
+          ]
+        },
+        {
+          "page": 31,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-insegnare/comunicazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-insegnare-comunicazione-1",
+            "nov26-pedagogia-insegnare-comunicazione-2",
+            "nov26-pedagogia-insegnare-comunicazione-3",
+            "nov26-pedagogia-insegnare-comunicazione-4"
+          ]
+        },
+        {
+          "page": 32,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-insegnare/comunicazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-insegnare-comunicazione-1",
+            "nov26-pedagogia-insegnare-comunicazione-2",
+            "nov26-pedagogia-insegnare-comunicazione-3",
+            "nov26-pedagogia-insegnare-comunicazione-4"
+          ]
+        },
+        {
+          "page": 33,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-insegnare/livelli"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-insegnare-livelli-1",
+            "nov26-pedagogia-insegnare-livelli-2",
+            "nov26-pedagogia-insegnare-livelli-3",
+            "nov26-pedagogia-insegnare-livelli-4"
+          ]
+        },
+        {
+          "page": 34,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-insegnare/livelli"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-insegnare-livelli-1",
+            "nov26-pedagogia-insegnare-livelli-2",
+            "nov26-pedagogia-insegnare-livelli-3",
+            "nov26-pedagogia-insegnare-livelli-4"
+          ]
+        },
+        {
+          "page": 35,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-insegnare/dissonanza"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-insegnare-dissonanza-1",
+            "nov26-pedagogia-insegnare-dissonanza-2",
+            "nov26-pedagogia-insegnare-dissonanza-3",
+            "nov26-pedagogia-insegnare-dissonanza-4"
+          ]
+        },
+        {
+          "page": 36,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-insegnare/dissonanza"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-insegnare-dissonanza-1",
+            "nov26-pedagogia-insegnare-dissonanza-2",
+            "nov26-pedagogia-insegnare-dissonanza-3",
+            "nov26-pedagogia-insegnare-dissonanza-4"
+          ]
+        },
+        {
+          "page": 37,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/accelerazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-accelerazione-1",
+            "nov26-pedagogia-scuola-senso-accelerazione-2",
+            "nov26-pedagogia-scuola-senso-accelerazione-3",
+            "nov26-pedagogia-scuola-senso-accelerazione-4"
+          ]
+        },
+        {
+          "page": 38,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/valori"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-valori-1",
+            "nov26-pedagogia-scuola-senso-valori-2",
+            "nov26-pedagogia-scuola-senso-valori-3",
+            "nov26-pedagogia-scuola-senso-valori-4"
+          ]
+        },
+        {
+          "page": 39,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/valori"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-valori-1",
+            "nov26-pedagogia-scuola-senso-valori-2",
+            "nov26-pedagogia-scuola-senso-valori-3",
+            "nov26-pedagogia-scuola-senso-valori-4"
+          ]
+        },
+        {
+          "page": 40,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/valori"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-valori-1",
+            "nov26-pedagogia-scuola-senso-valori-2",
+            "nov26-pedagogia-scuola-senso-valori-3",
+            "nov26-pedagogia-scuola-senso-valori-4"
+          ]
+        },
+        {
+          "page": 41,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/valori"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-valori-1",
+            "nov26-pedagogia-scuola-senso-valori-2",
+            "nov26-pedagogia-scuola-senso-valori-3",
+            "nov26-pedagogia-scuola-senso-valori-4"
+          ]
+        },
+        {
+          "page": 42,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/valori"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-valori-1",
+            "nov26-pedagogia-scuola-senso-valori-2",
+            "nov26-pedagogia-scuola-senso-valori-3",
+            "nov26-pedagogia-scuola-senso-valori-4"
+          ]
+        },
+        {
+          "page": 43,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/disagio",
+            "pedagogia-scuola-senso/accelerazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-accelerazione-1",
+            "nov26-pedagogia-scuola-senso-accelerazione-2",
+            "nov26-pedagogia-scuola-senso-accelerazione-3",
+            "nov26-pedagogia-scuola-senso-accelerazione-4",
+            "nov26-pedagogia-scuola-senso-disagio-1",
+            "nov26-pedagogia-scuola-senso-disagio-2",
+            "nov26-pedagogia-scuola-senso-disagio-3",
+            "nov26-pedagogia-scuola-senso-disagio-4"
+          ]
+        },
+        {
+          "page": 44,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/disagio",
+            "pedagogia-scuola-senso/accelerazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-accelerazione-1",
+            "nov26-pedagogia-scuola-senso-accelerazione-2",
+            "nov26-pedagogia-scuola-senso-accelerazione-3",
+            "nov26-pedagogia-scuola-senso-accelerazione-4",
+            "nov26-pedagogia-scuola-senso-disagio-1",
+            "nov26-pedagogia-scuola-senso-disagio-2",
+            "nov26-pedagogia-scuola-senso-disagio-3",
+            "nov26-pedagogia-scuola-senso-disagio-4"
+          ]
+        },
+        {
+          "page": 45,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/disagio",
+            "pedagogia-scuola-senso/accelerazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-accelerazione-1",
+            "nov26-pedagogia-scuola-senso-accelerazione-2",
+            "nov26-pedagogia-scuola-senso-accelerazione-3",
+            "nov26-pedagogia-scuola-senso-accelerazione-4",
+            "nov26-pedagogia-scuola-senso-disagio-1",
+            "nov26-pedagogia-scuola-senso-disagio-2",
+            "nov26-pedagogia-scuola-senso-disagio-3",
+            "nov26-pedagogia-scuola-senso-disagio-4"
+          ]
+        },
+        {
+          "page": 46,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/disagio"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-disagio-1",
+            "nov26-pedagogia-scuola-senso-disagio-2",
+            "nov26-pedagogia-scuola-senso-disagio-3",
+            "nov26-pedagogia-scuola-senso-disagio-4"
+          ]
+        },
+        {
+          "page": 47,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/disagio"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-disagio-1",
+            "nov26-pedagogia-scuola-senso-disagio-2",
+            "nov26-pedagogia-scuola-senso-disagio-3",
+            "nov26-pedagogia-scuola-senso-disagio-4"
+          ]
+        },
+        {
+          "page": 48,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/disagio"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-disagio-1",
+            "nov26-pedagogia-scuola-senso-disagio-2",
+            "nov26-pedagogia-scuola-senso-disagio-3",
+            "nov26-pedagogia-scuola-senso-disagio-4"
+          ]
+        },
+        {
+          "page": 49,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/disagio"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-disagio-1",
+            "nov26-pedagogia-scuola-senso-disagio-2",
+            "nov26-pedagogia-scuola-senso-disagio-3",
+            "nov26-pedagogia-scuola-senso-disagio-4"
+          ]
+        },
+        {
+          "page": 50,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/disagio"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-disagio-1",
+            "nov26-pedagogia-scuola-senso-disagio-2",
+            "nov26-pedagogia-scuola-senso-disagio-3",
+            "nov26-pedagogia-scuola-senso-disagio-4"
+          ]
+        },
+        {
+          "page": 51,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/persona"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-persona-1",
+            "nov26-pedagogia-scuola-senso-persona-2",
+            "nov26-pedagogia-scuola-senso-persona-3",
+            "nov26-pedagogia-scuola-senso-persona-4"
+          ]
+        },
+        {
+          "page": 52,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/persona"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-persona-1",
+            "nov26-pedagogia-scuola-senso-persona-2",
+            "nov26-pedagogia-scuola-senso-persona-3",
+            "nov26-pedagogia-scuola-senso-persona-4"
+          ]
+        },
+        {
+          "page": 53,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-scuola-senso/persona"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-scuola-senso-persona-1",
+            "nov26-pedagogia-scuola-senso-persona-2",
+            "nov26-pedagogia-scuola-senso-persona-3",
+            "nov26-pedagogia-scuola-senso-persona-4"
+          ]
+        },
+        {
+          "page": 54,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-famiglia/genitori",
+            "pedagogia-famiglia/generazioni"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-famiglia-genitori-1",
+            "nov26-pedagogia-famiglia-genitori-2",
+            "nov26-pedagogia-famiglia-genitori-3",
+            "nov26-pedagogia-famiglia-genitori-4",
+            "nov26-pedagogia-famiglia-generazioni-1",
+            "nov26-pedagogia-famiglia-generazioni-2",
+            "nov26-pedagogia-famiglia-generazioni-3",
+            "nov26-pedagogia-famiglia-generazioni-4"
+          ]
+        },
+        {
+          "page": 55,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-famiglia/genitori",
+            "pedagogia-famiglia/generazioni"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-famiglia-genitori-1",
+            "nov26-pedagogia-famiglia-genitori-2",
+            "nov26-pedagogia-famiglia-genitori-3",
+            "nov26-pedagogia-famiglia-genitori-4",
+            "nov26-pedagogia-famiglia-generazioni-1",
+            "nov26-pedagogia-famiglia-generazioni-2",
+            "nov26-pedagogia-famiglia-generazioni-3",
+            "nov26-pedagogia-famiglia-generazioni-4"
+          ]
+        },
+        {
+          "page": 56,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-famiglia/genitori",
+            "pedagogia-famiglia/generazioni"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-famiglia-genitori-1",
+            "nov26-pedagogia-famiglia-genitori-2",
+            "nov26-pedagogia-famiglia-genitori-3",
+            "nov26-pedagogia-famiglia-genitori-4",
+            "nov26-pedagogia-famiglia-generazioni-1",
+            "nov26-pedagogia-famiglia-generazioni-2",
+            "nov26-pedagogia-famiglia-generazioni-3",
+            "nov26-pedagogia-famiglia-generazioni-4"
+          ]
+        },
+        {
+          "page": 57,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-famiglia/genitori",
+            "pedagogia-famiglia/generazioni"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-famiglia-genitori-1",
+            "nov26-pedagogia-famiglia-genitori-2",
+            "nov26-pedagogia-famiglia-genitori-3",
+            "nov26-pedagogia-famiglia-genitori-4",
+            "nov26-pedagogia-famiglia-generazioni-1",
+            "nov26-pedagogia-famiglia-generazioni-2",
+            "nov26-pedagogia-famiglia-generazioni-3",
+            "nov26-pedagogia-famiglia-generazioni-4"
+          ]
+        },
+        {
+          "page": 58,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-famiglia/legami"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-famiglia-legami-1",
+            "nov26-pedagogia-famiglia-legami-2",
+            "nov26-pedagogia-famiglia-legami-3",
+            "nov26-pedagogia-famiglia-legami-4"
+          ]
+        },
+        {
+          "page": 59,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-famiglia/legami"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-famiglia-legami-1",
+            "nov26-pedagogia-famiglia-legami-2",
+            "nov26-pedagogia-famiglia-legami-3",
+            "nov26-pedagogia-famiglia-legami-4"
+          ]
+        },
+        {
+          "page": 60,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-famiglia/legami"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-famiglia-legami-1",
+            "nov26-pedagogia-famiglia-legami-2",
+            "nov26-pedagogia-famiglia-legami-3",
+            "nov26-pedagogia-famiglia-legami-4"
+          ]
+        },
+        {
+          "page": 61,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-famiglia/doppio-legame"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-famiglia-doppio-legame-1",
+            "nov26-pedagogia-famiglia-doppio-legame-2",
+            "nov26-pedagogia-famiglia-doppio-legame-3",
+            "nov26-pedagogia-famiglia-doppio-legame-4"
+          ]
+        },
+        {
+          "page": 62,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-famiglia/legami",
+            "pedagogia-famiglia/genitori"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-famiglia-legami-1",
+            "nov26-pedagogia-famiglia-legami-2",
+            "nov26-pedagogia-famiglia-legami-3",
+            "nov26-pedagogia-famiglia-legami-4",
+            "nov26-pedagogia-famiglia-genitori-1",
+            "nov26-pedagogia-famiglia-genitori-2",
+            "nov26-pedagogia-famiglia-genitori-3",
+            "nov26-pedagogia-famiglia-genitori-4"
+          ]
+        },
+        {
+          "page": 63,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-famiglia/legami",
+            "pedagogia-famiglia/genitori"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-famiglia-legami-1",
+            "nov26-pedagogia-famiglia-legami-2",
+            "nov26-pedagogia-famiglia-legami-3",
+            "nov26-pedagogia-famiglia-legami-4",
+            "nov26-pedagogia-famiglia-genitori-1",
+            "nov26-pedagogia-famiglia-genitori-2",
+            "nov26-pedagogia-famiglia-genitori-3",
+            "nov26-pedagogia-famiglia-genitori-4"
+          ]
+        },
+        {
+          "page": 64,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-famiglia/legami",
+            "pedagogia-famiglia/genitori"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-famiglia-legami-1",
+            "nov26-pedagogia-famiglia-legami-2",
+            "nov26-pedagogia-famiglia-legami-3",
+            "nov26-pedagogia-famiglia-legami-4",
+            "nov26-pedagogia-famiglia-genitori-1",
+            "nov26-pedagogia-famiglia-genitori-2",
+            "nov26-pedagogia-famiglia-genitori-3",
+            "nov26-pedagogia-famiglia-genitori-4"
+          ]
+        },
+        {
+          "page": 65,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-famiglia/legami",
+            "pedagogia-famiglia/genitori"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-famiglia-legami-1",
+            "nov26-pedagogia-famiglia-legami-2",
+            "nov26-pedagogia-famiglia-legami-3",
+            "nov26-pedagogia-famiglia-legami-4",
+            "nov26-pedagogia-famiglia-genitori-1",
+            "nov26-pedagogia-famiglia-genitori-2",
+            "nov26-pedagogia-famiglia-genitori-3",
+            "nov26-pedagogia-famiglia-genitori-4"
+          ]
+        },
+        {
+          "page": 66,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-alleanza/storie"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-alleanza-storie-1",
+            "nov26-pedagogia-alleanza-storie-2",
+            "nov26-pedagogia-alleanza-storie-3",
+            "nov26-pedagogia-alleanza-storie-4"
+          ]
+        },
+        {
+          "page": 67,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-alleanza/storie"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-alleanza-storie-1",
+            "nov26-pedagogia-alleanza-storie-2",
+            "nov26-pedagogia-alleanza-storie-3",
+            "nov26-pedagogia-alleanza-storie-4"
+          ]
+        },
+        {
+          "page": 68,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-alleanza/storie"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-alleanza-storie-1",
+            "nov26-pedagogia-alleanza-storie-2",
+            "nov26-pedagogia-alleanza-storie-3",
+            "nov26-pedagogia-alleanza-storie-4"
+          ]
+        },
+        {
+          "page": 69,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-alleanza/storie"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-alleanza-storie-1",
+            "nov26-pedagogia-alleanza-storie-2",
+            "nov26-pedagogia-alleanza-storie-3",
+            "nov26-pedagogia-alleanza-storie-4"
+          ]
+        },
+        {
+          "page": 70,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-alleanza/valutazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-alleanza-valutazione-1",
+            "nov26-pedagogia-alleanza-valutazione-2",
+            "nov26-pedagogia-alleanza-valutazione-3",
+            "nov26-pedagogia-alleanza-valutazione-4"
+          ]
+        },
+        {
+          "page": 71,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-alleanza/valutazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-alleanza-valutazione-1",
+            "nov26-pedagogia-alleanza-valutazione-2",
+            "nov26-pedagogia-alleanza-valutazione-3",
+            "nov26-pedagogia-alleanza-valutazione-4"
+          ]
+        },
+        {
+          "page": 72,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-alleanza/valutazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-alleanza-valutazione-1",
+            "nov26-pedagogia-alleanza-valutazione-2",
+            "nov26-pedagogia-alleanza-valutazione-3",
+            "nov26-pedagogia-alleanza-valutazione-4"
+          ]
+        },
+        {
+          "page": 73,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-alleanza/valutazione"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-alleanza-valutazione-1",
+            "nov26-pedagogia-alleanza-valutazione-2",
+            "nov26-pedagogia-alleanza-valutazione-3",
+            "nov26-pedagogia-alleanza-valutazione-4"
+          ]
+        },
+        {
+          "page": 74,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-alleanza/dialogo"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-alleanza-dialogo-1",
+            "nov26-pedagogia-alleanza-dialogo-2",
+            "nov26-pedagogia-alleanza-dialogo-3",
+            "nov26-pedagogia-alleanza-dialogo-4"
+          ]
+        },
+        {
+          "page": 75,
+          "status": "integrated",
+          "refs": [
+            "pedagogia-alleanza/dialogo"
+          ],
+          "questionIds": [
+            "nov26-pedagogia-alleanza-dialogo-1",
+            "nov26-pedagogia-alleanza-dialogo-2",
+            "nov26-pedagogia-alleanza-dialogo-3",
+            "nov26-pedagogia-alleanza-dialogo-4"
+          ]
+        }
+      ]
+    }
+  ],
+  "unitIds": [
+    "pedagogia-opportunita",
+    "pedagogia-abiti",
+    "pedagogia-morale",
+    "pedagogia-affetti",
+    "pedagogia-rousseau",
+    "pedagogia-intelligenze",
+    "pedagogia-esperienza",
+    "pedagogia-rete",
+    "pedagogia-autorita",
+    "pedagogia-liberta",
+    "pedagogia-insegnare",
+    "pedagogia-scuola-senso",
+    "pedagogia-famiglia",
+    "pedagogia-alleanza"
+  ],
+  "questionIds": [
+    "nov26-pedagogia-opportunita-partecipare-1",
+    "nov26-pedagogia-opportunita-partecipare-2",
+    "nov26-pedagogia-opportunita-partecipare-3",
+    "nov26-pedagogia-opportunita-partecipare-4",
+    "nov26-pedagogia-opportunita-poverta-1",
+    "nov26-pedagogia-opportunita-poverta-2",
+    "nov26-pedagogia-opportunita-poverta-3",
+    "nov26-pedagogia-opportunita-poverta-4",
+    "nov26-pedagogia-opportunita-itard-1",
+    "nov26-pedagogia-opportunita-itard-2",
+    "nov26-pedagogia-opportunita-itard-3",
+    "nov26-pedagogia-opportunita-itard-4",
+    "nov26-pedagogia-opportunita-aspettative-1",
+    "nov26-pedagogia-opportunita-aspettative-2",
+    "nov26-pedagogia-opportunita-aspettative-3",
+    "nov26-pedagogia-opportunita-aspettative-4",
+    "nov26-pedagogia-abiti-disposizioni-1",
+    "nov26-pedagogia-abiti-disposizioni-2",
+    "nov26-pedagogia-abiti-disposizioni-3",
+    "nov26-pedagogia-abiti-disposizioni-4",
+    "nov26-pedagogia-abiti-zero-primo-1",
+    "nov26-pedagogia-abiti-zero-primo-2",
+    "nov26-pedagogia-abiti-zero-primo-3",
+    "nov26-pedagogia-abiti-zero-primo-4",
+    "nov26-pedagogia-abiti-secondo-terzo-1",
+    "nov26-pedagogia-abiti-secondo-terzo-2",
+    "nov26-pedagogia-abiti-secondo-terzo-3",
+    "nov26-pedagogia-abiti-secondo-terzo-4",
+    "nov26-pedagogia-abiti-metacognizione-1",
+    "nov26-pedagogia-abiti-metacognizione-2",
+    "nov26-pedagogia-abiti-metacognizione-3",
+    "nov26-pedagogia-abiti-metacognizione-4",
+    "nov26-pedagogia-morale-aristotele-1",
+    "nov26-pedagogia-morale-aristotele-2",
+    "nov26-pedagogia-morale-aristotele-3",
+    "nov26-pedagogia-morale-aristotele-4",
+    "nov26-pedagogia-morale-kant-percorso-1",
+    "nov26-pedagogia-morale-kant-percorso-2",
+    "nov26-pedagogia-morale-kant-percorso-3",
+    "nov26-pedagogia-morale-kant-percorso-4",
+    "nov26-pedagogia-morale-massime-1",
+    "nov26-pedagogia-morale-massime-2",
+    "nov26-pedagogia-morale-massime-3",
+    "nov26-pedagogia-morale-massime-4",
+    "nov26-pedagogia-morale-dewey-1",
+    "nov26-pedagogia-morale-dewey-2",
+    "nov26-pedagogia-morale-dewey-3",
+    "nov26-pedagogia-morale-dewey-4",
+    "nov26-pedagogia-affetti-freud-1",
+    "nov26-pedagogia-affetti-freud-2",
+    "nov26-pedagogia-affetti-freud-3",
+    "nov26-pedagogia-affetti-freud-4",
+    "nov26-pedagogia-affetti-nussbaum-1",
+    "nov26-pedagogia-affetti-nussbaum-2",
+    "nov26-pedagogia-affetti-nussbaum-3",
+    "nov26-pedagogia-affetti-nussbaum-4",
+    "nov26-pedagogia-affetti-ledoux-1",
+    "nov26-pedagogia-affetti-ledoux-2",
+    "nov26-pedagogia-affetti-ledoux-3",
+    "nov26-pedagogia-affetti-ledoux-4",
+    "nov26-pedagogia-rousseau-societa-1",
+    "nov26-pedagogia-rousseau-societa-2",
+    "nov26-pedagogia-rousseau-societa-3",
+    "nov26-pedagogia-rousseau-societa-4",
+    "nov26-pedagogia-rousseau-maestri-1",
+    "nov26-pedagogia-rousseau-maestri-2",
+    "nov26-pedagogia-rousseau-maestri-3",
+    "nov26-pedagogia-rousseau-maestri-4",
+    "nov26-pedagogia-rousseau-infanzia-1",
+    "nov26-pedagogia-rousseau-infanzia-2",
+    "nov26-pedagogia-rousseau-infanzia-3",
+    "nov26-pedagogia-rousseau-infanzia-4",
+    "nov26-pedagogia-rousseau-adolescenza-1",
+    "nov26-pedagogia-rousseau-adolescenza-2",
+    "nov26-pedagogia-rousseau-adolescenza-3",
+    "nov26-pedagogia-rousseau-adolescenza-4",
+    "nov26-pedagogia-rousseau-sofia-1",
+    "nov26-pedagogia-rousseau-sofia-2",
+    "nov26-pedagogia-rousseau-sofia-3",
+    "nov26-pedagogia-rousseau-sofia-4",
+    "nov26-pedagogia-intelligenze-helvetius-1",
+    "nov26-pedagogia-intelligenze-helvetius-2",
+    "nov26-pedagogia-intelligenze-helvetius-3",
+    "nov26-pedagogia-intelligenze-helvetius-4",
+    "nov26-pedagogia-intelligenze-interazione-1",
+    "nov26-pedagogia-intelligenze-interazione-2",
+    "nov26-pedagogia-intelligenze-interazione-3",
+    "nov26-pedagogia-intelligenze-interazione-4",
+    "nov26-pedagogia-intelligenze-gardner-1",
+    "nov26-pedagogia-intelligenze-gardner-2",
+    "nov26-pedagogia-intelligenze-gardner-3",
+    "nov26-pedagogia-intelligenze-gardner-4",
+    "nov26-pedagogia-esperienza-direzione-1",
+    "nov26-pedagogia-esperienza-direzione-2",
+    "nov26-pedagogia-esperienza-direzione-3",
+    "nov26-pedagogia-esperienza-direzione-4",
+    "nov26-pedagogia-esperienza-sistema-1",
+    "nov26-pedagogia-esperienza-sistema-2",
+    "nov26-pedagogia-esperienza-sistema-3",
+    "nov26-pedagogia-esperienza-sistema-4",
+    "nov26-pedagogia-esperienza-selezione-1",
+    "nov26-pedagogia-esperienza-selezione-2",
+    "nov26-pedagogia-esperienza-selezione-3",
+    "nov26-pedagogia-esperienza-selezione-4",
+    "nov26-pedagogia-esperienza-progettare-1",
+    "nov26-pedagogia-esperienza-progettare-2",
+    "nov26-pedagogia-esperienza-progettare-3",
+    "nov26-pedagogia-esperienza-progettare-4",
+    "nov26-pedagogia-rete-agenzie-1",
+    "nov26-pedagogia-rete-agenzie-2",
+    "nov26-pedagogia-rete-agenzie-3",
+    "nov26-pedagogia-rete-agenzie-4",
+    "nov26-pedagogia-rete-transazione-1",
+    "nov26-pedagogia-rete-transazione-2",
+    "nov26-pedagogia-rete-transazione-3",
+    "nov26-pedagogia-rete-transazione-4",
+    "nov26-pedagogia-rete-significati-1",
+    "nov26-pedagogia-rete-significati-2",
+    "nov26-pedagogia-rete-significati-3",
+    "nov26-pedagogia-rete-significati-4",
+    "nov26-pedagogia-rete-rogers-1",
+    "nov26-pedagogia-rete-rogers-2",
+    "nov26-pedagogia-rete-rogers-3",
+    "nov26-pedagogia-rete-rogers-4",
+    "nov26-pedagogia-autorita-mandato-1",
+    "nov26-pedagogia-autorita-mandato-2",
+    "nov26-pedagogia-autorita-mandato-3",
+    "nov26-pedagogia-autorita-mandato-4",
+    "nov26-pedagogia-autorita-schismogenesi-1",
+    "nov26-pedagogia-autorita-schismogenesi-2",
+    "nov26-pedagogia-autorita-schismogenesi-3",
+    "nov26-pedagogia-autorita-schismogenesi-4",
+    "nov26-pedagogia-autorita-estremi-1",
+    "nov26-pedagogia-autorita-estremi-2",
+    "nov26-pedagogia-autorita-estremi-3",
+    "nov26-pedagogia-autorita-estremi-4",
+    "nov26-pedagogia-autorita-autorevolezza-1",
+    "nov26-pedagogia-autorita-autorevolezza-2",
+    "nov26-pedagogia-autorita-autorevolezza-3",
+    "nov26-pedagogia-autorita-autorevolezza-4",
+    "nov26-pedagogia-liberta-conciliazione-1",
+    "nov26-pedagogia-liberta-conciliazione-2",
+    "nov26-pedagogia-liberta-conciliazione-3",
+    "nov26-pedagogia-liberta-conciliazione-4",
+    "nov26-pedagogia-liberta-gramsci-1",
+    "nov26-pedagogia-liberta-gramsci-2",
+    "nov26-pedagogia-liberta-gramsci-3",
+    "nov26-pedagogia-liberta-gramsci-4",
+    "nov26-pedagogia-liberta-autogestione-1",
+    "nov26-pedagogia-liberta-autogestione-2",
+    "nov26-pedagogia-liberta-autogestione-3",
+    "nov26-pedagogia-liberta-autogestione-4",
+    "nov26-pedagogia-liberta-equilibrio-1",
+    "nov26-pedagogia-liberta-equilibrio-2",
+    "nov26-pedagogia-liberta-equilibrio-3",
+    "nov26-pedagogia-liberta-equilibrio-4",
+    "nov26-pedagogia-insegnare-comunicazione-1",
+    "nov26-pedagogia-insegnare-comunicazione-2",
+    "nov26-pedagogia-insegnare-comunicazione-3",
+    "nov26-pedagogia-insegnare-comunicazione-4",
+    "nov26-pedagogia-insegnare-livelli-1",
+    "nov26-pedagogia-insegnare-livelli-2",
+    "nov26-pedagogia-insegnare-livelli-3",
+    "nov26-pedagogia-insegnare-livelli-4",
+    "nov26-pedagogia-insegnare-dissonanza-1",
+    "nov26-pedagogia-insegnare-dissonanza-2",
+    "nov26-pedagogia-insegnare-dissonanza-3",
+    "nov26-pedagogia-insegnare-dissonanza-4",
+    "nov26-pedagogia-scuola-senso-accelerazione-1",
+    "nov26-pedagogia-scuola-senso-accelerazione-2",
+    "nov26-pedagogia-scuola-senso-accelerazione-3",
+    "nov26-pedagogia-scuola-senso-accelerazione-4",
+    "nov26-pedagogia-scuola-senso-valori-1",
+    "nov26-pedagogia-scuola-senso-valori-2",
+    "nov26-pedagogia-scuola-senso-valori-3",
+    "nov26-pedagogia-scuola-senso-valori-4",
+    "nov26-pedagogia-scuola-senso-disagio-1",
+    "nov26-pedagogia-scuola-senso-disagio-2",
+    "nov26-pedagogia-scuola-senso-disagio-3",
+    "nov26-pedagogia-scuola-senso-disagio-4",
+    "nov26-pedagogia-scuola-senso-persona-1",
+    "nov26-pedagogia-scuola-senso-persona-2",
+    "nov26-pedagogia-scuola-senso-persona-3",
+    "nov26-pedagogia-scuola-senso-persona-4",
+    "nov26-pedagogia-famiglia-legami-1",
+    "nov26-pedagogia-famiglia-legami-2",
+    "nov26-pedagogia-famiglia-legami-3",
+    "nov26-pedagogia-famiglia-legami-4",
+    "nov26-pedagogia-famiglia-doppio-legame-1",
+    "nov26-pedagogia-famiglia-doppio-legame-2",
+    "nov26-pedagogia-famiglia-doppio-legame-3",
+    "nov26-pedagogia-famiglia-doppio-legame-4",
+    "nov26-pedagogia-famiglia-genitori-1",
+    "nov26-pedagogia-famiglia-genitori-2",
+    "nov26-pedagogia-famiglia-genitori-3",
+    "nov26-pedagogia-famiglia-genitori-4",
+    "nov26-pedagogia-famiglia-generazioni-1",
+    "nov26-pedagogia-famiglia-generazioni-2",
+    "nov26-pedagogia-famiglia-generazioni-3",
+    "nov26-pedagogia-famiglia-generazioni-4",
+    "nov26-pedagogia-alleanza-storie-1",
+    "nov26-pedagogia-alleanza-storie-2",
+    "nov26-pedagogia-alleanza-storie-3",
+    "nov26-pedagogia-alleanza-storie-4",
+    "nov26-pedagogia-alleanza-valutazione-1",
+    "nov26-pedagogia-alleanza-valutazione-2",
+    "nov26-pedagogia-alleanza-valutazione-3",
+    "nov26-pedagogia-alleanza-valutazione-4",
+    "nov26-pedagogia-alleanza-dialogo-1",
+    "nov26-pedagogia-alleanza-dialogo-2",
+    "nov26-pedagogia-alleanza-dialogo-3",
+    "nov26-pedagogia-alleanza-dialogo-4"
+  ],
+  "refs": [
+    "pedagogia-opportunita/partecipare",
+    "pedagogia-opportunita/poverta",
+    "pedagogia-opportunita/itard",
+    "pedagogia-opportunita/aspettative",
+    "pedagogia-abiti/disposizioni",
+    "pedagogia-abiti/zero-primo",
+    "pedagogia-abiti/secondo-terzo",
+    "pedagogia-abiti/metacognizione",
+    "pedagogia-morale/aristotele",
+    "pedagogia-morale/kant-percorso",
+    "pedagogia-morale/massime",
+    "pedagogia-morale/dewey",
+    "pedagogia-affetti/freud",
+    "pedagogia-affetti/nussbaum",
+    "pedagogia-affetti/ledoux",
+    "pedagogia-rousseau/societa",
+    "pedagogia-rousseau/maestri",
+    "pedagogia-rousseau/infanzia",
+    "pedagogia-rousseau/adolescenza",
+    "pedagogia-rousseau/sofia",
+    "pedagogia-intelligenze/helvetius",
+    "pedagogia-intelligenze/interazione",
+    "pedagogia-intelligenze/gardner",
+    "pedagogia-esperienza/direzione",
+    "pedagogia-esperienza/sistema",
+    "pedagogia-esperienza/selezione",
+    "pedagogia-esperienza/progettare",
+    "pedagogia-rete/agenzie",
+    "pedagogia-rete/transazione",
+    "pedagogia-rete/significati",
+    "pedagogia-rete/rogers",
+    "pedagogia-autorita/mandato",
+    "pedagogia-autorita/schismogenesi",
+    "pedagogia-autorita/estremi",
+    "pedagogia-autorita/autorevolezza",
+    "pedagogia-liberta/conciliazione",
+    "pedagogia-liberta/gramsci",
+    "pedagogia-liberta/autogestione",
+    "pedagogia-liberta/equilibrio",
+    "pedagogia-insegnare/comunicazione",
+    "pedagogia-insegnare/livelli",
+    "pedagogia-insegnare/dissonanza",
+    "pedagogia-scuola-senso/accelerazione",
+    "pedagogia-scuola-senso/valori",
+    "pedagogia-scuola-senso/disagio",
+    "pedagogia-scuola-senso/persona",
+    "pedagogia-famiglia/legami",
+    "pedagogia-famiglia/doppio-legame",
+    "pedagogia-famiglia/genitori",
+    "pedagogia-famiglia/generazioni",
+    "pedagogia-alleanza/storie",
+    "pedagogia-alleanza/valutazione",
+    "pedagogia-alleanza/dialogo"
+  ],
+  "diagramIds": [],
+  "programme": {
+    "examId": "scienze-psicopedagogiche",
+    "topicIds": [
+      "scienze-psicopedagogiche-10",
+      "scienze-psicopedagogiche-11"
+    ],
+    "status": "materials-reviewed-not-current-syllabus",
+    "notCertified": [
+      "Programma analitico corrente dei quattro moduli",
+      "Monografia di Persano e testi non forniti",
+      "Eventuali pagine della parte IV successive alla 75, non incluse nel file caricato"
+    ]
+  },
+  "corrections": [
+    "Bateson: il livello zero non coincide rigorosamente con ogni conoscenza dichiarativa; che/come/a è una schematizzazione didattica.",
+    "LeDoux: schema talamo-amigdala e talamo-corteccia-amigdala; via corticale non equivale a coscienza o prova della pedagogia a due fasi.",
+    "Simmetria e complementarità non sono sempre conflittuali; relazione mista non garantisce assenza di escalation.",
+    "Neill e Lapassade: corrette grafie A. S. Neill e Georges Lapassade; autogestione distinta dall’assenza di regole.",
+    "Doppio legame distinto dalla contraddizione occasionale; nessuna inferenza clinica da un episodio.",
+    "Crisi dei valori e genealogia Nietzsche-Heidegger-Vattimo presentate come interpretazioni; disagio e abbandono hanno fattori molteplici.",
+    "Nessun determinismo sulla forma familiare o sulla classe sociale; rischi educativi distinti da esiti inevitabili.",
+    "Gardner distinto da stili fissi; ereditabilità distinta da percentuali individuali e da didattica ricavata dal genotipo."
+  ],
+  "verificationSources": [
+    {
+      "id": "gardner-stili-2013",
+      "title": "Howard Gardner · Multiple Intelligences Are Not Learning Styles",
+      "url": "https://www.gse.harvard.edu/ideas/news/13/10/multiple-intelligences-are-not-learning-styles",
+      "scope": "Chiarimento dell’autore sulla distinzione fra intelligenze multiple e stili di apprendimento; non è il manuale del corso.",
+      "checked": "2026-11-26"
+    },
+    {
+      "id": "ledoux-intervista",
+      "title": "Joseph LeDoux · Intervista su emozioni e circuiti della minaccia",
+      "url": "https://emotionresearcher.com/interview-with-joe-ledoux/",
+      "scope": "Chiarimenti dell’autore su vie corticali, risposte difensive e sentimento cosciente. Approfondimento in inglese.",
+      "checked": "2026-11-26"
+    },
+    {
+      "id": "summerhill-autogestione",
+      "title": "Summerhill · Self Government",
+      "url": "https://www.summerhillschool.co.uk/self-government/",
+      "scope": "Descrizione della scuola: assemblea e autogestione; serve a distinguere libertà e assenza di regole.",
+      "checked": "2026-11-26"
+    }
+  ],
+  "limits": "Integrazione concettuale riorganizzata: non è la riproduzione delle pagine. Originali non linkati né incorporati nella consegna. I documenti didattici non certificano da soli il programma ufficiale. Autovalutazione casuale sull’intera banca a scelta multipla, non garanzia di campionamento di ogni argomento in una singola prova.",
+  "verification": {
+    "date": "2026-11-27",
+    "status": "passed",
+    "contentCheck": true,
+    "unitTests": 66,
+    "pedagogyLessons": 14,
+    "wrongAnswerHelpChecks": 424,
+    "refinedQuestionRechecks": 20,
+    "assessments": {
+      "exams": 10,
+      "questionsPerExam": 30,
+      "entireBankSampling": true,
+      "shuffledOptions": true,
+      "resume": true,
+      "activeSessionPreserved": true,
+      "fullSessionExpectedScore": "24/30",
+      "fullSessionActualScore": "24/30"
+    },
+    "print": true,
+    "previousProgress": true,
+    "generalOfflineBrowser": true,
+    "networkRequests": 0
+  }
+}

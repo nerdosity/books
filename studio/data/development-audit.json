@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-05",
+  "updated": "2026-11-26",
   "objective": "Materiale interno sufficiente a preparare gli esami del primo anno UniBa, con spiegazioni, pratica, correzioni e recupero degli errori; consegna locale index.html.",
   "status": "paused",
   "completionProven": false,
@@ -65,7 +65,9 @@
     "4 novembre: integrazione dei nuovi materiali in 25 lezioni, 113 sezioni, 228 quiz, 25 prove aperte e 9 schemi originali; mappa di 665 pagine/slide con frontespizi e bibliografie distinti. Nessun allegato distribuito.",
     "Psicologia dello sviluppo: due lezioni, otto sezioni, 32 quiz, due prove aperte e uno schema originale sulle credenze; approfondimento dei nuclei cognitivi e affettivi della scheda 2024/25. Il dettaglio corrente e l’intero testo assegnato non sono dichiarati verificati.",
     "Inglese scritto: due lezioni, otto sezioni, quattro letture graduate originali, 40 quiz e due prove aperte. Grammatica delle frasi complesse, negazioni, quantità, connettivi e interpretazione dei risultati; quiz inclusi nella simulazione storica da 15 domande. Nessun ascolto aggiunto.",
-    "5 novembre: recuperati i programmi correnti di Biologia e Anatomia tramite il catalogo pubblico. Biologia confrontata in 27 voci: due lezioni, 26 quiz, tre prove aperte e ampliamenti su ATP, UCP1 e fattori di crescita. Anatomia: individuata prova corrente orale più 15 strutture visuali, da sviluppare."
+    "5 novembre: recuperati i programmi correnti di Biologia e Anatomia tramite il catalogo pubblico. Biologia confrontata in 27 voci: due lezioni, 26 quiz, tre prove aperte e ampliamenti su ATP, UCP1 e fattori di crescita. Anatomia: individuata prova corrente orale più 15 strutture visuali, da sviluppare.",
+    "26 novembre: parti III e IV di Pedagogia integrate in 14 capitoli, 53 sezioni, 212 quiz, 14 prove aperte, 12 tabelle e 2 sequenze; I/II identiche alla precedente integrazione.",
+    "Autovalutazione da 30 domande per ciascun esame: intera banca a scelta multipla, estrazione e opzioni casuali, ripresa e registro esistenti."
   ],
   "remainingWork": [
     {
@@ -89,7 +91,7 @@
     {
       "area": "Psicopedagogia",
       "tasks": [
-        "49 lezioni complessive; Psicologia dello sviluppo passa da quattro a sei, con osservazione delle capacità precoci, azione, comunicazione, funzioni esecutive, memoria, credenze e regolazione emotiva. Restano letture specifiche assegnate, monografia di Persano e confronto analitico corrente dei quattro moduli; le fonti storiche non certificano il programma 2026/27.",
+        "63 lezioni complessive, di cui 25 nel modulo Pedagogia. Le quattro parti fornite sono confrontate pagina per pagina; I e II già integrate, III e IV aggiunte con 212 quiz. Restano letture assegnate non fornite, monografia di Persano e confronto analitico corrente dei quattro moduli.",
         "Cercare altre fonti primarie pubbliche sulla parte monografica senza attribuire tesi al libro dal solo titolo; verificare sul programma corrente gli autori e i materiali effettivamente richiesti."
       ]
     },
@@ -10641,8 +10643,8 @@
   ],
   "checkpoint": {
     "status": "paused",
-    "updated": "2026-11-05",
-    "summary": "Sviluppo in pausa su richiesta del 5 novembre. Recuperati i programmi analitici 2026/27 di Scienze biologiche e Anatomia. Confrontate 27 voci di Scienze biologiche e aggiunti due capitoli, 26 quiz e tre prove aperte. Anatomia richiede ora un confronto specifico e una prova di riconoscimento di 15 strutture.",
+    "updated": "2026-11-26",
+    "summary": "Aggiornamento circoscritto del 26 novembre: integrate le parti III e IV di Pedagogia in 14 capitoli, 212 quiz e 14 prove aperte; I e II erano già presenti e identiche. Aggiunta autovalutazione da 30 domande casuali per ogni esame. L’ampliamento generale del primo anno resta in pausa; il programma non è dichiarato completo.",
     "next": "Alla prossima richiesta: Priorità: confrontare integralmente il programma Anatomia 2026/27, i relativi obiettivi e la prova con 15 strutture su una immagine/disegno; integrare le lacune risultanti. Per gli altri otto esami le schede consultate non contengono ancora testo analitico.",
     "examNotes": [
       {
@@ -10663,7 +10665,7 @@
       {
         "id": "scienze-psicopedagogiche",
         "label": "Materiali ampliati; esame da verificare",
-        "remaining": "49 lezioni complessive; Psicologia dello sviluppo passa da quattro a sei, con osservazione delle capacità precoci, azione, comunicazione, funzioni esecutive, memoria, credenze e regolazione emotiva. Restano letture specifiche assegnate, monografia di Persano e confronto analitico corrente dei quattro moduli; le fonti storiche non certificano il programma 2026/27."
+        "remaining": "63 lezioni complessive, di cui 25 nel modulo Pedagogia. Le quattro parti fornite sono confrontate pagina per pagina; I e II già integrate, III e IV aggiunte con 212 quiz. Restano letture assegnate non fornite, monografia di Persano e confronto analitico corrente dei quattro moduli."
       },
       {
         "id": "scienze-giuridiche",
@@ -11862,23 +11864,27 @@
     }
   ],
   "lastTechnicalVerification": {
-    "date": "2026-11-05",
+    "date": "2026-11-27",
     "status": "passed",
     "contentCheck": true,
-    "unitTests": 61,
-    "biologyLessons": 5,
-    "biologyWrongAnswerHelpChecks": 52,
+    "unitTests": 66,
+    "pedagogyLessons": 14,
+    "wrongAnswerHelpChecks": 424,
+    "refinedQuestionRechecks": 20,
+    "assessments": {
+      "exams": 10,
+      "questionsPerExam": 30,
+      "entireBankSampling": true,
+      "shuffledOptions": true,
+      "resume": true,
+      "activeSessionPreserved": true,
+      "fullSessionExpectedScore": "24/30",
+      "fullSessionActualScore": "24/30"
+    },
     "print": true,
     "previousProgress": true,
-    "networkRequests": 0,
     "generalOfflineBrowser": true,
-    "publicationScan": {
-      "trackedFiles": 145,
-      "artifactFiles": [
-        "index.html"
-      ],
-      "privateFilesExcluded": true
-    }
+    "networkRequests": 0
   },
   "openstaxFurtherReading": {
     "checked": "2026-10-22",
@@ -12039,6 +12045,25 @@
       "previousProgress": true,
       "networkRequests": 0,
       "generalOfflineBrowser": "Passed in preceding stage; focused lesson and mock checks in this stage"
+    },
+    {
+      "date": "2026-11-05",
+      "status": "passed",
+      "contentCheck": true,
+      "unitTests": 61,
+      "biologyLessons": 5,
+      "biologyWrongAnswerHelpChecks": 52,
+      "print": true,
+      "previousProgress": true,
+      "networkRequests": 0,
+      "generalOfflineBrowser": true,
+      "publicationScan": {
+        "trackedFiles": 145,
+        "artifactFiles": [
+          "index.html"
+        ],
+        "privateFilesExcluded": true
+      }
     }
   ],
   "englishReadingExpansion": {
@@ -12050,5 +12075,19 @@
     "originalTexts": 4,
     "currentSyllabusConfirmed": false
   },
-  "currentProgrammeAudit": "current-programme-audit.json"
+  "currentProgrammeAudit": "current-programme-audit.json",
+  "materialIntegrationNov26": {
+    "audit": "data/materials-20261126-audit.json",
+    "uploads": 4,
+    "unchangedDuplicates": 2,
+    "newPages": 187,
+    "units": 14,
+    "sections": 53,
+    "questions": 212,
+    "oral": 14,
+    "tables": 12,
+    "flows": 2,
+    "originalAttachmentsIncluded": false,
+    "currentSyllabusConfirmed": false
+  }
 }

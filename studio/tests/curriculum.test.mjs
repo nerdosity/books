@@ -6,6 +6,7 @@ import {examUnitIds, unitsForExam, examsForUnit, selectDefinitions, programmeQue
 const [course,exercises,library]=await Promise.all(['course','exercises','library'].map(async n=>JSON.parse(await readFile(new URL(`../data/${n}.json`,import.meta.url),'utf8'))));
 const definitions=[...exercises.questions,...exercises.templates];
 const suppliedMaterials=JSON.parse(await readFile(new URL('../data/materials-20261104-audit.json',import.meta.url),'utf8'));
+const newMaterials=JSON.parse(await readFile(new URL('../data/materials-20261126-audit.json',import.meta.url),'utf8'));
 test('all official first-year exams have teaching and preserve the biology/biochemistry grouping',()=>{
   assert.equal(course.exams.length,10);
   assert.equal(course.exams.reduce((n,e)=>n+e.cfu,0),61);
@@ -75,7 +76,7 @@ test('visual markers reject invalid coordinates, duplicate letters and missing l
 });
 test('new chapters provide internal teaching, worked examples and self-assessed oral answers',()=>{
   const expanded=course.units.filter(u=>u.oral);
-  assert.equal(expanded.length,236);
+  assert.equal(expanded.length,250);
   for(const u of expanded) {
     // A three-part lesson can be complete; assess the teaching and practice
     // in every section rather than requiring an arbitrary fourth heading.
@@ -84,7 +85,7 @@ test('new chapters provide internal teaching, worked examples and self-assessed 
     assert.ok(exercises.questions.filter(q=>q.unit===u.id).length>=4);
     for(const section of u.sections) assert.ok(exercises.questions.some(q=>q.help===`${u.id}/${section.id}`));
     // Private source provenance lives in the editorial audit, never in attachment links.
-    assert.ok(u.sources.length||suppliedMaterials.documents.some(d=>d.groups.some(g=>g.refs.some(r=>r.startsWith(u.id+'/')))));
+    assert.ok(u.sources.length||[...suppliedMaterials.documents,...newMaterials.documents].some(d=>d.groups.some(g=>g.refs.some(r=>r.startsWith(u.id+'/')))));
     assert.ok(u.oral.criteria.length>=2);
   }
 });
